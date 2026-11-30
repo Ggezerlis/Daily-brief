@@ -1,0 +1,146 @@
+<title>Daily Briefing</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙️</text></svg>">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+      --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+      --hi:#3a3316; --hi-line:#6e6132;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+    --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+    --hi:#3a3316; --hi-line:#6e6132;
+  }
+  :root[data-theme="light"] {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:28px 20px 64px; }
+  .masthead { border-bottom:2px solid var(--ink); padding-bottom:14px; margin-bottom:22px; }
+  .kicker { font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  .masthead h1 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(30px,7vw,44px); margin:6px 0 4px; letter-spacing:-.01em; }
+  .masthead .sub { color:var(--muted); font-size:15px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin:16px 0; }
+  .listen h2 { margin:0 0 4px; font-size:19px; }
+  .listen .dur { color:var(--muted); font-size:14px; margin-bottom:12px; }
+  .notice { background:var(--warn-bg); color:var(--warn-ink); border:1px solid var(--warn-line);
+    border-radius:12px; padding:12px 14px; font-size:14px; }
+  audio { width:100%; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+  .chip { font-size:13px; padding:6px 12px; border-radius:999px; background:var(--accent-soft); color:var(--accent);
+    border:1px solid transparent; font-weight:600; white-space:nowrap; }
+  .chip.warn { background:var(--warn-bg); color:var(--warn-ink); border-color:var(--warn-line); }
+  .chip.hi { background:var(--hi); color:var(--ink); border-color:var(--hi-line); }
+  .nowspeaking h2 { margin:0 0 12px; font-size:16px; color:var(--muted); font-weight:600; letter-spacing:.02em; }
+  #transcript p { margin:0 0 9px; color:var(--ink); }
+  #transcript p.redacted, #transcript span.redacted { font-style:italic; opacity:.5; color:var(--muted); }
+  .written h2 { font-family:Georgia,serif; font-size:22px; border-bottom:1px solid var(--line); padding-bottom:8px; margin:34px 0 4px; }
+  .story h3 { font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--accent); margin:22px 0 6px; }
+  .story ul { margin:0; padding-left:20px; }
+  .story li { margin:0 0 9px; }
+  .story a { color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line); font-size:13px; white-space:nowrap; }
+  .story a:hover { border-color:var(--accent); }
+  .foot { margin-top:36px; color:var(--muted); font-size:12px; text-align:center; }
+</style>
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker">🎙️ Your Morning Rundown</div>
+    <h1>Daily Briefing</h1>
+    <div class="sub">Monday, 30 November 2026 &middot; Athens</div>
+  </header>
+
+  <div class="card listen">
+    <h2>Today&rsquo;s brief</h2>
+    <div class="dur">Audio unavailable today</div>
+    <div class="notice">The text-to-speech service rejected our credentials again this morning (another 401 &ldquo;invalid API key&rdquo; response) &mdash; now the <strong>ninetieth straight morning</strong>. The key is being <strong>rejected outright by the voice provider</strong> (even the account-status check returns 401), so it has been <strong>revoked and needs re-issuing</strong>, with the new key placed in the routine&rsquo;s environment, before the morning voice can return. No player today; the written brief is below in full, with personal items kept off this page for privacy.</div>
+  </div>
+
+  <div class="chips">
+    <span class="chip">World &middot; Spain election: S&aacute;nchez out</span>
+    <span class="chip">World &middot; Israel OKs foreign force in Gaza</span>
+    <span class="chip">World &middot; DR Congo Ebola deaths top 6,000</span>
+    <span class="chip">AI &middot; Models quiet; Rocket app-builder shuts</span>
+    <span class="chip">Weather &middot; Cold, dry; sunset ~5:06</span>
+    <span class="chip">Learning &middot; williwaw; self-critique AI tip</span>
+    <span class="chip hi">Heads up &middot; very windy, gusts to ~79 km/h</span>
+    <span class="chip warn">Audio &middot; TTS key revoked, needs re-issuing</span>
+  </div>
+
+  <div class="card nowspeaking">
+    <h2>The brief, in full</h2>
+    <div id="transcript">
+      <p>Morning, George &mdash; it&rsquo;s Monday, the thirtieth of November, and the big change today is that the sky&rsquo;s finally drying out. It&rsquo;s traded the rain for wind, though, and it&rsquo;s properly gusty, so tie down anything loose on the balcony before you head out. Up top: Spain&rsquo;s election is settled, and not in S&aacute;nchez&rsquo;s favour. <span class="redacted">&mdash; personal items &mdash;</span></p>
+      <p>Let&rsquo;s start with the world. Spain first, and it&rsquo;s a result now, not a race. The snap election has gone against Pedro S&aacute;nchez &mdash; a bloc of conservatives and the far right came out on top, so after years in power he&rsquo;s on his way out and the country&rsquo;s heading for a change at the top. The coalition maths will be messy, but the direction is clear.</p>
+      <p>Over to the Middle East, where Israel has approved letting a foreign force into Gaza on a trial basis, with the job of disarming Hamas. It&rsquo;s a notable shift &mdash; outside boots on the ground as part of the fragile post-war arrangement &mdash; and how it actually plays out is the thing to watch.</p>
+      <p>And a grim milestone you won&rsquo;t see trending: the Ebola outbreak in the Democratic Republic of Congo has now killed more than six thousand people, the country&rsquo;s worst ever. Conflict and a threadbare health system keep getting in the way of containing it.</p>
+      <p>Over to AI, and on shiny new toys it&rsquo;s another quiet morning &mdash; nothing fresh to install from ChatGPT, Claude, Gemini or Grok. The story that&rsquo;s actually in your lane is a closure: Rocket, an Indian rival to Lovable and Replit in the build-an-app-with-AI space, is shutting down. It&rsquo;s a reminder of how brutally that market is consolidating &mdash; the AI app-builder gold rush is thinning out fast, which is worth a thought if you&rsquo;re sizing up tools or rivals. Oh, and one more &mdash; Anthropic has been batting away a claim that Claude is somehow trained to sabotage people&rsquo;s work. They flatly deny it, there&rsquo;s no evidence it&rsquo;s real, but you&rsquo;ll probably see the headline drift past.</p>
+      <p>Now Athens. The rain&rsquo;s basically done &mdash; maybe a spit early, then dry &mdash; but it&rsquo;s cold and seriously windy. You&rsquo;re hovering around nine or ten degrees all day, and the gusts are the real story: topping seventy, even brushing eighty kilometres an hour at times. So secure the balcony, mind the awnings, and expect doors to slam. Sun&rsquo;s gone just after five.</p>
+      <p class="redacted">&mdash; personal items &mdash;</p>
+      <p>Quick health nudge &mdash; dry wind plus indoor heating pulls the water out of you without you noticing, so keep a bottle on the desk and sip through the day.</p>
+      <p>And two for the shelf. Your word today is williwaw &mdash; a sudden, violent gust of wind sweeping down off high ground, as in, a williwaw rattled every window on the block. Fitting. And an AI tip: once the model gives you an answer, ask it to check its own work &mdash; something like, review that for mistakes and give me a corrected version. That single self-critique pass catches a surprising number of slips for almost no effort.</p>
+      <p>That&rsquo;s your Monday: grey, blustery and drying out, with Spain turning a page. Hold onto your hat, and have a good one.</p>
+    </div>
+  </div>
+
+  <div class="written">
+<section class="story">
+  <h3>World</h3>
+  <ul>
+    <li><strong>Spain&rsquo;s election goes against S&aacute;nchez.</strong> The snap general election ended with a <strong>bloc of conservatives and the far right on top</strong>, bringing <strong>Pedro S&aacute;nchez&rsquo;s</strong> years in power to a close. Expect fraught coalition arithmetic, but the shift at the top is settled. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>Israel approves a foreign force in Gaza.</strong> Israel signed off on a <strong>trial entry of an outside force</strong> tasked with <strong>disarming Hamas</strong> &mdash; a notable step in the fragile post-war arrangement, with implementation the open question. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>DR Congo Ebola deaths pass 6,000.</strong> The outbreak in the Democratic Republic of Congo is now the <strong>country&rsquo;s deadliest</strong>, with conflict and a <strong>weak health system</strong> hampering containment. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>AI &amp; Tech</h3>
+  <ul>
+    <li><strong>Flagship releases: quiet.</strong> No confirmed new consumer model from <strong>ChatGPT, Claude, Gemini or Grok</strong> in the last day &mdash; nothing new to install. <a href="https://techcrunch.com/category/artificial-intelligence/">TechCrunch</a></li>
+    <li><strong>Rocket is shutting down.</strong> The Indian <strong>&ldquo;build-an-app-with-AI&rdquo;</strong> startup &mdash; a rival to <strong>Lovable and Replit</strong> &mdash; is closing, a sign of how fast that market is consolidating. Relevant if you&rsquo;re weighing tools or competitors. <em>(Also: Anthropic has denied a claim that Claude is &ldquo;trained to sabotage&rdquo; work &mdash; no evidence it&rsquo;s real.)</em> <a href="https://techcrunch.com/category/artificial-intelligence/">TechCrunch</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Weather &mdash; Athens</h3>
+  <ul>
+    <li><strong>Cold, dry &mdash; and very windy.</strong> The wet spell breaks: a possible early spit, then <strong>mostly dry</strong> (rain chance only ~20%). Temperatures sit around <strong>9&ndash;10&deg;C</strong> all day. The story is the <strong>wind</strong> &mdash; gusts <strong>~70&ndash;79 km/h</strong> through the day, easing somewhat by evening, so secure loose items and awnings. <strong>Sunset ~5:06&nbsp;PM</strong>. <a href="https://open-meteo.com/">Open-Meteo</a> &middot; <a href="https://wttr.in/Athens,Greece">wttr.in</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Personal &amp; Comms</h3>
+  <ul>
+    <li><strong>Calendar couldn&rsquo;t be reached</strong> &mdash; no calendar connector is enabled in this session, so check your own schedule before planning the day.</li>
+    <li><strong>1 account-status notice</strong> worth a quick decision (a subscription changed tier) &mdash; details are in the audio, kept off this page for privacy.</li>
+    <li><strong>1 new sign-in alert</strong> &mdash; <strong>benign</strong>, approved via your own authenticator. No action needed.</li>
+    <li><strong>1 personal message</strong> waiting on a chat app. A routine receipt and a developer-tool policy notice need <strong>no reply</strong>; the rest is Black Friday promo noise.</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Health</h3>
+  <ul>
+    <li>Dry wind plus indoor heating pulls water out of you without you noticing &mdash; keep a bottle within reach and sip through the day. (No medical advice.)</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Learning</h3>
+  <ul>
+    <li><strong>Word of the day: <em>williwaw</em></strong> (n.) &mdash; a sudden, violent gust of wind, especially one descending from high ground toward the coast. <em>A williwaw rattled every window on the block.</em> <a href="https://www.merriam-webster.com/dictionary/williwaw">Merriam-Webster</a></li>
+    <li><strong>AI tip: add a self-critique pass.</strong> After the model answers, ask it to <strong>review its own work</strong> &mdash; e.g. &ldquo;check that for mistakes and give me a corrected version.&rdquo; One extra pass catches a surprising share of slips for almost no effort. <a href="https://www.anthropic.com/news">Reference</a></li>
+  </ul>
+</section>
+  </div>
+
+  <div class="foot">Generated automatically &middot; audio unavailable today (TTS auth failed &mdash; API key invalid/revoked, needs re-issuing; 90th straight day) &middot; email &amp; calendar content kept off this page for privacy.</div>
+</div>
