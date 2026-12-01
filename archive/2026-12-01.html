@@ -1,0 +1,164 @@
+<title>Daily Briefing</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙️</text></svg>">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+      --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+      --hi:#3a3316; --hi-line:#6e6132;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+    --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+    --hi:#3a3316; --hi-line:#6e6132;
+  }
+  :root[data-theme="light"] {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:28px 20px 64px; }
+  .masthead { border-bottom:2px solid var(--ink); padding-bottom:14px; margin-bottom:22px; }
+  .kicker { font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  .masthead h1 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(30px,7vw,44px); margin:6px 0 4px; letter-spacing:-.01em; }
+  .masthead .sub { color:var(--muted); font-size:15px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin:16px 0; }
+  .listen h2 { margin:0 0 4px; font-size:19px; }
+  .listen .dur { color:var(--muted); font-size:14px; margin-bottom:12px; }
+  .notice { background:var(--warn-bg); color:var(--warn-ink); border:1px solid var(--warn-line);
+    border-radius:12px; padding:12px 14px; font-size:14px; }
+  audio { width:100%; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+  .chip { font-size:13px; padding:6px 12px; border-radius:999px; background:var(--accent-soft); color:var(--accent);
+    border:1px solid transparent; font-weight:600; white-space:nowrap; }
+  .chip.warn { background:var(--warn-bg); color:var(--warn-ink); border-color:var(--warn-line); }
+  .chip.hi { background:var(--hi); color:var(--ink); border-color:var(--hi-line); }
+  .nowspeaking h2 { margin:0 0 12px; font-size:16px; color:var(--muted); font-weight:600; letter-spacing:.02em; }
+  #transcript p { margin:0 0 9px; color:var(--ink); }
+  #transcript p.redacted, #transcript span.redacted { font-style:italic; opacity:.5; color:var(--muted); }
+  .written h2 { font-family:Georgia,serif; font-size:22px; border-bottom:1px solid var(--line); padding-bottom:8px; margin:34px 0 4px; }
+  .story h3 { font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--accent); margin:22px 0 6px; }
+  .story ul { margin:0; padding-left:20px; }
+  .story li { margin:0 0 9px; }
+  .story a { color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line); font-size:13px; white-space:nowrap; }
+  .story a:hover { border-color:var(--accent); }
+  .foot { margin-top:36px; color:var(--muted); font-size:12px; text-align:center; }
+</style>
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker">🎙️ Your Morning Rundown</div>
+    <h1>Daily Briefing</h1>
+    <div class="sub">Tuesday, 1 December 2026 &middot; Athens</div>
+  </header>
+
+  <div class="card listen">
+    <h2>Today&rsquo;s brief</h2>
+    <div class="dur">Audio unavailable today</div>
+    <div class="notice">The text-to-speech service rejected our credentials again this morning (another 401 &ldquo;invalid API key&rdquo; response) &mdash; now the <strong>ninety-first straight morning</strong>. The key is being <strong>rejected outright by the voice provider</strong> (even the account-status check returns 401), so it has been <strong>revoked and needs re-issuing</strong>, with the new key placed in the routine&rsquo;s environment, before the morning voice can return. No player today; the written brief is below in full, with personal items kept off this page for privacy.</div>
+  </div>
+
+  <div class="chips">
+    <span class="chip">World &middot; Iran vows new move on US blockade</span>
+    <span class="chip">World &middot; Nine nations launch global defence bank</span>
+    <span class="chip">World &middot; Bolivia deploys army amid diesel strike</span>
+    <span class="chip">AI &middot; Anthropic delays model; Amodei urges limits</span>
+    <span class="chip">Weather &middot; Cold, windy; sunset ~5:06</span>
+    <span class="chip">Climbing &middot; 2027 calendar unveiled</span>
+    <span class="chip">Gaming &middot; Epic: Bread &amp; Fred ends Thu</span>
+    <span class="chip">Learning &middot; gloaming; honey never spoils</span>
+    <span class="chip hi">Heads up &middot; check 2 accounts</span>
+    <span class="chip warn">Audio &middot; TTS key invalid, needs re-issuing</span>
+  </div>
+
+  <div class="card nowspeaking">
+    <h2>The brief, in full</h2>
+    <div id="transcript">
+      <p>Morning, George &mdash; it&rsquo;s Tuesday, the first of December, and here&rsquo;s the shape of it: cold, grey and properly windy, so grab a real jacket on the way out. <span class="redacted">&mdash; personal items &mdash;</span> Otherwise it&rsquo;s a low-key one.</p>
+      <p>Let&rsquo;s start with the world. Iran first &mdash; its navy commander says Tehran will take new action, and soon, against the American naval blockade. Nothing&rsquo;s happened at sea yet, but the rhetoric is hardening, and that&rsquo;s exactly the sort of thing that rattles oil prices and everyone&rsquo;s nerves with them.</p>
+      <p>Meanwhile, nine countries have signed a charter to build the world&rsquo;s first global defence bank, set up in Luxembourg to finance security and resilience projects. It&rsquo;s a quiet but telling move &mdash; Europe assembling its own machinery to pay for rearmament rather than leaning on anyone else to do it.</p>
+      <p>And over in Bolivia, the government has sent the army out nationwide as a transport strike over a diesel price hike drags on. When soldiers are deployed just to keep fuel and goods moving, you know the economic squeeze there has tipped into a real stability problem.</p>
+      <p>Over to AI. The big one is Anthropic, the people behind Claude, delaying their next model &mdash; and their chief, Dario Amodei, is openly calling for laws to slow frontier development down. OpenAI has echoed the sentiment, if not the specifics. For a founder like you, that&rsquo;s a signal worth clocking: the pace-setters are at least talking about tapping the brakes. On actual releases it&rsquo;s quiet again, nothing fresh to install from ChatGPT, Gemini or Grok. One genuinely interesting thread, though &mdash; researchers are reporting an AI-driven chemistry discovery that points toward what they&rsquo;re calling alien science, routes no human chemist would&rsquo;ve thought to try. Early days, but worth a bookmark.</p>
+      <p>Now Athens. It&rsquo;s a cold one &mdash; hovering around seven or eight degrees all day, with a nagging wind gusting to roughly fifty kilometres an hour. There&rsquo;s patchy rain drifting about, maybe a one-in-five chance through the day, so an umbrella won&rsquo;t hurt. And the sun clocks off early, just after five.</p>
+      <p class="redacted">&mdash; personal items &mdash;</p>
+      <p>Quick health nudge &mdash; cold, dry wind pulls the water out of you just as fast as summer heat does, so keep a bottle on the desk and actually drink from it.</p>
+      <p>A bit of climbing news, since the comp season&rsquo;s wrapped &mdash; the governing body has just unveiled the twenty twenty-seven calendar. The World Championships land in Brno, in Czechia, there&rsquo;s a record-breaking para season on the slate, and the qualifiers run deep into next autumn. Worth a look now if you fancy planning a trip around the lead and boulder rounds.</p>
+      <p>Gaming, quickly &mdash; your window on that free Epic game is closing. Bread and Fred drops off on Thursday, so grab it today if you haven&rsquo;t already. Replacing it the same day is Strange Antiquities, a little run-an-occult-shop game that normally goes for about eighteen dollars, free to keep for the week after.</p>
+      <p>And two for the shelf. Your word today is gloaming &mdash; the twilight, that soft half-light just after sunset, as in, we walked home in the gloaming. Fitting, given how early the sun&rsquo;s bailing lately. And a fact to chew on: honey never really spoils. Archaeologists have dug up pots of it in three-thousand-year-old Egyptian tombs, still perfectly edible &mdash; low moisture and natural acidity keep it safe more or less forever.</p>
+      <p>That&rsquo;s your Tuesday: cold, blustery and quiet, with a couple of small account chores to tidy. Bundle up, and have a good one.</p>
+    </div>
+  </div>
+
+  <div class="written">
+<section class="story">
+  <h3>World</h3>
+  <ul>
+    <li><strong>Iran vows new action against the US naval blockade.</strong> Iran&rsquo;s navy commander says Tehran will take fresh steps &ldquo;soon&rdquo; to counter the <strong>American blockade</strong> &mdash; rhetoric is escalating even if nothing has happened at sea yet, the sort of flashpoint that moves oil markets. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>Nine nations sign charter for a global defence bank.</strong> A new <strong>defence, security and resilience bank</strong> was founded in Luxembourg to finance rearmament &mdash; Europe building its own funding machinery rather than relying on others. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>Bolivia deploys the army nationwide.</strong> Troops were sent out across the country as a <strong>transport strike over a diesel price hike</strong> drags on &mdash; a sign the economic squeeze has become a stability problem. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>AI &amp; Tech</h3>
+  <ul>
+    <li><strong>Anthropic delays its next model; Amodei urges guardrails.</strong> The maker of <strong>Claude</strong> is postponing its next release while CEO <strong>Dario Amodei</strong> calls for laws to slow frontier AI &mdash; and <strong>OpenAI</strong> has echoed the sentiment without the specifics. A notable signal for anyone building in the space. <a href="https://techcrunch.com/category/artificial-intelligence/">TechCrunch</a></li>
+    <li><strong>Flagship releases: still quiet.</strong> No confirmed new consumer model from <strong>ChatGPT, Gemini or Grok</strong> in the last day &mdash; nothing new to install. <a href="https://techcrunch.com/category/artificial-intelligence/">TechCrunch</a></li>
+    <li><strong>AI-driven chemistry points to &ldquo;alien science.&rdquo;</strong> Researchers report an AI finding described as pointing toward chemistry approaches no human would try. Intriguing, early-stage. <a href="https://techcrunch.com/category/artificial-intelligence/">TechCrunch</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Weather &mdash; Athens</h3>
+  <ul>
+    <li><strong>Cold and windy, a touch of rain.</strong> Temperatures sit around <strong>6&ndash;8&deg;C</strong> all day. Expect a <strong>nagging wind with gusts ~45&ndash;50 km/h</strong> and <strong>patchy rain</strong> (chance ~20&ndash;27%), so keep an umbrella handy. <strong>Sunset ~5:06&nbsp;PM</strong>. <a href="https://wttr.in/Athens,Greece">wttr.in</a> &middot; <a href="https://open-meteo.com/">Open-Meteo</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Personal &amp; Comms</h3>
+  <ul>
+    <li><strong>Calendar couldn&rsquo;t be reached</strong> &mdash; no calendar connector is enabled in this session, so check your own schedule before planning the day.</li>
+    <li><strong>1 account-tier change</strong> worth a quick look (a service dropped to a free plan) &mdash; details are in the audio notes, kept off this page for privacy.</li>
+    <li><strong>1 new sign-in alert</strong> on a gaming account &mdash; verify it was you; if not, change the password.</li>
+    <li><strong>1 developer-tool notice</strong> about a product being retired on the 7th &mdash; relevant to your work, <strong>no reply needed</strong>.</li>
+    <li>Everything else is <strong>receipts and promo noise</strong> (a climbing shop&rsquo;s Black Friday run, forum digests) &mdash; safe to ignore.</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Health</h3>
+  <ul>
+    <li>Cold, dry wind pulls water out of you just as fast as summer heat &mdash; keep a bottle within reach and sip through the day. (No medical advice.)</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Climbing</h3>
+  <ul>
+    <li><strong>2027 international calendar unveiled.</strong> With the 2026 comp season wrapped, the governing body has released the <strong>2027 schedule</strong>: the <strong>World Championships head to Brno, Czechia</strong>, a record-breaking para-climbing season is planned, and qualifiers run deep into next autumn. Good time to plan trips around the lead and boulder rounds. <a href="https://www.ifsc-climbing.org/">IFSC</a> &middot; <a href="https://www.planetmountain.com/en/news/competitions/2027-international-climbing-competition-calendar-unveiled.html">PlanetMountain</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Gaming &amp; Deals</h3>
+  <ul>
+    <li><strong>Epic free game changeover.</strong> <strong>Bread &amp; Fred</strong> (co-op platformer) is free to keep <strong>until Thursday, 3 Dec</strong> (16:00 UTC) &mdash; grab it now. It&rsquo;s replaced the same day by <strong>Strange Antiquities</strong> (normally ~$18), free 3&ndash;10 Dec. <a href="https://store.epicgames.com/en-US/free-games">Epic Games Store</a> &middot; <a href="https://gamingroute.com/free-games-december-2026/">GamingRoute</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Learning</h3>
+  <ul>
+    <li><strong>Word of the day: <em>gloaming</em></strong> (n.) &mdash; twilight; the soft half-light after sunset. <em>We walked home in the gloaming.</em> <a href="https://www.merriam-webster.com/dictionary/gloaming">Merriam-Webster</a></li>
+    <li><strong>Fact: honey never really spoils.</strong> Archaeologists have found <strong>edible honey in 3,000-year-old Egyptian tombs</strong> &mdash; its low moisture and natural acidity make it inhospitable to spoilage microbes almost indefinitely. <a href="https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690/">Smithsonian</a></li>
+  </ul>
+</section>
+  </div>
+
+  <div class="foot">Generated automatically &middot; audio unavailable today (TTS auth failed &mdash; API key invalid/revoked, needs re-issuing; 91st straight day) &middot; email &amp; calendar content kept off this page for privacy.</div>
+</div>
