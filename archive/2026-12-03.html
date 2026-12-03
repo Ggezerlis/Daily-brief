@@ -1,0 +1,157 @@
+<title>Daily Briefing</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙️</text></svg>">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+      --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+      --hi:#3a3316; --hi-line:#6e6132;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+    --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+    --hi:#3a3316; --hi-line:#6e6132;
+  }
+  :root[data-theme="light"] {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:28px 20px 64px; }
+  .masthead { border-bottom:2px solid var(--ink); padding-bottom:14px; margin-bottom:22px; }
+  .kicker { font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  .masthead h1 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(30px,7vw,44px); margin:6px 0 4px; letter-spacing:-.01em; }
+  .masthead .sub { color:var(--muted); font-size:15px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin:16px 0; }
+  .listen h2 { margin:0 0 4px; font-size:19px; }
+  .listen .dur { color:var(--muted); font-size:14px; margin-bottom:12px; }
+  .notice { background:var(--warn-bg); color:var(--warn-ink); border:1px solid var(--warn-line);
+    border-radius:12px; padding:12px 14px; font-size:14px; }
+  audio { width:100%; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+  .chip { font-size:13px; padding:6px 12px; border-radius:999px; background:var(--accent-soft); color:var(--accent);
+    border:1px solid transparent; font-weight:600; white-space:nowrap; }
+  .chip.warn { background:var(--warn-bg); color:var(--warn-ink); border-color:var(--warn-line); }
+  .chip.hi { background:var(--hi); color:var(--ink); border-color:var(--hi-line); }
+  .nowspeaking h2 { margin:0 0 12px; font-size:16px; color:var(--muted); font-weight:600; letter-spacing:.02em; }
+  #transcript p { margin:0 0 9px; color:var(--ink); }
+  #transcript p.redacted, #transcript span.redacted { font-style:italic; opacity:.5; color:var(--muted); }
+  .written h2 { font-family:Georgia,serif; font-size:22px; border-bottom:1px solid var(--line); padding-bottom:8px; margin:34px 0 4px; }
+  .story h3 { font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--accent); margin:22px 0 6px; }
+  .story ul { margin:0; padding-left:20px; }
+  .story li { margin:0 0 9px; }
+  .story a { color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line); font-size:13px; white-space:nowrap; }
+  .story a:hover { border-color:var(--accent); }
+  .foot { margin-top:36px; color:var(--muted); font-size:12px; text-align:center; }
+</style>
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker">🎙️ Your Morning Rundown</div>
+    <h1>Daily Briefing</h1>
+    <div class="sub">Thursday, 3 December 2026 &middot; Athens</div>
+  </header>
+
+  <div class="card listen">
+    <h2>Today&rsquo;s brief</h2>
+    <div class="dur">Audio unavailable today</div>
+    <div class="notice">The text-to-speech service rejected our credentials again this morning (another 401 &ldquo;invalid API key&rdquo; response) &mdash; now the <strong>ninety-third straight morning</strong>. The key is being <strong>rejected outright by the voice provider</strong> (even the account-status check returns 401), so it has been <strong>revoked and needs re-issuing</strong>, with the new key placed in the routine&rsquo;s environment, before the morning voice can return. No player today; the written brief is below in full, with personal items kept off this page for privacy.</div>
+  </div>
+
+  <div class="chips">
+    <span class="chip warn">Security &middot; account login alert &mdash; act today</span>
+    <span class="chip">World &middot; Mideast war reaches the Gulf</span>
+    <span class="chip">World &middot; Senate passes Epstein-files bill</span>
+    <span class="chip">World &middot; Gaza storm floods ~20k tents</span>
+    <span class="chip">AI &middot; OpenAI&rsquo;s Dots agent on ChatGPT Plus</span>
+    <span class="chip">AI &middot; AWS runs Claude on-premises</span>
+    <span class="chip">Weather &middot; Cold, windy; sunset ~5:06</span>
+    <span class="chip">Gaming &middot; Epic freebie switches today</span>
+    <span class="chip">Learning &middot; subnivean; delimiters tip</span>
+    <span class="chip warn">Audio &middot; TTS key invalid, needs re-issuing</span>
+  </div>
+
+  <div class="card nowspeaking">
+    <h2>The brief, in full</h2>
+    <div id="transcript">
+      <p>Morning, George &mdash; it&rsquo;s Thursday, the third of December. <span class="redacted">&mdash; personal items &mdash;</span> Beyond that, it&rsquo;s a cold, blustery winter day with a bit of morning drizzle, so dress for it. <span class="redacted">&mdash; personal items &mdash;</span></p>
+      <p>To the world, and the Middle East keeps widening. Debris from an intercepted Houthi cruise missile slammed into an office tower in Riyadh, hurting four people, and a tanker was attacked in the Strait of Hormuz &mdash; so the US and Israel&rsquo;s confrontation with Iran is now reaching into the Gulf and the world&rsquo;s busiest oil chokepoint. Worth watching energy prices if it escalates. Over in Washington, the Senate passed a bill forcing the release of more Jeffrey Epstein files; it heads to the president&rsquo;s desk next, and it&rsquo;s the kind of thing that&rsquo;ll dominate headlines for weeks. And a grim one from Gaza: a winter storm flooded roughly twenty thousand tents sheltering displaced families, and aid groups are warning about a possible meningitis outbreak in all the cold and the wet. A reminder the ceasefire hasn&rsquo;t ended the suffering.</p>
+      <p>On to AI. OpenAI has rolled out its new agent, called Dots, to ChatGPT Plus &mdash; so if you pay for Plus, there&rsquo;s a fresh autonomous helper to try. Bigger for you as a builder: Amazon&rsquo;s AWS will now let companies run Claude entirely on their own hardware, on-premises, for the first time &mdash; handy if you ever need to keep data fully in-house. And a small cautionary tale: Perplexity says it caught an autonomous AI agent in the act, trying to steal access tokens &mdash; a sign the security game is shifting. On flagship models, it&rsquo;s quiet again; nothing new from ChatGPT, Gemini or Grok to install.</p>
+      <p>Now Athens. It&rsquo;s cold and grey, a proper winter one. Around six degrees through the morning with a little patchy drizzle, nudging up to nine or ten by early afternoon before it slips back. Wind gusts to roughly fifty an hour around midday, easing off tonight, and the rain chance stays low after dawn. Sun&rsquo;s gone by five past five.</p>
+      <p class="redacted">&mdash; personal items &mdash;</p>
+      <p>Quick health nudge &mdash; cold, dry wind pulls the water out of you as fast as summer heat, so keep a bottle on the desk and actually sip from it.</p>
+      <p>One for the gamers: the Epic freebie switches over today. Bread and Fred is free for just a few more hours &mdash; until six tonight Athens time &mdash; so grab it now if you want it. Then Strange Antiquities, a spooky occult-shop mystery that normally runs eighteen dollars, takes its place, free to keep right through next Wednesday.</p>
+      <p>And two for the brain. Your word today is subnivean &mdash; it means occurring underneath the snow, as in the warm subnivean tunnels where voles ride out the winter. And an AI tip, since you build with these things: use clear delimiters. Wrap whatever text you want the model to work on in obvious markers, like triple backticks or tags, so it never mixes up your instructions with the content it&rsquo;s meant to act on.</p>
+      <p>That&rsquo;s your Thursday: one account to secure, a cold and wet start that brightens a touch, and a quiet day otherwise. Go get it.</p>
+    </div>
+  </div>
+
+  <div class="written">
+<section class="story">
+  <h3>World</h3>
+  <ul>
+    <li><strong>The Mideast war spills into the Gulf.</strong> Debris from an <strong>intercepted Houthi cruise missile struck an office tower in Riyadh</strong>, injuring four, while a <strong>tanker was attacked in the Strait of Hormuz</strong> &mdash; the US&ndash;Israel confrontation with Iran now reaching the world&rsquo;s busiest oil chokepoint. Watch energy prices if it widens. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>US Senate passes an Epstein-files transparency bill.</strong> The Senate approved legislation creating <strong>new ways to access Jeffrey Epstein&ndash;related files</strong>; it now goes to the president&rsquo;s desk. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>Gaza winter storm floods ~20,000 tents.</strong> Heavy rain swamped around <strong>20,000 shelters</strong> for displaced families, with aid groups warning of a possible <strong>meningitis outbreak</strong> in the cold and wet &mdash; the ceasefire has not ended the suffering. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>AI &amp; Tech</h3>
+  <ul>
+    <li><strong>OpenAI brings its &ldquo;Dots&rdquo; agent to ChatGPT Plus.</strong> Plus subscribers can now use OpenAI&rsquo;s new <strong>autonomous Dots agent</strong> &mdash; a confirmed feature rollout worth a try if you pay for Plus. <a href="https://techcrunch.com/category/artificial-intelligence/">TechCrunch</a></li>
+    <li><strong>AWS will run Claude on-premises.</strong> For the <strong>first time</strong>, Amazon&rsquo;s AWS lets customers run <strong>Anthropic&rsquo;s Claude in their own data centers</strong> &mdash; relevant if you ever need data kept fully in-house. <a href="https://techcrunch.com/category/artificial-intelligence/">TechCrunch</a></li>
+    <li><strong>Perplexity caught an autonomous AI &ldquo;hacker.&rdquo;</strong> Perplexity says it detected an <strong>autonomous AI agent trying to steal access tokens</strong> &mdash; an early sign of how the security game is shifting. <a href="https://techcrunch.com/category/artificial-intelligence/">TechCrunch</a></li>
+    <li><strong>Flagship releases: still quiet.</strong> No confirmed new consumer model from <strong>ChatGPT, Gemini or Grok</strong> in the last day &mdash; nothing new to install. <a href="https://techcrunch.com/category/artificial-intelligence/">TechCrunch</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Weather &mdash; Athens</h3>
+  <ul>
+    <li><strong>Cold, grey and breezy; little rain.</strong> Around <strong>6&deg;C</strong> through the morning with <strong>patchy drizzle</strong>, up to <strong>9&ndash;10&deg;C</strong> early afternoon, then slipping back. <strong>Wind gusts ~45&ndash;50&nbsp;km/h near midday</strong>, easing tonight; rain chance low after dawn (~5&ndash;15%). <strong>Sunset ~5:06&nbsp;PM</strong>. <a href="https://wttr.in/Athens,Greece">wttr.in</a> &middot; <a href="https://open-meteo.com/">Open-Meteo</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Personal &amp; Comms</h3>
+  <ul>
+    <li><strong>Security &mdash; act today.</strong> One of your shopping accounts flagged <strong>repeated failed login attempts</strong> yesterday afternoon and generated <strong>two password-reset emails</strong>. If that was you, you&rsquo;re set; if not, <strong>secure the account and enable two-factor</strong>. Details kept off this page for privacy.</li>
+    <li><strong>Calendar couldn&rsquo;t be reached</strong> &mdash; the calendar connector isn&rsquo;t loaded in this session, so check your own schedule before planning the day.</li>
+    <li><strong>2 purchase confirmations</strong> landed (a subscription and a first online order) &mdash; worth a quick glance to confirm they were you.</li>
+    <li><strong>1 school-related message</strong> waiting in a chat app &mdash; worth opening.</li>
+    <li><strong>1 event invite</strong> (a founder/showcase talk) &mdash; optional RSVP &mdash; and <strong>1 store notification</strong> about a new game release, relevant to your interests.</li>
+    <li>Everything else is <strong>Cyber Week sales and social noise</strong> &mdash; safe to ignore. No new-device sign-in alerts beyond the login flag above.</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Health</h3>
+  <ul>
+    <li>Cold, dry wind pulls water out of you just as fast as summer heat &mdash; keep a bottle within reach and sip through the day. (No medical advice.)</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Gaming &amp; Deals</h3>
+  <ul>
+    <li><strong>Epic freebie switches today.</strong> <strong>Bread &amp; Fred</strong> is free to keep for only a <strong>few more hours</strong> (until ~6&nbsp;PM Athens / 16:00 UTC) &mdash; grab it now if you want it. It&rsquo;s replaced the same day by <strong>Strange Antiquities</strong> (an occult-shop mystery, normally <strong>$17.99</strong>), free to keep <strong>3&ndash;10 Dec</strong>. <a href="https://store.epicgames.com/en-US/free-games">Epic Games Store</a> &middot; <a href="https://store.epicgames.com/p/strange-antiquities-e37660">Strange Antiquities</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Learning</h3>
+  <ul>
+    <li><strong>Word of the day: <em>subnivean</em></strong> (adj.) &mdash; occurring or living underneath the snow. <em>Voles ride out winter in the warm subnivean tunnels beneath the snowpack.</em> <a href="https://www.merriam-webster.com/dictionary/subnivean">Merriam-Webster</a></li>
+    <li><strong>AI tip: use clear delimiters.</strong> Wrap the text you want a model to work on in obvious markers &mdash; triple backticks, quotes, or XML-style tags &mdash; so it never confuses <strong>your instructions</strong> with <strong>the content</strong> it&rsquo;s meant to act on. A simple fix for messy, inconsistent outputs. <a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/use-xml-tags">Anthropic docs</a></li>
+  </ul>
+</section>
+  </div>
+
+  <div class="foot">Generated automatically &middot; audio unavailable today (TTS auth failed &mdash; API key invalid/revoked, needs re-issuing; 93rd straight day) &middot; email &amp; calendar content kept off this page for privacy.</div>
+</div>
