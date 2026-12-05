@@ -1,0 +1,155 @@
+<title>Daily Briefing</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙️</text></svg>">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+      --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+      --hi:#3a3316; --hi-line:#6e6132;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+    --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+    --hi:#3a3316; --hi-line:#6e6132;
+  }
+  :root[data-theme="light"] {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:28px 20px 64px; }
+  .masthead { border-bottom:2px solid var(--ink); padding-bottom:14px; margin-bottom:22px; }
+  .kicker { font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  .masthead h1 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(30px,7vw,44px); margin:6px 0 4px; letter-spacing:-.01em; }
+  .masthead .sub { color:var(--muted); font-size:15px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin:16px 0; }
+  .listen h2 { margin:0 0 4px; font-size:19px; }
+  .listen .dur { color:var(--muted); font-size:14px; margin-bottom:12px; }
+  .notice { background:var(--warn-bg); color:var(--warn-ink); border:1px solid var(--warn-line);
+    border-radius:12px; padding:12px 14px; font-size:14px; }
+  audio { width:100%; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+  .chip { font-size:13px; padding:6px 12px; border-radius:999px; background:var(--accent-soft); color:var(--accent);
+    border:1px solid transparent; font-weight:600; white-space:nowrap; }
+  .chip.warn { background:var(--warn-bg); color:var(--warn-ink); border-color:var(--warn-line); }
+  .chip.hi { background:var(--hi); color:var(--ink); border-color:var(--hi-line); }
+  .nowspeaking h2 { margin:0 0 12px; font-size:16px; color:var(--muted); font-weight:600; letter-spacing:.02em; }
+  #transcript p { margin:0 0 9px; color:var(--ink); }
+  #transcript p.redacted, #transcript span.redacted { font-style:italic; opacity:.5; color:var(--muted); }
+  .written h2 { font-family:Georgia,serif; font-size:22px; border-bottom:1px solid var(--line); padding-bottom:8px; margin:34px 0 4px; }
+  .story h3 { font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--accent); margin:22px 0 6px; }
+  .story ul { margin:0; padding-left:20px; }
+  .story li { margin:0 0 9px; }
+  .story a { color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line); font-size:13px; white-space:nowrap; }
+  .story a:hover { border-color:var(--accent); }
+  .foot { margin-top:36px; color:var(--muted); font-size:12px; text-align:center; }
+</style>
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker">🎙️ Your Morning Rundown</div>
+    <h1>Daily Briefing</h1>
+    <div class="sub">Saturday, 5 December 2026 &middot; Athens</div>
+  </header>
+
+  <div class="card listen">
+    <h2>Today&rsquo;s brief</h2>
+    <div class="dur">Audio unavailable today</div>
+    <div class="notice">The text-to-speech service rejected our credentials again this morning (another 401 &ldquo;invalid API key&rdquo; response) &mdash; now the <strong>ninety-fifth straight morning</strong>. The key is being <strong>rejected outright by the voice provider</strong>, so it has been <strong>revoked and needs re-issuing</strong>, with the new key placed in the routine&rsquo;s environment, before the morning voice can return. No player today; the written brief is below in full, with personal items kept off this page for privacy.</div>
+  </div>
+
+  <div class="chips">
+    <span class="chip hi">Action &middot; afternoon event &mdash; arrive early, bring QR &amp; headphones</span>
+    <span class="chip warn">Security &middot; suspicious &ldquo;Defender update&rdquo; email &mdash; don&rsquo;t tap the link</span>
+    <span class="chip">World &middot; Stabilisation force cleared for Gaza</span>
+    <span class="chip">World &middot; Russia keeps hitting Ukraine&rsquo;s power grid</span>
+    <span class="chip">Science &middot; Oxford solar-cell breakthrough</span>
+    <span class="chip">AI &middot; Amazon ships Ergo open model</span>
+    <span class="chip">Weather &middot; Mild, showery; sunset ~5:24</span>
+    <span class="chip">Gaming &middot; Epic: Strange Antiquities free till Dec 10</span>
+    <span class="chip">Learning &middot; susurrus; AI tip</span>
+    <span class="chip warn">Audio &middot; TTS key invalid, needs re-issuing</span>
+  </div>
+
+  <div class="card nowspeaking">
+    <h2>The brief, in full</h2>
+    <div id="transcript">
+      <p>Morning, George &mdash; it&rsquo;s Saturday, the fifth of December, and today&rsquo;s really about one thing on your calendar. <span class="redacted">&mdash; personal items &mdash;</span> And it&rsquo;s a mild, drizzly day, so an umbrella too.</p>
+      <p>A quick spin around the world. The big one: an international stabilisation force finally looks set to start moving into Gaza. Israel has signed the status-of-forces agreement and cleared a first pilot deployment, with the stated job of disarming Hamas, though the full force probably won&rsquo;t arrive until January. Either way, it&rsquo;s the first foreign boots on the ground under Trump&rsquo;s peace plan, so it&rsquo;s a real moment. Meanwhile Russia has kept hammering Ukraine&rsquo;s power grid all week, dozens of strikes aimed squarely at the lights and heating just as winter bites &mdash; grim timing for millions of people. And a lovely bit of science out of Oxford: researchers have built a semiconductor that holds its charge far longer than anything comparable, which sounds dry until you realise it could make solar panels meaningfully more efficient. It&rsquo;s in Nature, so it&rsquo;s the real deal.</p>
+      <p>Over in tech, the interesting drop is Amazon&rsquo;s. They&rsquo;ve released Ergo, their first big open-weight model &mdash; about one-point-one trillion parameters, built specifically for coding agents and long, multi-step work. The weights are up on Hugging Face, it runs on Bedrock, and you can wire it straight into tools like Claude Code or Codex, so if you ever want a capable model you fully control for the app, it&rsquo;s worth a look. It&rsquo;s part of a wider open-model rush this week; DeepSeek and Z-A-I both shipped new ones too. One caveat the launch notes flag themselves: let a coding agent loose and it can happily delete files or leak secrets, so keep reviewing what it does before you merge anything.</p>
+      <p>Now Athens. It&rsquo;s a mild but soggy one &mdash; around thirteen or fourteen degrees first thing, climbing to a genuinely warm nineteen or twenty by mid-afternoon. The catch is rain: scattered showers on and off all day, nothing heavy, but the odds creep up toward evening, past fifty percent right around when you&rsquo;ll be heading out. Winds are light. The sun&rsquo;s gone by about twenty-five past five.</p>
+      <p class="redacted">&mdash; personal items &mdash;</p>
+      <p>Quick health nudge &mdash; you&rsquo;ll be out and talking all afternoon, so fill a water bottle before you go and actually drink from it; it&rsquo;s easy to forget on a cool, damp day.</p>
+      <p>If you fancy something free this weekend, Epic is giving away Strange Antiquities &mdash; a cosy little puzzle game about running a shop of mysterious objects &mdash; but only until Wednesday the tenth, so grab it before then.</p>
+      <p>And one for the brain. Your word today is susurrus &mdash; that soft, rustling murmur of whispers or leaves. As in, the whole room dropped to a susurrus as the lights went down. And an AI tip worth stealing: whatever a model hands you, paste it back and ask what&rsquo;s wrong with this &mdash; a second, critical pass catches mistakes the confident first answer glides straight over.</p>
+      <p>That&rsquo;s your Saturday: a quiet, drizzly morning, then one proper event to be early and ready for. Go enjoy it.</p>
+    </div>
+  </div>
+
+  <div class="written">
+<section class="story">
+  <h3>World</h3>
+  <ul>
+    <li><strong>Stabilisation force cleared to begin entering Gaza.</strong> Israel has signed the <strong>Status of Forces Agreement</strong> and approved a first <strong>pilot deployment</strong> of the international force, with a stated mission to <strong>disarm Hamas</strong>; full deployment is likely to slip to <strong>January</strong>. It would be the first foreign boots on the ground under Trump&rsquo;s peace plan. <a href="https://www.washingtonpost.com/world/2026/12/04/us-led-force-enter-gaza-small-step-trumps-peace-plan/">Washington Post</a> <a href="https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next">Al Jazeera</a></li>
+    <li><strong>Russia keeps pounding Ukraine&rsquo;s power grid.</strong> Dozens of strikes this week have targeted <strong>energy and heating infrastructure</strong> as winter sets in, deepening the humanitarian strain on millions. <a href="https://www.aljazeera.com/where/ukraine/">Al Jazeera</a></li>
+    <li><strong>Oxford solar-cell breakthrough.</strong> Researchers report a <strong>semiconductor that holds its charge far longer</strong> than comparable materials, pointing to <strong>meaningfully more efficient solar panels</strong> &mdash; published in <em>Nature</em>. <a href="https://www.sciencedaily.com/releases/2026/12/261202080901.htm">ScienceDaily</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>AI &amp; Tech</h3>
+  <ul>
+    <li><strong>Amazon releases Ergo, its first big open-weight model.</strong> A <strong>~1.1-trillion-parameter</strong> model built for <strong>coding agents</strong> and long, multi-step tasks; weights on <strong>Hugging Face</strong>, served on Bedrock, and pluggable into tools like <strong>Claude Code</strong> or Codex &mdash; useful if you want a capable model you fully control. <a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">TechCrunch</a> <a href="https://www.aboutamazon.com/md/amazon-ergo">Amazon</a></li>
+    <li><strong>Open-model rush continues.</strong> <strong>DeepSeek</strong> and <strong>Z.AI</strong> both shipped new open models this week too &mdash; the open end of the field is moving fast. <a href="https://llmgateway.io/timeline">LLM timeline</a></li>
+    <li><strong>Heads-up on coding agents.</strong> Launch notes warn that an unsupervised agent can <strong>delete files or expose credentials</strong> &mdash; review changes before you merge. <a href="https://aws.amazon.com/ergo">AWS</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Weather &mdash; Athens</h3>
+  <ul>
+    <li><strong>Mild but showery.</strong> About <strong>13&ndash;14&deg;C</strong> first thing, up to a warm-for-December <strong>19&ndash;20&deg;C</strong> by mid-afternoon. <strong>Scattered showers</strong> on and off all day (nothing heavy), with the chance <strong>rising past 50%</strong> toward evening; light winds. <strong>Sunset ~5:24&nbsp;PM</strong>. Worth an umbrella if you&rsquo;re out late afternoon. <a href="https://wttr.in/Athens">wttr.in</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Personal &amp; Comms</h3>
+  <ul>
+    <li><strong>Action &mdash; afternoon event today.</strong> One event this afternoon: <strong>registration/doors ~3:30&nbsp;PM, programme starts 4:15&nbsp;PM sharp</strong>. Arrive early, have your <strong>entry QR code</strong> ready, and bring <strong>headphones</strong> (live translation runs to your phone). Confirm your RSVP if you haven&rsquo;t &mdash; seats are nearly gone. Details kept off this page for privacy.</li>
+    <li><strong>Calendar couldn&rsquo;t be reached</strong> &mdash; no calendar connector in this session, so check your own schedule before planning around the afternoon.</li>
+    <li><strong>Security &mdash; be cautious.</strong> <strong>1 email dressed as a &ldquo;Microsoft Defender update required&rdquo; notice.</strong> Don&rsquo;t tap links in it; if you want to update, do it through the <strong>Microsoft Store</strong> directly.</li>
+    <li><strong>1 content notice</strong> &mdash; a dispute on one of your videos has been reviewed; worth a glance. <strong>1 delivery-date update</strong> on a recent order (no action). <strong>1 dormant-account deletion warning</strong> &mdash; act only if you want to keep it.</li>
+    <li>Everything else is <strong>Cyber Week sales and social pings</strong> &mdash; safe to ignore. No new sign-in alerts.</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Health</h3>
+  <ul>
+    <li>You&rsquo;ll be out and talking much of the afternoon &mdash; fill a bottle before you head out and sip through the day; easy to forget when it&rsquo;s cool and damp. (No medical advice.)</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Gaming &amp; Deals</h3>
+  <ul>
+    <li><strong>Epic free game: <em>Strange Antiquities</em>.</strong> A cosy puzzle game about running a shop of mysterious objects &mdash; <strong>free to claim until Wednesday, 10 December</strong>. <a href="https://store.epicgames.com/en-US/free-games">Epic Games Store</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Learning</h3>
+  <ul>
+    <li><strong>Word of the day: <em>susurrus</em></strong> (n.) &mdash; a soft, rustling murmur of whispers or leaves. <em>The whole room dropped to a susurrus as the lights went down.</em> <a href="https://www.merriam-webster.com/dictionary/susurrus">Merriam-Webster</a></li>
+    <li><strong>AI tip.</strong> Whatever a model hands you, paste it back and ask <em>&ldquo;what&rsquo;s wrong with this?&rdquo;</em> &mdash; a second, critical pass reliably catches mistakes the confident first answer glides straight over.</li>
+  </ul>
+</section>
+  </div>
+
+  <div class="foot">Generated automatically &middot; audio unavailable today (TTS auth failed &mdash; API key invalid/revoked, needs re-issuing; 95th straight day) &middot; email &amp; calendar content kept off this page for privacy.</div>
+</div>
