@@ -1,0 +1,162 @@
+<title>Daily Briefing</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙️</text></svg>">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+      --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+      --hi:#3a3316; --hi-line:#6e6132;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+    --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+    --hi:#3a3316; --hi-line:#6e6132;
+  }
+  :root[data-theme="light"] {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:28px 20px 64px; }
+  .masthead { border-bottom:2px solid var(--ink); padding-bottom:14px; margin-bottom:22px; }
+  .kicker { font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  .masthead h1 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(30px,7vw,44px); margin:6px 0 4px; letter-spacing:-.01em; }
+  .masthead .sub { color:var(--muted); font-size:15px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin:16px 0; }
+  .listen h2 { margin:0 0 4px; font-size:19px; }
+  .listen .dur { color:var(--muted); font-size:14px; margin-bottom:12px; }
+  .notice { background:var(--warn-bg); color:var(--warn-ink); border:1px solid var(--warn-line);
+    border-radius:12px; padding:12px 14px; font-size:14px; }
+  audio { width:100%; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+  .chip { font-size:13px; padding:6px 12px; border-radius:999px; background:var(--accent-soft); color:var(--accent);
+    border:1px solid transparent; font-weight:600; white-space:nowrap; }
+  .chip.warn { background:var(--warn-bg); color:var(--warn-ink); border-color:var(--warn-line); }
+  .chip.hi { background:var(--hi); color:var(--ink); border-color:var(--hi-line); }
+  .nowspeaking h2 { margin:0 0 12px; font-size:16px; color:var(--muted); font-weight:600; letter-spacing:.02em; }
+  #transcript p { margin:0 0 9px; color:var(--ink); }
+  #transcript p.redacted, #transcript span.redacted { font-style:italic; opacity:.5; color:var(--muted); }
+  .written h2 { font-family:Georgia,serif; font-size:22px; border-bottom:1px solid var(--line); padding-bottom:8px; margin:34px 0 4px; }
+  .story h3 { font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--accent); margin:22px 0 6px; }
+  .story ul { margin:0; padding-left:20px; }
+  .story li { margin:0 0 9px; }
+  .story a { color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line); font-size:13px; white-space:nowrap; }
+  .story a:hover { border-color:var(--accent); }
+  .foot { margin-top:36px; color:var(--muted); font-size:12px; text-align:center; }
+</style>
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker">🎙️ Your Morning Rundown</div>
+    <h1>Daily Briefing</h1>
+    <div class="sub">Monday, 7 December 2026 &middot; Athens</div>
+  </header>
+
+  <div class="card listen">
+    <h2>Today&rsquo;s brief</h2>
+    <div class="dur">Audio unavailable today</div>
+    <div class="notice">The text-to-speech service rejected our credentials again this morning (another 401 &ldquo;invalid API key&rdquo; response) &mdash; now the <strong>ninety-sixth straight morning</strong>. The key is being <strong>rejected outright by the voice provider</strong>, so it has been <strong>revoked and needs re-issuing</strong>, with the new key placed in the routine&rsquo;s environment, before the morning voice can return. No player today; the written brief is below in full, with personal items kept off this page for privacy.</div>
+  </div>
+
+  <div class="chips">
+    <span class="chip warn">Security &middot; Greek state systems under cyberattack &mdash; rotate Taxisnet password</span>
+    <span class="chip hi">Action &middot; one delivery decision pending</span>
+    <span class="chip">World &middot; US F-16 downed by friendly fire near Hormuz</span>
+    <span class="chip">World &middot; Nigeria village-attack toll hits 98</span>
+    <span class="chip">World &middot; WHO: Ebola &ldquo;near impossible&rdquo; to contain in DR Congo</span>
+    <span class="chip">AI &middot; Vibe-coder &ldquo;Anything&rdquo; shuts down post-$100M</span>
+    <span class="chip">AI &middot; Nvidia &mdash; AG sees no crimes</span>
+    <span class="chip">Weather &middot; Wet, windy start; mild sun by midday; cold tomorrow</span>
+    <span class="chip">Gaming &middot; The Game Awards, Thursday night</span>
+    <span class="chip">Learning &middot; <em>gelid</em>; prompt chaining</span>
+    <span class="chip warn">Audio &middot; TTS key invalid, needs re-issuing</span>
+  </div>
+
+  <div class="card nowspeaking">
+    <h2>The brief, in full</h2>
+    <div id="transcript">
+      <p>Morning, George &mdash; it&rsquo;s Monday, the seventh of December, and it&rsquo;s a day of two halves. The wind and rain knocking around Athens right now clears by mid-morning into a bright, mild afternoon, but a proper cold snap rolls in tomorrow, so enjoy the sun while it lasts. <span class="redacted">&mdash; personal items &mdash;</span></p>
+      <p>To the world, and that Gulf standoff you&rsquo;ve been tracking took an ugly turn. The US military now says one of its own F-16s was shot down near the Strait of Hormuz by another American aircraft, blaming incorrect targeting &mdash; friendly fire, in other words, in the middle of the planet&rsquo;s tensest waterway, and a bad look for a force that&rsquo;s meant to be keeping those shipping lanes open. In Nigeria, the toll from a wave of attacks on villages in the centre of the country has climbed to ninety-eight, one of the deadliest stretches there in months. And in the Democratic Republic of Congo, the World Health Organization is warning that an Ebola outbreak is becoming nearly impossible to contain, after two drivers carrying medical supplies were killed &mdash; violence and disease feeding each other in exactly the way aid workers dread.</p>
+      <p>Over in tech, a cautionary tale for you as a founder. Anything &mdash; the vibe-coding startup that let people build apps just by describing them &mdash; is shutting down its app builder barely a year after hitting a hundred-million-dollar valuation, a reminder that a big number and real traction aren&rsquo;t the same thing. The Nvidia saga rumbles on, too: remember Jensen Huang&rsquo;s bruising Senate grilling? The US Attorney General now says he doesn&rsquo;t think the company committed any crimes, which takes some heat off. And on the big consumer models &mdash; ChatGPT, Claude, Gemini, Grok &mdash; it&rsquo;s quiet again, nothing new to install this morning.</p>
+      <p>As for Athens, it&rsquo;s a messy, blustery start &mdash; rain and gusts near fifty kilometres an hour before dawn &mdash; but it burns off fast. By mid-morning you&rsquo;re into clear skies and a mild eighteen degrees through the afternoon, before it tips cold overnight toward ten. Rain&rsquo;s done by nine, and the sun clocks out at twenty-four past five.</p>
+      <p>One local note worth acting on: Greek government systems are dealing with an ongoing cyberattack, and officials are urging people to change their Taxisnet passwords as a precaution. It takes two minutes &mdash; worth doing before you forget.</p>
+      <p class="redacted">&mdash; personal items &mdash;</p>
+      <p>Quick one &mdash; cold, dry air pulls water out of you as sneakily as summer heat, so keep a glass on the desk and actually sip it through the morning.</p>
+      <p>One for the gamer in you: the Game Awards land Thursday night in LA, which is the small hours of Friday our time, so expect the usual flood of world premieres and a Game of the Year crowning. Epic&rsquo;s also teasing daily mystery giveaways starting around then, so it&rsquo;s worth popping the store open each morning next week.</p>
+      <p>And two for the brain. Your word today is <em>gelid</em> &mdash; g-e-l-i-d &mdash; meaning icy, bitterly cold: the gelid wind off Hymettus had numbed her fingers before she reached the first bolt. And an AI tip worth stealing &mdash; prompt chaining: instead of cramming everything into one giant prompt, break the job into a short sequence of smaller prompts, each handling one step. It&rsquo;s easier to debug, and each step comes out sharper.</p>
+      <p>That&rsquo;s your Monday &mdash; a bright, mild afternoon bookended by wet and cold, a tense world map, and two small things to tick off. Go get after it.</p>
+    </div>
+  </div>
+
+  <div class="written">
+<section class="story">
+  <h3>World</h3>
+  <ul>
+    <li><strong>US F-16 downed by friendly fire near Hormuz.</strong> The US military says one of its own fighter jets was <strong>shot down by another American aircraft</strong> near the Strait of Hormuz, blaming <strong>incorrect targeting</strong> &mdash; an embarrassing escalation in the world&rsquo;s tensest shipping lane. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>Nigeria village-attack toll hits 98.</strong> The death toll from a wave of <strong>attacks on villages in central Nigeria</strong> has risen to <strong>98</strong>, one of the deadliest stretches of violence there in months. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>WHO: Ebola &ldquo;near impossible&rdquo; to contain in DR Congo.</strong> The World Health Organization warns an <strong>Ebola outbreak</strong> is becoming nearly impossible to contain after <strong>two drivers carrying supplies were killed</strong> amid ongoing violence. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>AI &amp; Tech</h3>
+  <ul>
+    <li><strong>&ldquo;Anything&rdquo; shuts down its app builder.</strong> The <strong>vibe-coding startup</strong> that let people build apps by describing them is <strong>closing its app builder</strong> roughly a year after reaching a <strong>$100M valuation</strong> &mdash; a founder-relevant reminder that a big number isn&rsquo;t a business. <a href="https://techcrunch.com/category/artificial-intelligence/">TechCrunch</a></li>
+    <li><strong>Nvidia: AG sees no crimes.</strong> As the Jensen Huang probe rumbles on, the <strong>US Attorney General says he doesn&rsquo;t think Nvidia committed any crimes</strong>, taking some pressure off the chipmaker. <a href="https://techcrunch.com/category/artificial-intelligence/">TechCrunch</a></li>
+    <li><strong>Flagship consumer models: quiet.</strong> No confirmed new release from <strong>ChatGPT, Claude, Gemini or Grok</strong> in the last day &mdash; nothing new to install. <a href="https://techcrunch.com/category/artificial-intelligence/">TechCrunch</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Weather &mdash; Athens</h3>
+  <ul>
+    <li><strong>Wet, windy start &rarr; mild sunny afternoon &rarr; cold tonight.</strong> Rain and <strong>gusts ~50&nbsp;km/h before dawn</strong>, clearing by <strong>~9&nbsp;AM</strong> to clear skies and a mild <strong>~18&deg;C</strong> through the afternoon, sliding to <strong>~10&deg;C</strong> overnight (a sharper cold snap lands Tuesday). <strong>Sunset ~5:24&nbsp;PM</strong>. <a href="https://wttr.in/Athens,Greece">wttr.in</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Greece</h3>
+  <ul>
+    <li><strong>State systems under cyberattack &mdash; rotate your Taxisnet password.</strong> Officials are urging people to <strong>change their Taxisnet passwords</strong> as a precaution while a <strong>cyberattack on government systems continues</strong>. Quick to do; worth doing. <a href="https://en.protothema.gr/">Protothema</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Personal &amp; Comms</h3>
+  <ul>
+    <li><strong>One delivery decision pending.</strong> A redelivery is <strong>booked for tomorrow</strong>; you can reschedule it earlier or reroute to a pickup point if that&rsquo;s easier. Details kept off this page for privacy.</li>
+    <li><strong>Calendar couldn&rsquo;t be reached</strong> &mdash; the calendar connector isn&rsquo;t loaded in this session, so check your own schedule before planning the day. (One previously-scheduled session was cancelled and a new one added &mdash; specifics kept private.)</li>
+    <li>One <strong>casual message from a friend</strong> is waiting for a reply. <strong>No sign-in or security alerts</strong> today; the rest is Reddit and newsletter noise.</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Health</h3>
+  <ul>
+    <li>Cold, dry air pulls water out of you as sneakily as summer heat &mdash; keep a glass within reach and sip through the morning. (No medical advice.)</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Gaming</h3>
+  <ul>
+    <li><strong>The Game Awards &mdash; Thursday night.</strong> The show runs <strong>Thu 10 Dec</strong> from the Peacock Theater in LA (4:30&nbsp;PM&nbsp;PT &mdash; the <strong>small hours of Friday in Athens</strong>), with the usual flood of world premieres and Game of the Year. <a href="https://thegameawards.com/">The Game Awards</a></li>
+    <li><strong>Epic&rsquo;s holiday giveaways.</strong> Epic is teasing <strong>daily &ldquo;mystery&rdquo; free games</strong> starting around the 10th &mdash; worth checking the store each morning next week. <a href="https://store.epicgames.com/en-US/free-games">Epic Games Store</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Learning</h3>
+  <ul>
+    <li><strong>Word of the day: <em>gelid</em></strong> (adj.) &mdash; icy; bitterly cold. <em>The gelid wind off Hymettus had numbed her fingers before she reached the first bolt.</em> <a href="https://en.wiktionary.org/wiki/gelid">Wiktionary</a></li>
+    <li><strong>AI tip: prompt chaining.</strong> Instead of one giant prompt, break a task into a <strong>sequence of smaller prompts</strong>, each handling one step &mdash; easier to debug, and each step comes out sharper. <a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/chain-prompts">Anthropic docs</a></li>
+  </ul>
+</section>
+  </div>
+
+  <div class="foot">Generated automatically &middot; audio unavailable today (TTS auth failed &mdash; API key invalid/revoked, needs re-issuing; 96th straight day) &middot; email &amp; calendar content kept off this page for privacy.</div>
+</div>
