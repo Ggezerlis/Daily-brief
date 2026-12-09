@@ -1,0 +1,155 @@
+<title>Daily Briefing</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙️</text></svg>">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+      --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+      --hi:#3a3316; --hi-line:#6e6132;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+    --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+    --hi:#3a3316; --hi-line:#6e6132;
+  }
+  :root[data-theme="light"] {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:28px 20px 64px; }
+  .masthead { border-bottom:2px solid var(--ink); padding-bottom:14px; margin-bottom:22px; }
+  .kicker { font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  .masthead h1 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(30px,7vw,44px); margin:6px 0 4px; letter-spacing:-.01em; }
+  .masthead .sub { color:var(--muted); font-size:15px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin:16px 0; }
+  .listen h2 { margin:0 0 4px; font-size:19px; }
+  .listen .dur { color:var(--muted); font-size:14px; margin-bottom:12px; }
+  .notice { background:var(--warn-bg); color:var(--warn-ink); border:1px solid var(--warn-line);
+    border-radius:12px; padding:12px 14px; font-size:14px; }
+  audio { width:100%; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+  .chip { font-size:13px; padding:6px 12px; border-radius:999px; background:var(--accent-soft); color:var(--accent);
+    border:1px solid transparent; font-weight:600; white-space:nowrap; }
+  .chip.warn { background:var(--warn-bg); color:var(--warn-ink); border-color:var(--warn-line); }
+  .chip.hi { background:var(--hi); color:var(--ink); border-color:var(--hi-line); }
+  .nowspeaking h2 { margin:0 0 12px; font-size:16px; color:var(--muted); font-weight:600; letter-spacing:.02em; }
+  #transcript p { margin:0 0 9px; color:var(--ink); }
+  #transcript p.redacted, #transcript span.redacted { font-style:italic; opacity:.5; color:var(--muted); }
+  .written h2 { font-family:Georgia,serif; font-size:22px; border-bottom:1px solid var(--line); padding-bottom:8px; margin:34px 0 4px; }
+  .story h3 { font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--accent); margin:22px 0 6px; }
+  .story ul { margin:0; padding-left:20px; }
+  .story li { margin:0 0 9px; }
+  .story a { color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line); font-size:13px; white-space:nowrap; }
+  .story a:hover { border-color:var(--accent); }
+  .foot { margin-top:36px; color:var(--muted); font-size:12px; text-align:center; }
+</style>
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker">🎙️ Your Morning Rundown</div>
+    <h1>Daily Briefing</h1>
+    <div class="sub">Wednesday, 9 December 2026 &middot; Athens</div>
+  </header>
+
+  <div class="card listen">
+    <h2>Today&rsquo;s brief</h2>
+    <div class="dur">Audio unavailable today</div>
+    <div class="notice">The text-to-speech service rejected our credentials again this morning (another 401 &ldquo;invalid API key&rdquo; response) &mdash; now the <strong>ninety-eighth straight morning</strong>. The key is being <strong>rejected outright by the voice provider</strong>, so it has been <strong>revoked and needs re-issuing</strong>, with the new key placed in the routine&rsquo;s environment, before the morning voice can return. No player today; the written brief is below in full, with personal items kept off this page for privacy.</div>
+  </div>
+
+  <div class="chips">
+    <span class="chip warn">Security &middot; a sign-in alert to confirm</span>
+    <span class="chip hi">Action &middot; a project build still failing</span>
+    <span class="chip hi">Action &middot; a store deadline, about a week out</span>
+    <span class="chip">World &middot; Gulf standoff &mdash; ceasefire talks floated</span>
+    <span class="chip">World &middot; Germany&rsquo;s far-right AfD wins a state</span>
+    <span class="chip">Science &middot; electron waves trapped in metal</span>
+    <span class="chip">AI &middot; Cambridge AI flags every kidney-cancer case</span>
+    <span class="chip">Weather &middot; Frosty dawn, sunny ~13&deg; afternoon</span>
+    <span class="chip">Gaming &middot; Thursday: Epic sale, mystery game, TGA</span>
+    <span class="chip">Learning &middot; <em>apricate</em>; timeboxing</span>
+    <span class="chip warn">Audio &middot; TTS key invalid, needs re-issuing</span>
+  </div>
+
+  <div class="card nowspeaking">
+    <h2>The brief, in full</h2>
+    <div id="transcript">
+      <p>Morning, George &mdash; it&rsquo;s Wednesday, the ninth of December, and it&rsquo;s a properly frosty one out there. Two things before you&rsquo;re fully awake: that Gulf standoff you&rsquo;ve been tracking may finally have an off-ramp, and there&rsquo;s a hard cold snap over Athens that burns off into real sunshine by lunch. <span class="redacted">&mdash; personal items &mdash;</span> Here&rsquo;s what&rsquo;s moving.</p>
+      <p>Start with the Gulf, because for once there&rsquo;s a hint of good news. After weeks of tankers burning in the Strait of Hormuz, Qatar says one of its own gas carriers, the Umm Salal, was hit this week, and it&rsquo;s calling that a hostile act &mdash; but mediators are now floating a ten-day ceasefire and fresh talks with Iran, and oil prices actually eased on the hope. Nobody&rsquo;s signed anything yet, so hold the optimism loosely. Closer to home, a political jolt: the far-right AfD has won a state governorship in Germany for the first time since the war, taking Saxony-Anhalt, with Chancellor Merz calling it a turning point for the country. And a lovely bit of physics &mdash; researchers at Columbia say they&rsquo;ve trapped electron waves inside a solid metal for the first time, confirming a prediction made nearly a century ago. Quietly, a big deal.</p>
+      <p>Over in AI, the big consumer models &mdash; ChatGPT, Claude, Gemini, Grok &mdash; are quiet again, nothing new to install this morning. The thing worth noting comes from medicine instead: a Cambridge team says their screening system flagged every single kidney-cancer case, all thirteen of them, in a trial of roughly four thousand people. Early days, one study, but that&rsquo;s the kind of catch that saves lives.</p>
+      <p>Now the weather, and dress for two different days. It&rsquo;s genuinely cold at dawn &mdash; around two degrees, feeling more like minus one, with a real chance of frost &mdash; but the clouds thin out, and by early afternoon you&rsquo;ve got proper sunshine and twelve or thirteen degrees. It slips back to seven or so after dark, rain&rsquo;s basically off the table, the wind&rsquo;s barely there, and the sun clocks out just after five.</p>
+      <p class="redacted">&mdash; personal items &mdash;</p>
+      <p>Quick health nudge &mdash; cold, dry winter air pulls the water out of you just as sneakily as summer heat does, and more so if you&rsquo;re climbing or training today, so keep a glass on the desk and actually sip through the morning.</p>
+      <p>One for the games pile, because tomorrow&rsquo;s the big day. Strange Antiquities is free on Epic only until Thursday, so grab it today if you want it. Then Thursday kicks off Epic&rsquo;s twenty-eight-day holiday sale and its first mystery free game, and the Game Awards run overnight into Friday our time &mdash; world premieres and Game of the Year.</p>
+      <p>And two for the brain. Your word today is <em>apricate</em> &mdash; a-p-r-i-c-a-t-e &mdash; to bask in the sun: perfect for this afternoon, when you could apricate on the balcony for ten honest minutes of warmth. And a small productivity trick &mdash; try timeboxing: instead of an open-ended to-do list, give each task a fixed slot on the calendar and stop when the slot ends. It turns a vague day into a finite one.</p>
+      <p>That&rsquo;s your Wednesday &mdash; frosty then bright, a world map that&rsquo;s finally leaning the right way, and a short list to clear. Go get after it.</p>
+    </div>
+  </div>
+
+  <div class="written">
+<section class="story">
+  <h3>World</h3>
+  <ul>
+    <li><strong>Gulf standoff &mdash; ceasefire talks floated.</strong> After weeks of tankers burning in the <strong>Strait of Hormuz</strong>, Qatar says one of its own <strong>LNG carriers (the <em>Umm Salal</em>) was struck</strong> and called it a &ldquo;hostile act,&rdquo; while mediators are now floating a <strong>ten-day ceasefire and fresh Iran talks</strong> &mdash; oil prices eased on the hope. Nothing signed yet. <a href="https://www.aljazeera.com/where/middle-east/">Al Jazeera</a></li>
+    <li><strong>Germany: far-right AfD wins a state.</strong> The <strong>AfD took a state governorship for the first time since WWII</strong>, winning <strong>Saxony-Anhalt</strong>, with Chancellor Merz calling it a <strong>turning point</strong> for the country. <a href="https://www.npr.org/sections/world/">NPR</a></li>
+    <li><strong>Electron waves trapped in a metal.</strong> Researchers say they&rsquo;ve <strong>confined electron waves inside a solid metal for the first time</strong>, confirming a <strong>quantum prediction from nearly a century ago</strong> &mdash; a quiet but fundamental result. <a href="https://www.sciencedaily.com/news/top/science/">ScienceDaily</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>AI &amp; Tech</h3>
+  <ul>
+    <li><strong>Flagship consumer models: quiet.</strong> No confirmed new release from <strong>ChatGPT, Claude, Gemini or Grok</strong> in the last day &mdash; nothing new to install. <a href="https://techcrunch.com/category/artificial-intelligence/">TechCrunch</a></li>
+    <li><strong>Cambridge AI flags every kidney-cancer case.</strong> A Cambridge screening system reportedly <strong>caught all 13 kidney-cancer cases</strong> in a trial of <strong>~4,000 people</strong> &mdash; one early study, but a striking catch rate. <a href="https://ai-weekly.ai/newsletter-12-08-2026">AI-Weekly</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Weather &mdash; Athens</h3>
+  <ul>
+    <li><strong>Frosty dawn, sunny afternoon, cold night.</strong> About <strong>2&deg;C at dawn</strong> (feels ~&minus;1&deg;C, frost possible), climbing to a <strong>sunny ~12&ndash;13&deg;C</strong> by early afternoon, then back to <strong>~7&deg;C</strong> after dark. <strong>Rain unlikely</strong>, <strong>winds very light</strong>. <strong>Sunset ~5:08&nbsp;PM</strong>. <a href="https://wttr.in/Athens,Greece">wttr.in</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Personal &amp; Comms</h3>
+  <ul>
+    <li><strong>A sign-in alert to confirm.</strong> A <strong>new-device sign-in</strong> was flagged on one of your accounts &mdash; confirm it was you, and change the password if not. Details kept off this page for privacy.</li>
+    <li><strong>A store housekeeping deadline.</strong> A merchant service warns that <strong>some of your store products may be removed in about a week</strong> unless you act.</li>
+    <li><strong>A project build still failing.</strong> A <strong>CI build on one of your own repos is still red</strong> on the main branch &mdash; worth a look when you&rsquo;re at the keyboard.</li>
+    <li><strong>Calendar couldn&rsquo;t be reached</strong> &mdash; no calendar connector is loaded in this session, so check your own schedule before planning the day. Inbox otherwise quiet; nothing else needs a reply.</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Health</h3>
+  <ul>
+    <li>Cold, dry winter air pulls water out of you as sneakily as summer heat &mdash; keep a glass within reach and sip through the morning, especially if you&rsquo;re climbing or training. (No medical advice.)</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Gaming</h3>
+  <ul>
+    <li><strong>Last call: <em>Strange Antiquities</em> free on Epic.</strong> Free until <strong>Thu 10 Dec</strong> &mdash; grab it today before it rotates out. <a href="https://store.epicgames.com/en-US/free-games">Epic Games Store</a></li>
+    <li><strong>Big Thursday.</strong> Epic kicks off a <strong>28-day Holiday Sale</strong> and its <strong>first mystery free game</strong> (unlocks Thu 10 Dec, free to claim through Dec 17), and <strong>The Game Awards</strong> run overnight into Friday our time (world premieres + Game of the Year). <a href="https://thegameawards.com/">The Game Awards</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Learning</h3>
+  <ul>
+    <li><strong>Word of the day: <em>apricate</em></strong> (verb) &mdash; to bask in or expose to the sun. <em>You could apricate on the balcony for ten honest minutes of warmth this afternoon.</em> <a href="https://en.wiktionary.org/wiki/apricate">Wiktionary</a></li>
+    <li><strong>Productivity tip: timeboxing.</strong> Instead of an open-ended to-do list, give each task a <strong>fixed slot on the calendar</strong> and stop when the slot ends &mdash; it turns a vague day into a finite one. <a href="https://en.wikipedia.org/wiki/Timeboxing">Wikipedia</a></li>
+  </ul>
+</section>
+  </div>
+
+  <div class="foot">Generated automatically &middot; audio unavailable today (TTS auth failed &mdash; API key invalid/revoked, needs re-issuing; 98th straight day) &middot; email &amp; calendar content kept off this page for privacy.</div>
+</div>
