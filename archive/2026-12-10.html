@@ -1,0 +1,154 @@
+<title>Daily Briefing</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙️</text></svg>">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+      --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+      --hi:#3a3316; --hi-line:#6e6132;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+    --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+    --hi:#3a3316; --hi-line:#6e6132;
+  }
+  :root[data-theme="light"] {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:28px 20px 64px; }
+  .masthead { border-bottom:2px solid var(--ink); padding-bottom:14px; margin-bottom:22px; }
+  .kicker { font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  .masthead h1 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(30px,7vw,44px); margin:6px 0 4px; letter-spacing:-.01em; }
+  .masthead .sub { color:var(--muted); font-size:15px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin:16px 0; }
+  .listen h2 { margin:0 0 4px; font-size:19px; }
+  .listen .dur { color:var(--muted); font-size:14px; margin-bottom:12px; }
+  .notice { background:var(--warn-bg); color:var(--warn-ink); border:1px solid var(--warn-line);
+    border-radius:12px; padding:12px 14px; font-size:14px; }
+  audio { width:100%; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+  .chip { font-size:13px; padding:6px 12px; border-radius:999px; background:var(--accent-soft); color:var(--accent);
+    border:1px solid transparent; font-weight:600; white-space:nowrap; }
+  .chip.warn { background:var(--warn-bg); color:var(--warn-ink); border-color:var(--warn-line); }
+  .chip.hi { background:var(--hi); color:var(--ink); border-color:var(--hi-line); }
+  .nowspeaking h2 { margin:0 0 12px; font-size:16px; color:var(--muted); font-weight:600; letter-spacing:.02em; }
+  #transcript p { margin:0 0 9px; color:var(--ink); }
+  #transcript p.redacted, #transcript span.redacted { font-style:italic; opacity:.5; color:var(--muted); }
+  .written h2 { font-family:Georgia,serif; font-size:22px; border-bottom:1px solid var(--line); padding-bottom:8px; margin:34px 0 4px; }
+  .story h3 { font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--accent); margin:22px 0 6px; }
+  .story ul { margin:0; padding-left:20px; }
+  .story li { margin:0 0 9px; }
+  .story a { color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line); font-size:13px; white-space:nowrap; }
+  .story a:hover { border-color:var(--accent); }
+  .foot { margin-top:36px; color:var(--muted); font-size:12px; text-align:center; }
+</style>
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker">🎙️ Your Morning Rundown</div>
+    <h1>Daily Briefing</h1>
+    <div class="sub">Thursday, 10 December 2026 &middot; Athens</div>
+  </header>
+
+  <div class="card listen">
+    <h2>Today&rsquo;s brief</h2>
+    <div class="dur">Audio unavailable today</div>
+    <div class="notice">The text-to-speech service rejected our credentials again this morning (another 401 &ldquo;invalid API key&rdquo; response) &mdash; now the <strong>ninety-ninth straight morning</strong>. The key is being <strong>rejected outright by the voice provider</strong>, so it has been <strong>revoked and needs re-issuing</strong>, with the new key placed in the routine&rsquo;s environment, before the morning voice can return. No player today; the written brief is below in full, with personal items kept off this page for privacy.</div>
+  </div>
+
+  <div class="chips">
+    <span class="chip hi">Action &middot; a payment card to update</span>
+    <span class="chip hi">Tonight &middot; The Game Awards + Epic mystery game</span>
+    <span class="chip">World &middot; Fed hikes rates again</span>
+    <span class="chip">World &middot; Ukraine peace talks &mdash; prisoner swap near</span>
+    <span class="chip">Science &middot; El Ni&ntilde;o puts 2027 on track as hottest year</span>
+    <span class="chip">AI &middot; Gemini agent now runs Claude &amp; OpenAI inside</span>
+    <span class="chip">Weather &middot; Grey &amp; damp, rain building, ~12&deg;</span>
+    <span class="chip">Gaming &middot; Strange Antiquities free until tonight</span>
+    <span class="chip">Learning &middot; <em>brumal</em>; show-don&rsquo;t-tell AI tip</span>
+    <span class="chip warn">Audio &middot; TTS key invalid, needs re-issuing</span>
+  </div>
+
+  <div class="card nowspeaking">
+    <h2>The brief, in full</h2>
+    <div id="transcript">
+      <p>Morning, George &mdash; it&rsquo;s Thursday, the tenth of December, and it&rsquo;s a grey, damp one over Athens. Three things before coffee kicks in. The US Federal Reserve raised interest rates again overnight, so markets are jittery. <span class="redacted">&mdash; personal items &mdash;</span> And it&rsquo;s the big one for gamers: the Game Awards run overnight into Friday our time, and Epic drops its first mystery free game today. Here&rsquo;s the rest.</p>
+      <p>Start with the money, because it touches everything. The Federal Reserve nudged rates up another quarter point &mdash; its first hike in three months, and a unanimous vote &mdash; blaming inflation that just won&rsquo;t cool, and it&rsquo;s hinting at more moves into next year. Translation: borrowing stays expensive a while longer. Meanwhile, there&rsquo;s real movement on Ukraine: Kyiv says it, the US and Europe are back at the table this week, with a prisoner swap expected before Christmas &mdash; though Russian missiles still hit more than twenty spots overnight and knocked out heating for over a thousand Kyiv homes. And one for the long view: Britain&rsquo;s Met Office says a building El Ni&ntilde;o has 2027 on track to be the hottest year ever recorded, beating the current benchmark.</p>
+      <p>Over in AI, the headline&rsquo;s a strange-bedfellows one. Google&rsquo;s taken its Gemini work agent global, and here&rsquo;s the twist &mdash; it now runs rival models inside it, with Claude&rsquo;s Opus and Sonnet both available, and OpenAI&rsquo;s due next week. Google&rsquo;s also rolling out &ldquo;minis,&rdquo; little coworker agents that get their own accounts and seats in your team chats, even over in Microsoft and Slack. The big consumer apps you actually use &mdash; ChatGPT, Claude, Gemini, Grok &mdash; are quiet otherwise, nothing new to install this morning.</p>
+      <p>Now the weather, and it&rsquo;s a stay-dry sort of day. It starts cold and grey, around eight degrees at dawn, climbing to a damp twelve by midday under thick cloud. The rain holds off through the morning but builds through the afternoon, and by evening there&rsquo;s a better-than-even chance you&rsquo;ll want a jacket and a hood &mdash; light drizzle turning steadier after dark. Winds are gentle, nothing dramatic, and the sun clocks out early, just after half past five.</p>
+      <p class="redacted">&mdash; personal items &mdash;</p>
+      <p class="redacted">&mdash; personal items &mdash;</p>
+      <p>Now the fun stuff, because today&rsquo;s a gamer&rsquo;s day. Strange Antiquities is free on Epic only until about six this evening our time, so grab it now if you want it. Then Epic kicks off its twenty-eight-day holiday sale and unlocks its first mystery free game today &mdash; yours to claim through the seventeenth. And the Game Awards themselves run overnight, kicking off around three in the morning Athens time, with Game of the Year and a pile of world premieres. Set an alarm or catch the recap.</p>
+      <p>And one for the brain. Your word today is <em>brumal</em> &mdash; b-r-u-m-a-l &mdash; meaning relating to winter, cold and wintry: a properly brumal morning out there. And a quick AI tip: when a model keeps missing what you want, stop explaining and start showing &mdash; paste two or three examples of a good answer, and it&rsquo;ll mirror the pattern far better than any instruction.</p>
+      <p>That&rsquo;s your Thursday &mdash; grey and wet, rates ticking up, and a late night of game reveals if you can stay awake. Go get after it.</p>
+    </div>
+  </div>
+
+  <div class="written">
+<section class="story">
+  <h3>World</h3>
+  <ul>
+    <li><strong>Fed hikes rates again.</strong> The US Federal Reserve raised its benchmark rate <strong>another quarter point</strong> &mdash; its <strong>first increase in three months</strong>, on a unanimous vote &mdash; citing <strong>stubborn inflation</strong>, and signalled <strong>more moves into 2027</strong>. Borrowing stays expensive longer. <a href="https://www.cnbc.com/federal-reserve/">CNBC</a></li>
+    <li><strong>Ukraine: peace talks and a prisoner swap.</strong> Kyiv says <strong>Ukraine, the US and Europe are back in talks</strong> this week, with a <strong>prisoner exchange expected before Christmas</strong> &mdash; even as Russian missiles hit <strong>20+ locations</strong> overnight and cut heating to <strong>1,300+ Kyiv homes</strong>. <a href="https://kyivindependent.com/">Kyiv Independent</a></li>
+    <li><strong>El Ni&ntilde;o puts 2027 on track to be hottest year.</strong> The <strong>UK Met Office</strong> says a building <strong>El Ni&ntilde;o</strong> has <strong>2027 on course to set a new global heat record</strong>, beating the current benchmark. <a href="https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news">Met Office</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>AI &amp; Tech</h3>
+  <ul>
+    <li><strong>Gemini&rsquo;s agent goes global &mdash; running rival models inside.</strong> Google took its <strong>Gemini work agent worldwide</strong> and now lets it run <strong>Anthropic&rsquo;s Claude Opus 5.5 and Sonnet 5.5</strong> (with <strong>OpenAI models due next week</strong>), plus new <strong>&ldquo;minis&rdquo;</strong> coworker agents with their own Workspace seats, reaching into <strong>Microsoft 365 and Slack</strong>. <a href="https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html">CNBC</a></li>
+    <li><strong>Flagship chat apps: quiet.</strong> No confirmed new release from <strong>ChatGPT, Claude, Gemini or Grok</strong> in the last day &mdash; nothing new to install. <a href="https://aiweekly.co/ai-news-today">AI Weekly</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Weather &mdash; Athens</h3>
+  <ul>
+    <li><strong>Grey, damp, rain building late.</strong> About <strong>8&deg;C at dawn</strong> under thick cloud, up to a damp <strong>~12&deg;C</strong> by midday. <strong>Rain holds off through the morning</strong> but <strong>builds through the afternoon</strong> (better-than-even chance by evening; drizzle turning steadier after dark). <strong>Winds light</strong>. <strong>Sunset ~5:25&nbsp;PM</strong>. <a href="https://wttr.in/Athens,Greece">wttr.in</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Personal &amp; Comms</h3>
+  <ul>
+    <li><strong>A payment card needs updating.</strong> A <strong>payment provider</strong> flags that a <strong>card on file is about to expire</strong> &mdash; update it in your account settings before an auto-payment fails. (Details kept off this page for privacy.)</li>
+    <li><strong>A couple of community notifications.</strong> Two <strong>moderation-type notifications</strong> about one of your servers &mdash; routine grumbles, nothing urgent, worth a skim.</li>
+    <li><strong>Calendar couldn&rsquo;t be reached</strong> &mdash; no calendar connector is loaded in this session, so check your own schedule before planning the day. The rest of the inbox is receipts and newsletters &mdash; nothing else needs a reply.</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Health</h3>
+  <ul>
+    <li>Even a cool, cloudy day quietly dries you out &mdash; keep a glass of water within reach and sip through the morning, especially if you&rsquo;re climbing or training later. (No medical advice.)</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Gaming</h3>
+  <ul>
+    <li><strong>Last call: <em>Strange Antiquities</em> free on Epic.</strong> Free until about <strong>6&nbsp;PM Athens time today</strong> (11&nbsp;AM&nbsp;ET) &mdash; grab it before it rotates out. <a href="https://store.epicgames.com/en-US/free-games">Epic Games Store</a></li>
+    <li><strong>Epic&rsquo;s first Holiday mystery game + 28-day sale.</strong> The <strong>first mystery free game unlocks today</strong>, claimable <strong>through 17 Dec</strong>, as Epic&rsquo;s <strong>28-day Holiday Sale</strong> begins. <a href="https://store.epicgames.com/en-US/free-games">Epic Games Store</a></li>
+    <li><strong>The Game Awards &mdash; tonight.</strong> Main show starts <strong>~3&nbsp;AM Athens time (overnight into Friday)</strong> &mdash; Game of the Year plus a stack of world premieres. <a href="https://thegameawards.com/">The Game Awards</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Learning</h3>
+  <ul>
+    <li><strong>Word of the day: <em>brumal</em></strong> (adj.) &mdash; relating to winter; cold and wintry. <em>A properly brumal morning out there.</em> <a href="https://en.wiktionary.org/wiki/brumal">Wiktionary</a></li>
+    <li><strong>AI tip: show, don&rsquo;t tell.</strong> When a model keeps missing what you want, <strong>stop explaining and paste two or three examples</strong> of a good answer &mdash; it mirrors a pattern far better than any instruction (&ldquo;few-shot&rdquo; prompting). <a href="https://en.wikipedia.org/wiki/Prompt_engineering">Wikipedia</a></li>
+  </ul>
+</section>
+  </div>
+
+  <div class="foot">Generated automatically &middot; audio unavailable today (TTS auth failed &mdash; API key invalid/revoked, needs re-issuing; 99th straight day) &middot; email &amp; calendar content kept off this page for privacy.</div>
+</div>
