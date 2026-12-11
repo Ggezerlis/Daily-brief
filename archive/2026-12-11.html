@@ -1,0 +1,155 @@
+<title>Daily Briefing</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙️</text></svg>">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+      --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+      --hi:#3a3316; --hi-line:#6e6132;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+    --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+    --hi:#3a3316; --hi-line:#6e6132;
+  }
+  :root[data-theme="light"] {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:28px 20px 64px; }
+  .masthead { border-bottom:2px solid var(--ink); padding-bottom:14px; margin-bottom:22px; }
+  .kicker { font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  .masthead h1 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(30px,7vw,44px); margin:6px 0 4px; letter-spacing:-.01em; }
+  .masthead .sub { color:var(--muted); font-size:15px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin:16px 0; }
+  .listen h2 { margin:0 0 4px; font-size:19px; }
+  .listen .dur { color:var(--muted); font-size:14px; margin-bottom:12px; }
+  .notice { background:var(--warn-bg); color:var(--warn-ink); border:1px solid var(--warn-line);
+    border-radius:12px; padding:12px 14px; font-size:14px; }
+  audio { width:100%; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+  .chip { font-size:13px; padding:6px 12px; border-radius:999px; background:var(--accent-soft); color:var(--accent);
+    border:1px solid transparent; font-weight:600; white-space:nowrap; }
+  .chip.warn { background:var(--warn-bg); color:var(--warn-ink); border-color:var(--warn-line); }
+  .chip.hi { background:var(--hi); color:var(--ink); border-color:var(--hi-line); }
+  .nowspeaking h2 { margin:0 0 12px; font-size:16px; color:var(--muted); font-weight:600; letter-spacing:.02em; }
+  #transcript p { margin:0 0 9px; color:var(--ink); }
+  #transcript p.redacted, #transcript span.redacted { font-style:italic; opacity:.5; color:var(--muted); }
+  .written h2 { font-family:Georgia,serif; font-size:22px; border-bottom:1px solid var(--line); padding-bottom:8px; margin:34px 0 4px; }
+  .story h3 { font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--accent); margin:22px 0 6px; }
+  .story ul { margin:0; padding-left:20px; }
+  .story li { margin:0 0 9px; }
+  .story a { color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line); font-size:13px; white-space:nowrap; }
+  .story a:hover { border-color:var(--accent); }
+  .foot { margin-top:36px; color:var(--muted); font-size:12px; text-align:center; }
+</style>
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker">🎙️ Your Morning Rundown</div>
+    <h1>Daily Briefing</h1>
+    <div class="sub">Friday, 11 December 2026 &middot; Athens</div>
+  </header>
+
+  <div class="card listen">
+    <h2>Today&rsquo;s brief</h2>
+    <div class="dur">Audio unavailable today</div>
+    <div class="notice">The text-to-speech service rejected our credentials again this morning (another 401 &ldquo;invalid API key&rdquo; response) &mdash; now the <strong>hundredth straight morning</strong>. The key is being <strong>rejected outright by the voice provider</strong>, so it has been <strong>revoked and needs re-issuing</strong>, with the new key placed in the routine&rsquo;s environment, before the morning voice can return. No player today; the written brief is below in full, with personal items kept off this page for privacy.</div>
+  </div>
+
+  <div class="chips">
+    <span class="chip warn">Security &middot; an account sign-in to confirm</span>
+    <span class="chip hi">Action &middot; a payment card to update</span>
+    <span class="chip">World &middot; Netanyahu out, Eisenkot in as Israel PM</span>
+    <span class="chip">World &middot; Iran shuts schools amid energy crisis</span>
+    <span class="chip">World &middot; Chess: Sindarov world champ at 21</span>
+    <span class="chip">AI &middot; Gemini in Chrome auto-applies your skills</span>
+    <span class="chip">Weather &middot; Cold, calm, dry &mdash; ~13&deg; midday</span>
+    <span class="chip">Gaming &middot; GTA&nbsp;VI sweeps the Game Awards</span>
+    <span class="chip">Learning &middot; <em>niveous</em>; octopus hearts</span>
+    <span class="chip warn">Audio &middot; TTS key invalid, needs re-issuing</span>
+  </div>
+
+  <div class="card nowspeaking">
+    <h2>The brief, in full</h2>
+    <div id="transcript">
+      <p>Morning, George &mdash; it&rsquo;s Friday, the eleventh of December, crisp and bright over Athens. Big one overnight: Benjamin Netanyahu is out as Israel&rsquo;s prime minister, with Gadi Eisenkot winning the vote to replace him. <span class="redacted">&mdash; personal items &mdash;</span> And gamers, the Game Awards wrapped overnight with one game absolutely running the table. <span class="redacted">&mdash; personal items &mdash;</span> Here&rsquo;s the rest.</p>
+      <p>Start with that Israel news, because it&rsquo;s seismic. Netanyahu&rsquo;s long run as prime minister is over &mdash; Eisenkot, a former army chief, won a Knesset confidence vote and is moving to form a government, which observers are calling a genuine turning point in Israeli politics. Meanwhile, Iran is shutting some schools and universities to save power, as electricity shortages bite in what&rsquo;s now nine months of war with the United States &mdash; ordinary life buckling under the strain. And a lighter one to balance it out: Uzbekistan&rsquo;s Javokhir Sindarov just became world chess champion at twenty-one, beating India&rsquo;s Gukesh in the thirteenth game to become one of the youngest champions ever crowned.</p>
+      <p>Over in tech, a genuinely useful little upgrade. Google&rsquo;s Gemini inside Chrome can now apply your saved &ldquo;skills&rdquo; automatically &mdash; teach it once how you like a task done, and it&rsquo;ll repeat the pattern without you asking each time. Handy if you basically live in the browser. On the quieter, thornier side, a Google engineer very publicly resigned over what he called the &ldquo;reckless pace&rdquo; of AI development &mdash; a rare crack of dissent from inside a big lab, and worth watching. As for the apps you actually use day to day &mdash; ChatGPT, Claude, Gemini, Grok &mdash; nothing new to install this morning.</p>
+      <p>Weather&rsquo;s kind to you today &mdash; cool, calm, and dry. It starts cold, around four degrees at dawn with a touch of frost, then climbs to a pleasant twelve or thirteen under midday sun. Clouds thicken through the evening and it slips back to about eight, but rain stays unlikely, and the wind&rsquo;s barely there all day. The sun clocks out early, just after ten past five.</p>
+      <p class="redacted">&mdash; personal items &mdash;</p>
+      <p>Quick health nudge &mdash; dry winter air sneaks up on you, so keep a glass of water within reach, especially if you&rsquo;re training or climbing later.</p>
+      <p>Now the fun part. The Game Awards wrapped overnight, and Grand Theft Auto Six didn&rsquo;t just win Game of the Year &mdash; it swept, taking around seven trophies including Best Game Direction, Rockstar&rsquo;s first in that category. Phantom Blade Zero grabbed Best Action, the gorgeous Mina the Hollower won Best Independent, and The Witcher Four walked off with Most Anticipated. Over on Epic, day two of the holiday giveaways is live &mdash; a fresh mystery free game to claim, with that twenty-eight-day sale running right alongside it.</p>
+      <p>And one for the brain. Your word today is <em>niveous</em> &mdash; n-i-v-e-o-u-s &mdash; meaning snowy, or resembling snow. And a fact to keep: an octopus has three hearts and blue blood, and two of those hearts actually stop beating whenever it swims &mdash; which is exactly why octopuses would rather crawl than swim.</p>
+      <p>That&rsquo;s your Friday &mdash; a political earthquake abroad, a calm bright day at home, and a late-night gaming sweep to catch up on. Go get after it.</p>
+    </div>
+  </div>
+
+  <div class="written">
+<section class="story">
+  <h3>World</h3>
+  <ul>
+    <li><strong>Netanyahu out; Eisenkot set to lead Israel.</strong> <strong>Benjamin Netanyahu&rsquo;s run as prime minister is over</strong> &mdash; former army chief <strong>Gadi Eisenkot won a Knesset confidence vote</strong> and is moving to form a government, a shift observers call a <strong>turning point</strong> in Israeli politics. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>Iran shuts schools to save power.</strong> Authorities are <strong>closing some schools and universities</strong> as <strong>electricity shortages deepen</strong> in what is now <strong>nine months of war with the US</strong> &mdash; everyday life strained by the energy crunch. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>Sindarov, 21, is world chess champion.</strong> Uzbekistan&rsquo;s <strong>Javokhir Sindarov</strong> beat India&rsquo;s <strong>Gukesh Dommaraju in game 13</strong> to take the title and become <strong>one of the youngest champions ever</strong>. <a href="https://www.aljazeera.com/sports/">Al Jazeera</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>AI &amp; Tech</h3>
+  <ul>
+    <li><strong>Gemini in Chrome auto-applies your saved &ldquo;skills.&rdquo;</strong> Google&rsquo;s browser assistant can now <strong>apply saved AI skills on its own</strong> &mdash; set up how you like a task done once, and it <strong>repeats the pattern without prompting</strong>. Useful if you work mostly in the browser. <a href="https://techcrunch.com/latest/">TechCrunch</a></li>
+    <li><strong>Google engineer quits over AI&rsquo;s &ldquo;reckless pace.&rdquo;</strong> A <strong>Google engineer resigned publicly</strong>, citing concern about <strong>how fast AI is being developed</strong> &mdash; a rare note of internal dissent. <a href="https://techcrunch.com/latest/">TechCrunch</a></li>
+    <li><strong>Flagship chat apps: quiet.</strong> No confirmed new release from <strong>ChatGPT, Claude, Gemini or Grok</strong> in the last day &mdash; nothing new to install. <a href="https://aiweekly.co/ai-news-today">AI Weekly</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Weather &mdash; Athens</h3>
+  <ul>
+    <li><strong>Cold, calm and dry.</strong> About <strong>4&deg;C at dawn</strong> with a touch of frost, up to a pleasant <strong>~12&ndash;13&deg;C</strong> under midday sun, slipping back to <strong>~8&deg;C by evening</strong> as cloud builds. <strong>Rain unlikely</strong> (only a modest chance late evening); <strong>winds light all day</strong>. <strong>Sunset ~5:10&nbsp;PM</strong>. <a href="https://wttr.in/Athens,Greece">wttr.in</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Personal &amp; Comms</h3>
+  <ul>
+    <li><strong>An account sign-in to confirm.</strong> A <strong>sign-in verification</strong> landed for one of your accounts, from a device near you &mdash; most likely you, but <strong>confirm it was you</strong> and, if not, change the password. (Details kept off this page for privacy; the one-time code should never be shared.)</li>
+    <li><strong>A payment card needs updating.</strong> A <strong>payment provider</strong> flags a <strong>card on file is about to expire</strong> &mdash; log in directly (not via the email) and update the expiry and security code before an auto-payment fails.</li>
+    <li><strong>Calendar couldn&rsquo;t be reached</strong> &mdash; no calendar connector is loaded in this session, so check your own schedule before planning the day. The rest of the inbox is receipts, confirmations and newsletters &mdash; nothing else needs a reply.</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Health</h3>
+  <ul>
+    <li>Dry winter air quietly pulls moisture out of you &mdash; keep a glass of water within reach and sip through the day, especially if you&rsquo;re training or climbing later. (No medical advice.)</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Gaming</h3>
+  <ul>
+    <li><strong><em>GTA&nbsp;VI</em> sweeps The Game Awards.</strong> <strong>Grand Theft Auto VI</strong> won <strong>Game of the Year</strong> and was the night&rsquo;s big winner with <strong>around seven awards</strong>, including <strong>Best Game Direction</strong> (Rockstar&rsquo;s first in the category). <a href="https://thegameawards.com/">The Game Awards</a> &middot; <a href="https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/">GameSpot</a></li>
+    <li><strong>Other top winners.</strong> <strong>Phantom Blade Zero</strong> &mdash; Best Action; <strong>Mina the Hollower</strong> &mdash; Best Independent; <strong>The Witcher IV</strong> &mdash; Most Anticipated. <a href="https://hypebeast.com/2026/12/the-game-awards-2026-full-list-winners">Full list</a></li>
+    <li><strong>Epic holiday giveaways &mdash; day two.</strong> A <strong>fresh mystery free game</strong> is live to claim, with Epic&rsquo;s <strong>28-day Holiday Sale</strong> running alongside. <a href="https://store.epicgames.com/en-US/free-games">Epic Games Store</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Learning</h3>
+  <ul>
+    <li><strong>Word of the day: <em>niveous</em></strong> (adj.) &mdash; snowy; resembling snow. <em>A niveous dusting settled on the peaks north of the city.</em> <a href="https://en.wiktionary.org/wiki/niveous">Wiktionary</a></li>
+    <li><strong>Fact to keep.</strong> An <strong>octopus has three hearts and blue blood</strong> &mdash; and <strong>two of those hearts stop beating when it swims</strong>, which is why octopuses generally prefer to crawl. <a href="https://www.si.edu/newsdesk/snapshot/octopus-has-three-hearts">Smithsonian</a></li>
+  </ul>
+</section>
+  </div>
+
+  <div class="foot">Generated automatically &middot; audio unavailable today (TTS auth failed &mdash; API key invalid/revoked, needs re-issuing; 100th straight day) &middot; email &amp; calendar content kept off this page for privacy.</div>
+</div>
