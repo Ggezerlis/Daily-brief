@@ -1,0 +1,153 @@
+<title>Daily Briefing</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙️</text></svg>">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+      --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+      --hi:#3a3316; --hi-line:#6e6132;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+    --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+    --hi:#3a3316; --hi-line:#6e6132;
+  }
+  :root[data-theme="light"] {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:28px 20px 64px; }
+  .masthead { border-bottom:2px solid var(--ink); padding-bottom:14px; margin-bottom:22px; }
+  .kicker { font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  .masthead h1 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(30px,7vw,44px); margin:6px 0 4px; letter-spacing:-.01em; }
+  .masthead .sub { color:var(--muted); font-size:15px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin:16px 0; }
+  .listen h2 { margin:0 0 4px; font-size:19px; }
+  .listen .dur { color:var(--muted); font-size:14px; margin-bottom:12px; }
+  .notice { background:var(--warn-bg); color:var(--warn-ink); border:1px solid var(--warn-line);
+    border-radius:12px; padding:12px 14px; font-size:14px; }
+  audio { width:100%; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+  .chip { font-size:13px; padding:6px 12px; border-radius:999px; background:var(--accent-soft); color:var(--accent);
+    border:1px solid transparent; font-weight:600; white-space:nowrap; }
+  .chip.warn { background:var(--warn-bg); color:var(--warn-ink); border-color:var(--warn-line); }
+  .chip.hi { background:var(--hi); color:var(--ink); border-color:var(--hi-line); }
+  .nowspeaking h2 { margin:0 0 12px; font-size:16px; color:var(--muted); font-weight:600; letter-spacing:.02em; }
+  #transcript p { margin:0 0 9px; color:var(--ink); }
+  #transcript p.redacted, #transcript span.redacted { font-style:italic; opacity:.5; color:var(--muted); }
+  .written h2 { font-family:Georgia,serif; font-size:22px; border-bottom:1px solid var(--line); padding-bottom:8px; margin:34px 0 4px; }
+  .story h3 { font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--accent); margin:22px 0 6px; }
+  .story ul { margin:0; padding-left:20px; }
+  .story li { margin:0 0 9px; }
+  .story a { color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line); font-size:13px; white-space:nowrap; }
+  .story a:hover { border-color:var(--accent); }
+  .foot { margin-top:36px; color:var(--muted); font-size:12px; text-align:center; }
+</style>
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker">🎙️ Your Morning Rundown</div>
+    <h1>Daily Briefing</h1>
+    <div class="sub">Saturday, 12 December 2026 &middot; Athens</div>
+  </header>
+
+  <div class="card listen">
+    <h2>Today&rsquo;s brief</h2>
+    <div class="dur">Audio unavailable today</div>
+    <div class="notice">The text-to-speech service rejected our credentials again this morning (another 401 &ldquo;invalid API key&rdquo; response) &mdash; now the <strong>hundred-and-first straight morning</strong>. Notably, the voice account itself is <strong>active and billing normally</strong> and credits are being used, so the problem is squarely the <strong>API key stored in this routine&rsquo;s environment</strong>: it is stale/revoked and needs to be <strong>re-issued and replaced in the environment</strong> before the morning voice can return. No player today; the written brief is below in full, with personal items kept off this page for privacy.</div>
+  </div>
+
+  <div class="chips">
+    <span class="chip warn">Action &middot; if you fly Ryanair, reset your password</span>
+    <span class="chip">World &middot; Putin &amp; Zelensky back a holiday ceasefire</span>
+    <span class="chip">World &middot; Ryanair breach hits ~500k customers</span>
+    <span class="chip">Science &middot; the gene behind backflipping pigeons</span>
+    <span class="chip">AI &middot; Anthropic&rsquo;s Tom Brown: a kids&rsquo; stake in AI</span>
+    <span class="chip">Weather &middot; Grey, mild &mdash; ~14&ndash;15&deg; midday, drizzle later</span>
+    <span class="chip">Gaming &middot; Epic day-3 mystery game + sale</span>
+    <span class="chip">Learning &middot; <em>smirr</em>; the 1&middot;3&middot;5 rule</span>
+    <span class="chip warn">Audio &middot; TTS key invalid, needs re-issuing</span>
+  </div>
+
+  <div class="card nowspeaking">
+    <h2>The brief, in full</h2>
+    <div id="transcript">
+      <p>Morning, George &mdash; it&rsquo;s Saturday, the twelfth of December, grey and mild over Athens. Two things up top. Those Ukraine peace talks just took a genuinely hopeful turn, with both Putin and Zelensky now backing the idea of a holiday ceasefire. And if you fly Ryanair, go reset your password &mdash; they&rsquo;ve just confirmed a breach hitting around half a million customers. <span class="redacted">&mdash; personal items &mdash;</span> Here&rsquo;s the rest.</p>
+      <p>Let&rsquo;s start with Ukraine, because it&rsquo;s the most hopeful thing on the wire in a while. Remember those peace talks from midweek? There&rsquo;s real movement &mdash; both Vladimir Putin and Volodymyr Zelensky have now signalled support for a holiday ceasefire, the first time the two sides have lined up behind the same idea in months. Nothing&rsquo;s signed, and Russian strikes haven&rsquo;t stopped, but it&rsquo;s a genuine opening, and the first in a long time.</p>
+      <p>Closer to your wallet: Ryanair has confirmed a data breach affecting roughly five hundred thousand customers. Exactly what leaked is still thin on detail, but the drill&rsquo;s the same &mdash; if you&rsquo;ve got an account, change the password, and stay sharp for booking-themed phishing emails over the next few weeks.</p>
+      <p>And one for the science-is-wonderful file: researchers think they&rsquo;ve pinned down the single broken gene behind so-called roller pigeons &mdash; the birds that tumble backwards in mid-air, somersaulting as they fly. One tiny genetic glitch sitting behind one of the oddest behaviours in the animal kingdom. Nature&rsquo;s weird, and that&rsquo;s the good news.</p>
+      <p>Over in tech, still no new big model to install &mdash; ChatGPT, Claude, Gemini and Grok are all quiet this morning, so nothing to update. The more interesting story is a human one: Anthropic co-founder Tom Brown is reportedly setting up a way for kids to own a slice of the AI boom &mdash; essentially handing the next generation a financial stake in the thing that&rsquo;s busy reshaping their world. Unusual, and worth watching how it&rsquo;s actually structured. And a fun one to close &mdash; a Zoox co-founder has unveiled a shape-shifting delivery robot that physically changes its form depending on the cargo it&rsquo;s carrying. Sci-fi sidewalks, incoming.</p>
+      <p>Weather&rsquo;s a grey, mild, duvet sort of day. Overcast and around six or seven degrees to start, climbing to a comfortable fourteen or fifteen by mid-afternoon under thick cloud, then cooling back toward nine come evening. After dark the wind picks up and there&rsquo;s a fair chance of light drizzle by nine or so. The sun clocks out at six minutes past five.</p>
+      <p class="redacted">&mdash; personal items &mdash;</p>
+      <p>Quick health nudge &mdash; keep water within reach today; heating dries you out even when it&rsquo;s damp outside, more so if you&rsquo;re climbing later.</p>
+      <p>On the gaming front, Epic&rsquo;s holiday giveaway rolls into day three &mdash; there&rsquo;s a fresh mystery free game to claim today, and it only hangs around a short while, so grab it when you&rsquo;re next at the desk. That twenty-eight-day holiday sale is still running right alongside it.</p>
+      <p>Two for the brain. Today&rsquo;s word is <em>smirr</em> &mdash; s-m-i-r-r &mdash; a lovely Scots word for fine, misty drizzle, which is basically your forecast tonight. You might say, a soft smirr hung over the Acropolis at dusk. And a productivity trick worth trying: the one-three-five rule. Each morning, pick one big task, three medium ones, and five small ones &mdash; and that&rsquo;s your whole day, nothing more. It stops the to-do list from quietly turning into a wish list.</p>
+      <p>That&rsquo;s your Saturday &mdash; a hopeful turn in the war talks, a lazy grey sky, and a mystery game to claim. Ease into it.</p>
+    </div>
+  </div>
+
+  <div class="written">
+<section class="story">
+  <h3>World</h3>
+  <ul>
+    <li><strong>Putin and Zelensky back a holiday ceasefire.</strong> In the clearest sign of movement in months, <strong>both leaders have signalled support</strong> for a <strong>proposed holiday ceasefire</strong> in Ukraine &mdash; nothing is signed and Russian strikes continue, but it is <strong>a genuine opening</strong>. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>Ryanair confirms a data breach.</strong> The airline says a breach <strong>affected roughly 500,000 customers</strong>. Details on exactly what leaked are still thin &mdash; <strong>change your password</strong> if you have an account, and <strong>watch for booking-themed phishing</strong>. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>The gene behind backflipping pigeons.</strong> Researchers report a <strong>single broken gene</strong> appears to drive the mid-air backward somersaults of <strong>&ldquo;roller&rdquo; pigeons</strong> &mdash; one tiny glitch behind one of the animal kingdom&rsquo;s oddest behaviours. <a href="https://www.sciencenews.org/">Science News</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>AI &amp; Tech</h3>
+  <ul>
+    <li><strong>Flagship chat apps: quiet.</strong> No confirmed new release from <strong>ChatGPT, Claude, Gemini or Grok</strong> in the last day &mdash; nothing new to install. <a href="https://techcrunch.com/latest/">TechCrunch</a></li>
+    <li><strong>Anthropic&rsquo;s Tom Brown wants kids to own a slice of AI.</strong> The <strong>co-founder is reportedly building a way to give children a financial stake</strong> in the AI boom &mdash; an unusual move worth watching for how it&rsquo;s structured. <a href="https://techcrunch.com/latest/">TechCrunch</a></li>
+    <li><strong>A shape-shifting delivery robot.</strong> A <strong>Zoox co-founder unveiled a delivery robot</strong> that <strong>physically changes its form</strong> depending on the cargo it carries. <a href="https://techcrunch.com/latest/">TechCrunch</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Weather &mdash; Athens</h3>
+  <ul>
+    <li><strong>Grey and mild.</strong> Overcast and <strong>~6&ndash;7&deg;C</strong> to start, up to a comfortable <strong>~14&ndash;15&deg;C</strong> by mid-afternoon under thick cloud, cooling back toward <strong>~9&deg;C</strong> in the evening. <strong>Light drizzle likely after ~9&nbsp;PM</strong> with <strong>a gusty wind picking up after dark</strong>. <strong>Sunset ~5:06&nbsp;PM</strong>. <a href="https://wttr.in/Athens,Greece">wttr.in</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Personal &amp; Comms</h3>
+  <ul>
+    <li><strong>Calendar couldn&rsquo;t be reached</strong> &mdash; no calendar connector is loaded in this session, so check your own schedule before planning the weekend.</li>
+    <li><strong>Inbox is quiet.</strong> A <strong>subscription payment went through</strong> (a routine receipt, nothing to do) and there&rsquo;s <strong>one webinar invite for next week</strong> on your radar. <strong>No security alerts, no deadlines, nothing awaiting a reply.</strong> (Details kept off this page for privacy.)</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Health</h3>
+  <ul>
+    <li>Indoor heating dries you out even on a damp day &mdash; keep a glass of water within reach and sip through the day, especially if you&rsquo;re climbing later. (No medical advice.)</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Gaming &amp; Deals</h3>
+  <ul>
+    <li><strong>Epic holiday giveaway &mdash; day three.</strong> A <strong>fresh mystery free game</strong> is live to claim (each one sticks around only a short while), with Epic&rsquo;s <strong>28-day Holiday Sale</strong> running alongside through early January. <a href="https://store.epicgames.com/en-US/free-games">Epic Games Store</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Learning</h3>
+  <ul>
+    <li><strong>Word of the day: <em>smirr</em></strong> (n., Scots) &mdash; fine, misty drizzle. <em>A soft smirr hung over the Acropolis at dusk.</em> <a href="https://en.wiktionary.org/wiki/smirr">Wiktionary</a></li>
+    <li><strong>Productivity: the 1&middot;3&middot;5 rule.</strong> Each morning, plan <strong>one big task, three medium, and five small</strong> &mdash; that&rsquo;s your whole day. It keeps the to-do list from becoming a wish list. <a href="https://www.themuse.com/advice/a-better-to-do-list-the-135-rule">The Muse</a></li>
+  </ul>
+</section>
+  </div>
+
+  <div class="foot">Generated automatically &middot; audio unavailable today (TTS auth failed &mdash; API key invalid/revoked while the voice account bills normally; needs re-issuing; 101st straight day) &middot; email &amp; calendar content kept off this page for privacy.</div>
+</div>
