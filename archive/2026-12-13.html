@@ -1,0 +1,153 @@
+<title>Daily Briefing</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙️</text></svg>">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+      --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+      --hi:#3a3316; --hi-line:#6e6132;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+    --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+    --hi:#3a3316; --hi-line:#6e6132;
+  }
+  :root[data-theme="light"] {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:28px 20px 64px; }
+  .masthead { border-bottom:2px solid var(--ink); padding-bottom:14px; margin-bottom:22px; }
+  .kicker { font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  .masthead h1 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(30px,7vw,44px); margin:6px 0 4px; letter-spacing:-.01em; }
+  .masthead .sub { color:var(--muted); font-size:15px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin:16px 0; }
+  .listen h2 { margin:0 0 4px; font-size:19px; }
+  .listen .dur { color:var(--muted); font-size:14px; margin-bottom:12px; }
+  .notice { background:var(--warn-bg); color:var(--warn-ink); border:1px solid var(--warn-line);
+    border-radius:12px; padding:12px 14px; font-size:14px; }
+  audio { width:100%; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+  .chip { font-size:13px; padding:6px 12px; border-radius:999px; background:var(--accent-soft); color:var(--accent);
+    border:1px solid transparent; font-weight:600; white-space:nowrap; }
+  .chip.warn { background:var(--warn-bg); color:var(--warn-ink); border-color:var(--warn-line); }
+  .chip.hi { background:var(--hi); color:var(--ink); border-color:var(--hi-line); }
+  .nowspeaking h2 { margin:0 0 12px; font-size:16px; color:var(--muted); font-weight:600; letter-spacing:.02em; }
+  #transcript p { margin:0 0 9px; color:var(--ink); }
+  #transcript p.redacted, #transcript span.redacted { font-style:italic; opacity:.5; color:var(--muted); }
+  .written h2 { font-family:Georgia,serif; font-size:22px; border-bottom:1px solid var(--line); padding-bottom:8px; margin:34px 0 4px; }
+  .story h3 { font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--accent); margin:22px 0 6px; }
+  .story ul { margin:0; padding-left:20px; }
+  .story li { margin:0 0 9px; }
+  .story a { color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line); font-size:13px; white-space:nowrap; }
+  .story a:hover { border-color:var(--accent); }
+  .foot { margin-top:36px; color:var(--muted); font-size:12px; text-align:center; }
+</style>
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker">🎙️ Your Morning Rundown</div>
+    <h1>Daily Briefing</h1>
+    <div class="sub">Sunday, 13 December 2026 &middot; Athens</div>
+  </header>
+
+  <div class="card listen">
+    <h2>Today&rsquo;s brief</h2>
+    <div class="dur">Audio unavailable today</div>
+    <div class="notice">The text-to-speech service rejected our credentials again this morning (another 401 &ldquo;invalid API key&rdquo; response) &mdash; now the <strong>hundred-and-second straight morning</strong>. The voice account itself is <strong>active and billing normally</strong> (a fresh payment receipt landed just yesterday), so the problem is squarely the <strong>API key stored in this routine&rsquo;s environment</strong>: it is stale/revoked and needs to be <strong>re-issued and replaced in the environment</strong> before the morning voice can return. No player today; the written brief is below in full, with personal items kept off this page for privacy.</div>
+  </div>
+
+  <div class="chips">
+    <span class="chip">World &middot; Mosque attack in Milwaukee draws condemnation</span>
+    <span class="chip">Science &middot; Bennu asteroid yields life&rsquo;s building blocks</span>
+    <span class="chip">World &middot; Iran rebuilds air defences; US blockade bites</span>
+    <span class="chip">AI &middot; Ex-OpenAI &amp; Anthropic safety insiders go to lawmakers</span>
+    <span class="chip">AI &middot; OpenAI&rsquo;s revenue growth reportedly slows</span>
+    <span class="chip">Weather &middot; Cold, dry, bright &mdash; ~10&deg; midday, frosty tomorrow</span>
+    <span class="chip">Gaming &middot; Epic&rsquo;s daily mystery free game + sale</span>
+    <span class="chip">Learning &middot; <em>crepuscular</em>; name your output format</span>
+    <span class="chip warn">Audio &middot; TTS key invalid, needs re-issuing</span>
+  </div>
+
+  <div class="card nowspeaking">
+    <h2>The brief, in full</h2>
+    <div id="transcript">
+      <p>Morning, George &mdash; it&rsquo;s Sunday, the thirteenth of December, cold, dry and bright over Athens. Nothing urgent on your plate today, so here&rsquo;s what actually matters. Overseas, a mosque in Milwaukee was attacked and it&rsquo;s drawing condemnation right across the spectrum. And in the science-is-wonderful file, the asteroid Bennu just handed researchers a real piece of the origins-of-life puzzle. <span class="redacted">&mdash; personal items &mdash;</span> Otherwise, the day&rsquo;s your own.</p>
+      <p>Let&rsquo;s start overseas. A shooting at a mosque in Milwaukee &mdash; the Islamic Dawah Center &mdash; has drawn condemnation across the political spectrum, with President Trump calling it a terrible event. It lands amid a grim run of attacks on American Muslim communities this year, and it&rsquo;s reignited the question of how the country protects places of worship. Details are still coming in, so treat the early specifics with a bit of care.</p>
+      <p>Meanwhile, the Gulf story keeps grinding on. Remember the standoff around Iran? Tehran now says it&rsquo;s rebuilt the air defences it lost in the fighting, while Washington claims its blockade has choked off Iranian oil shipments to China. Neither side&rsquo;s backing down, and the Strait of Hormuz stays the pressure point for the world&rsquo;s oil &mdash; so keep half an eye on it if petrol prices start to wobble.</p>
+      <p>And the good stuff: scientists studying dust the OSIRIS-REx mission scooped off the asteroid Bennu have found phosphoesters &mdash; the phosphorus-based building blocks that sit right at the heart of DNA and cell membranes. In plain terms, some of the chemistry life is built from was floating around the early solar system. It doesn&rsquo;t prove life came from space, but it&rsquo;s one more clue that the ingredients were everywhere.</p>
+      <p>Over in tech, still no new flagship to install &mdash; ChatGPT, Claude, Gemini and Grok are all quiet this weekend. The more interesting thread is a human one: a group of former safety researchers from OpenAI and Anthropic have gone to lawmakers, asking them to rein in the very companies they used to work for. Rare, pointed, and a sign the insider worry isn&rsquo;t fading. And on OpenAI itself &mdash; there&rsquo;s reporting that its revenue growth has slowed sharply. Still enormous, but the rocket-ship curve may be levelling, which matters for the whole funding-fuelled race.</p>
+      <p>Weather&rsquo;s a proper crisp winter day. Cloudy and around seven degrees first thing, brightening to a mostly-sunny ten by mid-afternoon, then clearing and cooling hard toward four after dark. Barely a drop of rain &mdash; maybe a whisper overnight &mdash; and the northerly wind that&rsquo;s gusting this morning eases right off through the day. The sun clocks out at six minutes past five, and tomorrow turns colder still, with a frosty start.</p>
+      <p class="redacted">&mdash; personal items &mdash;</p>
+      <p>Quick health nudge &mdash; it&rsquo;s dry and the heating&rsquo;s on, which quietly dehydrates you, so keep water within reach today, especially if you&rsquo;re heading to the wall.</p>
+      <p>On the gaming front, Epic&rsquo;s holiday giveaway rolls on &mdash; there&rsquo;s another mystery free game to claim today, and like the others it only sticks around a short while, so grab it when you&rsquo;re next at the desk. That twenty-eight-day holiday sale is still running right alongside it through early January.</p>
+      <p>Two for the brain. Today&rsquo;s word is <em>crepuscular</em> &mdash; relating to twilight, that dim half-light between day and night. You might say, a crepuscular glow settled over the rooftops as the sun dipped. And an AI tip worth trying: when you ask a model for something, name the exact shape you want &mdash; a table, a bulleted list, a one-line summary &mdash; and you&rsquo;ll get answers that are far easier to actually use.</p>
+      <p>That&rsquo;s your Sunday &mdash; cold and bright, no demands, and a mystery game waiting. Ease into it.</p>
+    </div>
+  </div>
+
+  <div class="written">
+<section class="story">
+  <h3>World</h3>
+  <ul>
+    <li><strong>Mosque attack in Milwaukee draws condemnation.</strong> A shooting at the city&rsquo;s <strong>Islamic Dawah Center</strong> has drawn responses <strong>across the political spectrum</strong>, with <strong>President Trump calling it a terrible event</strong>. It follows a grim run of attacks on US Muslim communities this year; early details are still firming up. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>Iran rebuilds air defences as US blockade bites.</strong> Tehran says it has <strong>restored the air defences lost in the fighting</strong>, while Washington claims its <strong>blockade has cut Iranian oil shipments to China</strong>. The <strong>Strait of Hormuz</strong> remains the key pressure point for global oil. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>Bennu asteroid yields life&rsquo;s building blocks.</strong> Studying dust returned by <strong>OSIRIS-REx</strong>, scientists found <strong>phosphoesters</strong> &mdash; phosphorus-based compounds central to <strong>DNA and cell membranes</strong> &mdash; evidence that life&rsquo;s chemistry was present in the early solar system. <a href="https://www.sciencedaily.com/">ScienceDaily</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>AI &amp; Tech</h3>
+  <ul>
+    <li><strong>Flagship chat apps: quiet.</strong> No confirmed new release from <strong>ChatGPT, Claude, Gemini or Grok</strong> over the weekend &mdash; nothing new to install. <a href="https://techcrunch.com/latest/">TechCrunch</a></li>
+    <li><strong>Ex-OpenAI and Anthropic safety insiders go to lawmakers.</strong> Former safety staff from <strong>both labs are asking legislators for stricter oversight</strong> of their old employers &mdash; a rare, pointed sign of lingering internal concern. <a href="https://techcrunch.com/latest/">TechCrunch</a></li>
+    <li><strong>OpenAI&rsquo;s revenue growth reportedly slows.</strong> Reports indicate <strong>OpenAI&rsquo;s revenue growth has slowed sharply</strong> &mdash; still huge, but a possible levelling of the curve that matters for the whole funding-fuelled race. <a href="https://techcrunch.com/latest/">TechCrunch</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Weather &mdash; Athens</h3>
+  <ul>
+    <li><strong>Cold, dry and bright.</strong> Cloudy and <strong>~7&deg;C</strong> first thing, up to a mostly-sunny <strong>~10&deg;C</strong> by mid-afternoon, then clearing and cooling to <strong>~4&deg;C</strong> after dark. <strong>Rain unlikely</strong> (a slim overnight chance); a <strong>gusty northerly early</strong> easing through the day. <strong>Sunset ~5:06&nbsp;PM</strong>. <strong>Colder tomorrow with a frosty start.</strong> <a href="https://wttr.in/Athens,Greece">wttr.in</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Personal &amp; Comms</h3>
+  <ul>
+    <li><strong>Calendar couldn&rsquo;t be reached</strong> &mdash; no calendar connector is loaded in this session, so check your own schedule before making weekend plans.</li>
+    <li><strong>Inbox is calm.</strong> <strong>No security alerts and nothing awaiting a reply.</strong> One <strong>webinar invite for Tuesday</strong> is worth a glance; the rest is receipts and newsletters, safe to leave. (Details kept off this page for privacy.)</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Health</h3>
+  <ul>
+    <li>A dry day with the heating on quietly dehydrates you &mdash; keep a glass of water within reach and sip through the day, especially if you&rsquo;re climbing later. (No medical advice.)</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Gaming &amp; Deals</h3>
+  <ul>
+    <li><strong>Epic holiday giveaway continues.</strong> A <strong>fresh mystery free game</strong> is live to claim today (each sticks around only a short while), with Epic&rsquo;s <strong>28-day Holiday Sale</strong> running alongside through early January. <a href="https://store.epicgames.com/en-US/free-games">Epic Games Store</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Learning</h3>
+  <ul>
+    <li><strong>Word of the day: <em>crepuscular</em></strong> (adj.) &mdash; relating to or resembling twilight; dim. <em>A crepuscular glow settled over the rooftops as the sun dipped.</em> <a href="https://en.wiktionary.org/wiki/crepuscular">Wiktionary</a></li>
+    <li><strong>AI tip: name the output format.</strong> When you ask a model for something, <strong>specify the exact shape you want</strong> &mdash; a table, a bulleted list, a one-line summary &mdash; and you&rsquo;ll get answers that are far easier to use. <a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview">Anthropic prompt guide</a></li>
+  </ul>
+</section>
+  </div>
+
+  <div class="foot">Generated automatically &middot; audio unavailable today (TTS auth failed &mdash; API key invalid/revoked while the voice account bills normally; needs re-issuing; 102nd straight day) &middot; email &amp; calendar content kept off this page for privacy.</div>
+</div>
