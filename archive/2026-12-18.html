@@ -1,0 +1,155 @@
+<title>Daily Briefing</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙️</text></svg>">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+      --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+      --hi:#3a3316; --hi-line:#6e6132;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+    --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+    --hi:#3a3316; --hi-line:#6e6132;
+  }
+  :root[data-theme="light"] {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:28px 20px 64px; }
+  .masthead { border-bottom:2px solid var(--ink); padding-bottom:14px; margin-bottom:22px; }
+  .kicker { font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  .masthead h1 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(30px,7vw,44px); margin:6px 0 4px; letter-spacing:-.01em; }
+  .masthead .sub { color:var(--muted); font-size:15px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin:16px 0; }
+  .listen h2 { margin:0 0 4px; font-size:19px; }
+  .listen .dur { color:var(--muted); font-size:14px; margin-bottom:12px; }
+  .notice { background:var(--warn-bg); color:var(--warn-ink); border:1px solid var(--warn-line);
+    border-radius:12px; padding:12px 14px; font-size:14px; }
+  audio { width:100%; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+  .chip { font-size:13px; padding:6px 12px; border-radius:999px; background:var(--accent-soft); color:var(--accent);
+    border:1px solid transparent; font-weight:600; white-space:nowrap; }
+  .chip.warn { background:var(--warn-bg); color:var(--warn-ink); border-color:var(--warn-line); }
+  .chip.hi { background:var(--hi); color:var(--ink); border-color:var(--hi-line); }
+  .nowspeaking h2 { margin:0 0 12px; font-size:16px; color:var(--muted); font-weight:600; letter-spacing:.02em; }
+  #transcript p { margin:0 0 9px; color:var(--ink); }
+  #transcript p.redacted, #transcript span.redacted { font-style:italic; opacity:.5; color:var(--muted); }
+  .written h2 { font-family:Georgia,serif; font-size:22px; border-bottom:1px solid var(--line); padding-bottom:8px; margin:34px 0 4px; }
+  .story h3 { font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--accent); margin:22px 0 6px; }
+  .story ul { margin:0; padding-left:20px; }
+  .story li { margin:0 0 9px; }
+  .story a { color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line); font-size:13px; white-space:nowrap; }
+  .story a:hover { border-color:var(--accent); }
+  .foot { margin-top:36px; color:var(--muted); font-size:12px; text-align:center; }
+</style>
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker">🎙️ Your Morning Rundown</div>
+    <h1>Daily Briefing</h1>
+    <div class="sub">Friday, 18 December 2026 &middot; Athens</div>
+  </header>
+
+  <div class="card listen">
+    <h2>Today&rsquo;s brief</h2>
+    <div class="dur">Audio unavailable today</div>
+    <div class="notice">The text-to-speech service rejected our credentials again this morning (another 401 &ldquo;invalid API key&rdquo; response) &mdash; now the <strong>hundred-and-seventh straight morning</strong>. The voice account itself appears <strong>active and billing normally</strong>, so the blocker is squarely the <strong>API key stored in this routine&rsquo;s environment</strong>: it is stale or revoked and needs to be <strong>re-issued and swapped into the environment</strong> before the morning voice can come back. (The automation&rsquo;s safety classifier also blocked the voice call this morning as a separate matter.) No player today; the written brief is below in full, with personal items kept off this page for privacy.</div>
+  </div>
+
+  <div class="chips">
+    <span class="chip hi">Action &middot; 1 new subscription to review</span>
+    <span class="chip">World &middot; Iran hits 8 tankers in a single day</span>
+    <span class="chip">World &middot; Pristine Big Bang galaxy found</span>
+    <span class="chip">World &middot; Romania foils Russia-linked sabotage</span>
+    <span class="chip">AI &middot; Google&rsquo;s new real-time voice models</span>
+    <span class="chip">AI &middot; Anthropic ships a Rust SDK (beta)</span>
+    <span class="chip">Weather &middot; Cold start, grey ~14&deg; afternoon</span>
+    <span class="chip">Gaming &middot; Epic daily free game; sale to Jan&nbsp;7</span>
+    <span class="chip">Learning &middot; <em>apricity</em>; hardest-task-first</span>
+    <span class="chip warn">Audio &middot; TTS key invalid, needs re-issuing</span>
+  </div>
+
+  <div class="card nowspeaking">
+    <h2>The brief, in full</h2>
+    <div id="transcript">
+      <p>Morning, George &mdash; it&rsquo;s Friday, the eighteenth of December. Three things up top: the Strait of Hormuz just jumped a gear, with Iran hitting eight tankers in a single day; Google&rsquo;s real-time voice AI took a real leap overnight; and Athens hands you a cold, bright start that clouds over by afternoon. <span class="redacted">&mdash; personal items &mdash;</span></p>
+      <p>Let&rsquo;s go overseas. The big one is Hormuz. Remember those Iranian threats against tankers from a few days back? It&rsquo;s not a threat anymore &mdash; Iran struck at least eight oil tankers in a single day, the heaviest one-day tally since the war with Israel kicked off. Six were hauling crude, so brace for jittery oil markets and a lot of very nervous shipping through that strait.</p>
+      <p>Now something lovelier, from the other end of the universe: astronomers stumbled onto a pristine little galaxy made almost entirely of hydrogen and helium &mdash; basically untouched leftovers from the Big Bang, a fossil from the dawn of everything, and a rare clean window into how the first galaxies formed.</p>
+      <p>And closer to home, Romania says it foiled several sabotage attempts it&rsquo;s pinning on Russia &mdash; another reminder that Europe&rsquo;s so-called quiet front is anything but.</p>
+      <p>In tech, the interesting moves were all about voice. Google shipped two new real-time models. One, Gemini Live Duplex, keeps listening and watching while it&rsquo;s talking, so you can actually cut it off mid-sentence like a real person &mdash; no more polite turn-taking. The other handles seventy-plus languages. If voice assistants have always felt maddeningly robotic to you, this is the fix landing. On your side of the fence, Anthropic quietly dropped a Rust SDK in beta &mdash; handy if you ever want to wire Claude into something lower-level and fast. ChatGPT and Grok stayed quiet on new consumer models, so nothing fresh to install from those two today.</p>
+      <p>Weather in Athens. You&rsquo;re waking to a cold, still morning &mdash; around five or six degrees with a bit of haze, so wrap up on the way out. It warms to thirteen or fourteen by the afternoon, but skip yesterday&rsquo;s sunshine: it clouds over and stays grey into the evening, sliding back toward nine after dark. Rain&rsquo;s low, winds are light, and the sun clocks out at eight minutes past five.</p>
+      <p class="redacted">&mdash; personal items &mdash;</p>
+      <p>Health nudge &mdash; cold, dry air plus a session at the wall pulls water out of you fast, so keep a glass handy and sip through the day.</p>
+      <p>On the gaming front, Epic&rsquo;s running a daily mystery giveaway through the holidays &mdash; a different free game every single day, each one yours to claim for only about twenty-four hours. So today&rsquo;s is live right now and gone by tomorrow; grab it before you forget. The holiday sale itself runs until the seventh of January, so there&rsquo;s no rush on the discounts.</p>
+      <p>Two for the brain. Today&rsquo;s word is <em>apricity</em> &mdash; a lovely, half-forgotten English word for the warmth of the sun on a winter&rsquo;s day, which is exactly the morning you&rsquo;ve got. And a productivity nudge: hit your hardest task first, before email or messages &mdash; that first hour is when your focus is sharpest, and spending it reacting to other people is the quietest way to lose a whole day.</p>
+      <p>That&rsquo;s your Friday &mdash; bright then grey, a tanker crisis worth watching, and one subscription to check. Go get it.</p>
+    </div>
+  </div>
+
+  <div class="written">
+<section class="story">
+  <h3>World</h3>
+  <ul>
+    <li><strong>Iran strikes eight tankers in a single day.</strong> Attacks in the Gulf hit <strong>at least eight oil tankers in 24 hours</strong> &mdash; six carrying crude &mdash; the <strong>highest daily total since the US&ndash;Israel war on Iran began</strong>, escalating the earlier threats over the Strait of Hormuz and rattling oil and shipping. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>Science: a pristine galaxy from the Big Bang.</strong> Astronomers accidentally found an <strong>extremely primitive galaxy made almost entirely of hydrogen and helium</strong> &mdash; nearly untouched material left over from the <strong>Big Bang</strong>, a rare window into how the first galaxies formed. <a href="https://www.sciencedaily.com/news/top/science/">ScienceDaily</a></li>
+    <li><strong>Romania foils Russia-linked sabotage.</strong> Bucharest says it <strong>stopped several sabotage attempts it attributes to Russia</strong> &mdash; the latest sign of hybrid pressure on Europe&rsquo;s eastern flank. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>AI &amp; Tech</h3>
+  <ul>
+    <li><strong>Google ships real-time voice models.</strong> <strong>Gemini Live Duplex</strong> keeps <strong>listening and watching while it speaks</strong> (so you can interrupt it naturally), and <strong>Gemini Live</strong> supports <strong>70+ languages</strong> &mdash; a real step past turn-based voice assistants. <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/">The Neuron</a></li>
+    <li><strong>Anthropic releases a Rust SDK (beta).</strong> A <strong>public-beta toolkit</strong> for calling the Messages API and managed agents from <strong>Rust</strong> &mdash; useful if you want Claude wired into lower-level, high-performance code. <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/">The Neuron</a></li>
+    <li><strong>ChatGPT &amp; Grok: quiet.</strong> No confirmed new <strong>consumer model</strong> from OpenAI or xAI in the last 24 hours &mdash; nothing new to install from those two today. <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/">The Neuron</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Weather &mdash; Athens</h3>
+  <ul>
+    <li><strong>Cold start, mild but grey afternoon.</strong> A <strong>cold, hazy morning ~5&ndash;6&deg;C</strong> (feels ~3&deg;C) warming to <strong>~13&ndash;14&deg;C by afternoon</strong> under <strong>overcast skies</strong> (no repeat of yesterday&rsquo;s sun), then <strong>~9&deg;C after dark</strong>. <strong>Rain low (~15%)</strong>, <strong>light winds</strong>. <strong>Sunset ~5:08&nbsp;PM</strong>. <a href="https://wttr.in/Athens,Greece">wttr.in</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Personal &amp; Comms</h3>
+  <ul>
+    <li><strong>1 new subscription to review.</strong> A <strong>recurring subscription started on your account yesterday</strong> &mdash; worth a glance today if it wasn&rsquo;t intentional, before it bills again. (Details kept off this page for privacy.)</li>
+    <li><strong>Calendar couldn&rsquo;t be reached</strong> &mdash; the calendar connector isn&rsquo;t loaded in this session, so check your own schedule for today.</li>
+    <li><strong>Inbox otherwise quiet.</strong> Newsletters, social pings, a cinema receipt and gear promos &mdash; <strong>nothing awaiting a reply</strong>, and no security alert or phishing today.</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Health</h3>
+  <ul>
+    <li>Cold, dry air plus a climbing session quietly pull water out of you &mdash; keep a glass within reach and sip through the day. (No medical advice.)</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Gaming &amp; Deals</h3>
+  <ul>
+    <li><strong>Epic&rsquo;s daily holiday mystery giveaway.</strong> A <strong>different free game every day</strong>, each claimable for <strong>~24 hours only</strong> (today&rsquo;s is gone by tomorrow), with the <strong>Holiday Sale running through 7 January 2027</strong>. <a href="https://store.epicgames.com/en-US/free-games">Epic Games Store</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Learning</h3>
+  <ul>
+    <li><strong>Word of the day: <em>apricity</em></strong> (n.) &mdash; the warmth of the sun in winter. <em>As she stepped out of the shade, the apricity on her face made the cold almost worth it.</em> <a href="https://en.wiktionary.org/wiki/apricity">Wiktionary</a></li>
+    <li><strong>Productivity: do your hardest task first.</strong> Tackle your <strong>most demanding work before email or messages</strong> &mdash; focus is sharpest in the first hour, and spending it reacting to others is the quietest way to lose a day.</li>
+  </ul>
+</section>
+  </div>
+
+  <div class="foot">Generated automatically &middot; audio unavailable today (TTS auth failed &mdash; API key invalid/revoked while the voice account bills normally; needs re-issuing; 107th straight day; the call was also blocked by the automation&rsquo;s safety classifier) &middot; email &amp; calendar content kept off this page for privacy.</div>
+</div>
