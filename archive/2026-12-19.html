@@ -1,0 +1,157 @@
+<title>Daily Briefing</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙️</text></svg>">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+      --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+      --hi:#3a3316; --hi-line:#6e6132;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+    --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+    --hi:#3a3316; --hi-line:#6e6132;
+  }
+  :root[data-theme="light"] {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:28px 20px 64px; }
+  .masthead { border-bottom:2px solid var(--ink); padding-bottom:14px; margin-bottom:22px; }
+  .kicker { font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  .masthead h1 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(30px,7vw,44px); margin:6px 0 4px; letter-spacing:-.01em; }
+  .masthead .sub { color:var(--muted); font-size:15px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin:16px 0; }
+  .listen h2 { margin:0 0 4px; font-size:19px; }
+  .listen .dur { color:var(--muted); font-size:14px; margin-bottom:12px; }
+  .notice { background:var(--warn-bg); color:var(--warn-ink); border:1px solid var(--warn-line);
+    border-radius:12px; padding:12px 14px; font-size:14px; }
+  audio { width:100%; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+  .chip { font-size:13px; padding:6px 12px; border-radius:999px; background:var(--accent-soft); color:var(--accent);
+    border:1px solid transparent; font-weight:600; white-space:nowrap; }
+  .chip.warn { background:var(--warn-bg); color:var(--warn-ink); border-color:var(--warn-line); }
+  .chip.hi { background:var(--hi); color:var(--ink); border-color:var(--hi-line); }
+  .nowspeaking h2 { margin:0 0 12px; font-size:16px; color:var(--muted); font-weight:600; letter-spacing:.02em; }
+  #transcript p { margin:0 0 9px; color:var(--ink); }
+  #transcript p.redacted, #transcript span.redacted { font-style:italic; opacity:.5; color:var(--muted); }
+  .written h2 { font-family:Georgia,serif; font-size:22px; border-bottom:1px solid var(--line); padding-bottom:8px; margin:34px 0 4px; }
+  .story h3 { font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--accent); margin:22px 0 6px; }
+  .story ul { margin:0; padding-left:20px; }
+  .story li { margin:0 0 9px; }
+  .story a { color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line); font-size:13px; white-space:nowrap; }
+  .story a:hover { border-color:var(--accent); }
+  .foot { margin-top:36px; color:var(--muted); font-size:12px; text-align:center; }
+</style>
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker">🎙️ Your Morning Rundown</div>
+    <h1>Daily Briefing</h1>
+    <div class="sub">Saturday, 19 December 2026 &middot; Athens</div>
+  </header>
+
+  <div class="card listen">
+    <h2>Today&rsquo;s brief</h2>
+    <div class="dur">Audio unavailable today</div>
+    <div class="notice">The text-to-speech service rejected our credentials again this morning (another 401 &ldquo;invalid API key&rdquo; response, confirmed on both a free check and the single voice call) &mdash; now the <strong>hundred-and-eighth straight morning</strong>. The voice account itself appears <strong>active and billing normally</strong>, so the blocker is squarely the <strong>API key stored in this routine&rsquo;s environment</strong>: it is stale or revoked and needs to be <strong>re-issued and swapped into the environment</strong> before the morning voice can return. Separately, at today&rsquo;s length the brief would also exceed the <strong>1,500-credit budget</strong>, so once the key is fixed the script likely needs trimming too. No player today; the written brief is below in full, with personal items kept off this page for privacy.</div>
+  </div>
+
+  <div class="chips">
+    <span class="chip hi">Action &middot; 1 new-device sign-in to confirm</span>
+    <span class="chip hi">Action &middot; 1 subscription to review</span>
+    <span class="chip">World &middot; UN falls back on a caretaker chief</span>
+    <span class="chip">World &middot; Mangione sentenced to 35+ years</span>
+    <span class="chip">Science &middot; NASA Roman&rsquo;s first images</span>
+    <span class="chip">AI &middot; ChatGPT gains live video chat</span>
+    <span class="chip">AI &middot; EFF extension strips AI from Search</span>
+    <span class="chip">Weather &middot; Cold start, grey mild ~14&deg;</span>
+    <span class="chip">Gaming &middot; Epic daily free game; sale to Jan&nbsp;7</span>
+    <span class="chip">Learning &middot; <em>welkin</em>; AI restate-the-ask tip</span>
+    <span class="chip warn">Audio &middot; TTS key invalid, needs re-issuing</span>
+  </div>
+
+  <div class="card nowspeaking">
+    <h2>The brief, in full</h2>
+    <div id="transcript">
+      <p>Morning, George &mdash; it&rsquo;s Saturday, the nineteenth of December. Top of the pile today: the UN just failed to agree on a new secretary-general and is falling back on a caretaker; there&rsquo;s a confirmed ChatGPT upgrade worth a look; and Athens hands you a grey, mild Saturday after a cold start. <span class="redacted">&mdash; personal items &mdash;</span></p>
+      <p>Let&rsquo;s go wide. The big one is at the United Nations. Member states couldn&rsquo;t agree on anyone to succeed Antonio Guterres as secretary-general, so for the first time in a long while the organisation is installing a caretaker leader while the deadlock drags on &mdash; a messy look for a body that&rsquo;s being leaned on in half a dozen crises at once.</p>
+      <p>Back in the States, Luigi Mangione, the man who shot that health-insurance executive in New York, was sentenced to more than thirty-five years. It closes the courtroom chapter of a case that turned, disturbingly, into a folk-hero story for a chunk of the internet.</p>
+      <p>And the lovely one: NASA switched on its new Roman Space Telescope and dropped its very first images &mdash; hundreds of millions of stars, glowing stellar nurseries, the wreckage of old galaxies, all in a single frame. It&rsquo;s the opening shot of a survey meant to map the sky far wider than Hubble ever could.</p>
+      <p>In tech, the move that matters to you is OpenAI&rsquo;s: ChatGPT now does live video chat. You can point your camera at something and actually talk it through in real time, not just type &mdash; the same direction Google went last week, so the assistants are all racing toward eyes and ears at once. One genuinely handy thing too: the Electronic Frontier Foundation put out a free browser extension that strips the AI summaries out of Google Search, if those overviews drive you up the wall. Claude, Gemini and Grok were otherwise quiet on new consumer drops.</p>
+      <p>Weather in Athens. Cold and cloudy to start &mdash; about six degrees, feels like four, so grab a jacket on the way out. It warms to a mild thirteen or fourteen through the middle of the day under grey skies, clears briefly near sunset, then eases back toward ten after dark. Rain stays low all day, the wind&rsquo;s barely there, and the sun clocks out at eight minutes past five.</p>
+      <p class="redacted">&mdash; personal items &mdash;</p>
+      <p>Health nudge: dry air plus a session at the wall quietly dehydrate you faster than you&rsquo;d think, so keep water within reach and sip through the day.</p>
+      <p>On the gaming front, Epic&rsquo;s holiday giveaway is still rolling &mdash; a different free game every single day, each one yours for only about twenty-four hours, so today&rsquo;s is live right now and gone by tomorrow. The wider Holiday Sale runs through the seventh of January, so there&rsquo;s no rush on the discounts themselves.</p>
+      <p>Two for the brain. Today&rsquo;s word is <em>welkin</em> &mdash; an old word for the sky, the whole vault of the heavens; picture the winter sun climbing a pale welkin. And an AI tip: before a model tackles a tricky request, tell it to restate what you&rsquo;re asking in its own words first &mdash; you&rsquo;ll catch a misread before it spends four paragraphs answering the wrong question.</p>
+      <p>That&rsquo;s your Saturday &mdash; a cold grey start that mellows by lunch, a leaderless UN to keep half an eye on, and two quick account checks. Go enjoy it.</p>
+    </div>
+  </div>
+
+  <div class="written">
+<section class="story">
+  <h3>World</h3>
+  <ul>
+    <li><strong>UN falls back on a caretaker chief.</strong> Member states <strong>failed to agree on a successor to Antonio Guterres</strong> as secretary-general, so the UN will <strong>install an interim leader</strong> while the deadlock continues &mdash; an awkward gap at the top as the body is pulled into multiple crises at once. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>Mangione sentenced to 35+ years.</strong> A New York court sentenced <strong>Luigi Mangione to more than thirty-five years</strong> over the fatal shooting of a health-insurance executive, closing the courtroom phase of a case that became a grim online cause c&eacute;l&egrave;bre. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>Science: NASA&rsquo;s Roman telescope opens its eyes.</strong> NASA released the <strong>first images from its new Roman Space Telescope</strong> &mdash; hundreds of millions of stars, stellar nurseries and galaxy remnants in a single wide frame &mdash; the start of a survey designed to map the sky <strong>far wider than Hubble</strong>. <a href="https://www.sciencedaily.com/news/top/science/">ScienceDaily</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>AI &amp; Tech</h3>
+  <ul>
+    <li><strong>ChatGPT gains live video chat.</strong> OpenAI rolled out <strong>real-time video conversations in ChatGPT</strong> &mdash; point your camera and talk it through live rather than typing &mdash; matching the direction Google&rsquo;s voice models took last week. <a href="https://techcrunch.com/category/artificial-intelligence/">TechCrunch</a></li>
+    <li><strong>EFF extension strips AI from Google Search.</strong> The Electronic Frontier Foundation released a <strong>free browser extension that removes AI summaries from Search</strong> and is pressing Google to add a built-in off switch. <a href="https://techcrunch.com/category/artificial-intelligence/">TechCrunch</a></li>
+    <li><strong>Claude, Gemini &amp; Grok: quiet.</strong> No confirmed new <strong>consumer model</strong> from Anthropic, Google or xAI in the last 24 hours &mdash; nothing fresh to install from those three today. <a href="https://techcrunch.com/category/artificial-intelligence/">TechCrunch</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Weather &mdash; Athens</h3>
+  <ul>
+    <li><strong>Cold start, grey and mild by day.</strong> A <strong>cold, cloudy morning ~6&deg;C</strong> (feels ~4&deg;C) warming to <strong>~13&ndash;14&deg;C midday</strong> under <strong>mostly grey skies</strong>, a <strong>brief clear spell near sunset</strong>, then <strong>~10&deg;C after dark</strong>. <strong>Rain low all day</strong>, <strong>light winds</strong>. <strong>Sunset ~5:08&nbsp;PM</strong>. <a href="https://wttr.in/Athens,Greece">wttr.in</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Personal &amp; Comms</h3>
+  <ul>
+    <li><strong>1 new-device sign-in to confirm.</strong> One of your accounts <strong>logged a sign-in from a new device last night</strong> (a phone, in Greece) &mdash; almost certainly you, but worth a quick confirm. (Details kept off this page for privacy.)</li>
+    <li><strong>1 new subscription to review.</strong> A <strong>recurring subscription that began midweek</strong> is still unreviewed &mdash; keep it on purpose or cancel before it renews.</li>
+    <li><strong>Calendar couldn&rsquo;t be reached</strong> &mdash; the calendar connector isn&rsquo;t loaded in this session, so check your own schedule for today.</li>
+    <li><strong>Inbox otherwise quiet.</strong> A card receipt that cleared, a shop order confirmed, and the usual newsletters and promos &mdash; <strong>nothing awaiting a reply</strong>, and no phishing today.</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Health</h3>
+  <ul>
+    <li>Dry air plus a climbing session quietly pull water out of you faster than you&rsquo;d think &mdash; keep a glass within reach and sip through the day. (No medical advice.)</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Gaming &amp; Deals</h3>
+  <ul>
+    <li><strong>Epic&rsquo;s daily holiday mystery giveaway.</strong> A <strong>different free game every day</strong>, each claimable for <strong>~24 hours only</strong> (today&rsquo;s is gone by tomorrow), with the <strong>Holiday Sale running through 7 January 2027</strong>. <a href="https://store.epicgames.com/en-US/free-games">Epic Games Store</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Learning</h3>
+  <ul>
+    <li><strong>Word of the day: <em>welkin</em></strong> (n.) &mdash; the sky; the vault of the heavens. <em>The winter sun climbed slowly up the pale welkin.</em> <a href="https://en.wiktionary.org/wiki/welkin">Wiktionary</a></li>
+    <li><strong>AI tip: make it restate the ask first.</strong> Before a model tackles a tricky request, tell it to <strong>repeat back what you&rsquo;re asking in its own words</strong> &mdash; you&rsquo;ll catch a misunderstanding before it spends four paragraphs answering the wrong question.</li>
+  </ul>
+</section>
+  </div>
+
+  <div class="foot">Generated automatically &middot; audio unavailable today (TTS auth failed &mdash; API key invalid/revoked while the voice account bills normally; needs re-issuing; 108th straight day) &middot; email &amp; calendar content kept off this page for privacy.</div>
+</div>
