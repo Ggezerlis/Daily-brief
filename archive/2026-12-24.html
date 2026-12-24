@@ -1,0 +1,156 @@
+<title>Daily Briefing</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙️</text></svg>">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+      --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+      --hi:#3a3316; --hi-line:#6e6132;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+    --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+    --hi:#3a3316; --hi-line:#6e6132;
+  }
+  :root[data-theme="light"] {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:28px 20px 64px; }
+  .masthead { border-bottom:2px solid var(--ink); padding-bottom:14px; margin-bottom:22px; }
+  .kicker { font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  .masthead h1 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(30px,7vw,44px); margin:6px 0 4px; letter-spacing:-.01em; }
+  .masthead .sub { color:var(--muted); font-size:15px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin:16px 0; }
+  .listen h2 { margin:0 0 4px; font-size:19px; }
+  .listen .dur { color:var(--muted); font-size:14px; margin-bottom:12px; }
+  .notice { background:var(--warn-bg); color:var(--warn-ink); border:1px solid var(--warn-line);
+    border-radius:12px; padding:12px 14px; font-size:14px; }
+  audio { width:100%; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+  .chip { font-size:13px; padding:6px 12px; border-radius:999px; background:var(--accent-soft); color:var(--accent);
+    border:1px solid transparent; font-weight:600; white-space:nowrap; }
+  .chip.warn { background:var(--warn-bg); color:var(--warn-ink); border-color:var(--warn-line); }
+  .chip.hi { background:var(--hi); color:var(--ink); border-color:var(--hi-line); }
+  .nowspeaking h2 { margin:0 0 12px; font-size:16px; color:var(--muted); font-weight:600; letter-spacing:.02em; }
+  #transcript p { margin:0 0 9px; color:var(--ink); }
+  #transcript p.redacted, #transcript span.redacted { font-style:italic; opacity:.5; color:var(--muted); }
+  .written h2 { font-family:Georgia,serif; font-size:22px; border-bottom:1px solid var(--line); padding-bottom:8px; margin:34px 0 4px; }
+  .story h3 { font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--accent); margin:22px 0 6px; }
+  .story ul { margin:0; padding-left:20px; }
+  .story li { margin:0 0 9px; }
+  .story a { color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line); font-size:13px; white-space:nowrap; }
+  .story a:hover { border-color:var(--accent); }
+  .foot { margin-top:36px; color:var(--muted); font-size:12px; text-align:center; }
+</style>
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker">🎙️ Your Morning Rundown</div>
+    <h1>Daily Briefing</h1>
+    <div class="sub">Thursday, 24 December 2026 &middot; Athens</div>
+  </header>
+
+  <div class="card listen">
+    <h2>Today&rsquo;s brief</h2>
+    <div class="dur">Audio unavailable today</div>
+    <div class="notice">The text-to-speech credentials were rejected again this morning &mdash; a free account check returned another 401 &ldquo;invalid API key,&rdquo; now the <strong>hundred-and-thirteenth straight morning</strong>. Because the same key would fail identically, the single paid voice call was <strong>not attempted</strong> (and at today&rsquo;s length the brief would in any case need roughly <strong>4,250 credits, far over the 1,500-credit budget</strong>). The voice account itself appears <strong>active and billing normally</strong>, so the blocker is squarely the <strong>API key stored in this routine&rsquo;s environment</strong>: it is stale or revoked and needs to be <strong>re-issued and swapped into the environment</strong> &mdash; and the script trimmed to stay under the credit cap. No player today; the written brief is below in full, with personal items kept off this page for privacy.</div>
+  </div>
+
+  <div class="chips">
+    <span class="chip warn">Action &middot; 1 urgent account-security alert</span>
+    <span class="chip">World &middot; Gulf widens: Iraq halts oil exports</span>
+    <span class="chip">World &middot; Chile shuts major copper mine</span>
+    <span class="chip">World &middot; See-through wood rivals aluminium</span>
+    <span class="chip">AI &middot; Altman: build a federal AI-safety agency</span>
+    <span class="chip">AI &middot; Cloudflare: cyberattack calls up 3,000%</span>
+    <span class="chip">Weather &middot; Wet, mild ~13&deg;, rain building</span>
+    <span class="chip">Gaming &middot; Epic daily free; Steam sale</span>
+    <span class="chip">Learning &middot; <em>bergschrund</em>; plan tomorrow&rsquo;s top 3</span>
+    <span class="chip warn">Audio &middot; TTS key invalid, needs re-issuing</span>
+  </div>
+
+  <div class="card nowspeaking">
+    <h2>The brief, in full</h2>
+    <div id="transcript">
+      <p>Morning, George, and happy Christmas Eve. <span class="redacted">&mdash; personal items &mdash;</span> Beyond that it&rsquo;s a wet, grey one out there, so grab an umbrella. <span class="redacted">&mdash; personal items &mdash;</span> Your calendar connector&rsquo;s still down my end, so glance at your own schedule.</p>
+      <p>Starting wide, and the Gulf keeps widening. Drones hit three oil tankers near Basra and Iraq has now halted its oil exports, while a Saudi-led force shot down four Houthi drones aimed at Riyadh. Iran says more tankers struck mines in the Strait of Hormuz and that four of its people were killed in a strike in Iraq, which it&rsquo;s vowing to answer. What was a standoff is turning into something regional.</p>
+      <p>Over in Chile, authorities shut down a major copper mine after a contamination crisis, a spill that fouled a river feeding the capital. Copper&rsquo;s one of the world&rsquo;s key industrial metals, so a stoppage at a big producer is the kind of thing that ripples out into prices and supply well beyond Chile.</p>
+      <p>And one for the science part of your brain, which you&rsquo;ll like. Swedish researchers have turned ordinary wood into a see-through, bendable material with a strength-to-weight ratio closing in on aluminium&rsquo;s. Think transparent, load-bearing panels grown rather than smelted, from a renewable source. Still lab-stage, but a genuinely clever bit of materials science.</p>
+      <p>Onto AI, and it&rsquo;s quiet up top. No fresh flagship overnight; yesterday&rsquo;s new Claude Sonnet and Opus and OpenAI&rsquo;s still-unreleased GPT-Ada are the latest. The louder story is about safety: Sam Altman went public arguing the field now needs a dedicated federal agency to oversee AI risk. And it dovetails grimly with another headline, because Cloudflare says calls for help with cyberattacks jumped three thousand percent this month, which it pins on AI making hacking cheap and fast.</p>
+      <p>Athens weather, and it&rsquo;s a proper wet Christmas Eve. Overcast and drizzly from the off, around ten or eleven this morning, nudging a mild thirteen by midday but with the rain thickening through the afternoon, chances up near three-quarters, so plan for steady showers rather than a dry window. Easing back to about eleven in the evening and still damp. Winds stay light. Sunset&rsquo;s at eleven minutes past five.</p>
+      <p class="redacted">&mdash; personal items &mdash;</p>
+      <p>Quick health note, since it&rsquo;s cold and damp: that kind of air quietly hides your thirst, so if you&rsquo;re climbing or out moving today, keep a bottle handy and sip through it.</p>
+      <p>On games, if you fancy a break from the wet, Epic&rsquo;s holiday giveaway is still dropping a fresh free title every day, and today&rsquo;s Christmas Eve one swaps around six this evening, so claim it before then. The Steam Winter Sale&rsquo;s running through the fourth of January, so a rainy afternoon&rsquo;s as good a time as any to finally clear a wishlist game.</p>
+      <p>Last thing to pocket. Your word of the day is <em>bergschrund</em>, a noun for the deep crevasse where a moving glacier pulls away from the ice frozen to the rock above, the one that so often guards the bottom of a big face. And a small productivity trick to try: before you shut down tonight, write down tomorrow&rsquo;s top three tasks, so you start the day already knowing where to begin instead of deciding.</p>
+      <p>That&rsquo;s your Christmas Eve, a soft wet day with <span class="redacted">&mdash; personal items &mdash;</span> to clear first. Then enjoy the quiet.</p>
+    </div>
+  </div>
+
+  <div class="written">
+<section class="story">
+  <h3>World</h3>
+  <ul>
+    <li><strong>The Gulf standoff widens into a regional crisis.</strong> Drones hit <strong>three oil tankers near Basra</strong> and <strong>Iraq halted its oil exports</strong>; a <strong>Saudi-led force downed four Houthi drones aimed at Riyadh</strong>; Iran reported <strong>more tankers struck mines in the Strait of Hormuz</strong> and said <strong>four Iranians were killed in a strike in Iraq</strong>, vowing to respond. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>Chile shuts a major copper mine over a contamination crisis.</strong> Authorities <strong>closed a large copper mine</strong> after a <strong>spill polluted a river feeding the capital</strong> &mdash; a stoppage at a big producer of a key industrial metal that can ripple into global supply and prices. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>Science &mdash; transparent, flexible wood that rivals aluminium.</strong> Swedish scientists engineered ordinary wood into a <strong>see-through, bendable supermaterial</strong> with a <strong>strength-to-weight ratio close to aluminium&rsquo;s</strong> &mdash; a renewable, grown alternative to metal, still at lab stage. <a href="https://www.sciencedaily.com/news/top/science/">ScienceDaily</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>AI &amp; Tech</h3>
+  <ul>
+    <li><strong>Quiet day for flagship models.</strong> No new consumer drop from OpenAI/Anthropic/Google/xAI in the last 24h &mdash; <strong>this week&rsquo;s new Claude Sonnet &amp; Opus and OpenAI&rsquo;s (still-unreleased) GPT-Ada remain the latest</strong>. <a href="https://techcrunch.com/latest/">TechCrunch</a></li>
+    <li><strong>Altman calls for a federal AI-safety agency.</strong> OpenAI&rsquo;s Sam Altman argued publicly that AI risk now <strong>needs dedicated federal oversight</strong> rather than being left to the labs. <a href="https://techcrunch.com/latest/">TechCrunch</a></li>
+    <li><strong>Cloudflare: cyberattack-help calls up ~3,000% in December.</strong> The company reports a <strong>roughly thirty-fold jump</strong> in incident-response requests this month, which it attributes to <strong>AI making attacks cheaper and faster</strong>. <a href="https://techcrunch.com/latest/">TechCrunch</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Weather &mdash; Athens</h3>
+  <ul>
+    <li><strong>A proper wet Christmas Eve.</strong> <strong>Low 10&deg;C / high 13&deg;C.</strong> Morning <strong>overcast &amp; drizzly ~10&ndash;11&deg;C</strong>, midday mild <strong>~13&deg;C</strong>, afternoon <strong>rain thickening (chance ~75%)</strong>, evening easing to <strong>~11&deg;C</strong> and still damp. <strong>Light winds</strong>. <strong>Sunset 5:11&nbsp;PM</strong>. <a href="https://wttr.in/Athens,Greece">wttr.in</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Personal &amp; Comms</h3>
+  <ul>
+    <li><strong>1 urgent account-security alert.</strong> A genuine <strong>security notice flagged a sign-in from an unfamiliar location and a password change</strong> on one account &mdash; worth checking and locking down <strong>directly via that service (not email links)</strong> today. (Details kept off this page for privacy.)</li>
+    <li><strong>A few sign-in / verification prompts.</strong> Several <strong>login and verification codes</strong> from services &mdash; the kind generated when setting an account up; clear the ones that were you. (Kept off this page for privacy.)</li>
+    <li><strong>Calendar couldn&rsquo;t be reached</strong> &mdash; the calendar connector isn&rsquo;t loaded in this session, so check your own schedule for today.</li>
+    <li><strong>Otherwise routine.</strong> A couple of <strong>holiday order updates and receipts</strong> &mdash; <strong>nothing awaiting a reply</strong>, and no phishing today beyond the genuine security flag above.</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Health</h3>
+  <ul>
+    <li>Cold, damp air quietly masks your thirst &mdash; if you&rsquo;re climbing or out moving today, keep a bottle within reach and sip through the day. (No medical advice.)</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Gaming &amp; Deals</h3>
+  <ul>
+    <li><strong>Epic daily free game + Steam Winter Sale.</strong> Epic&rsquo;s Holiday Sale is giving away a <strong>new free game every day</strong>, each live <strong>~24&nbsp;hours and rotating ~6&nbsp;PM Athens time</strong> (today&rsquo;s is the Christmas Eve drop &mdash; claim before it swaps). The <strong>Steam Winter Sale runs through 4 January 2027</strong>, with wishlist titles discounted. <a href="https://store.epicgames.com/en-US/free-games">Epic Games Store</a> &middot; <a href="https://store.steampowered.com/">Steam</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Learning</h3>
+  <ul>
+    <li><strong>Word of the day: <em>bergschrund</em></strong> (n.) &mdash; the deep crevasse at the head of a glacier, where the moving ice pulls away from the ice frozen to the rock above. <em>They traversed left to find a snow bridge over the bergschrund before starting up the face.</em> <a href="https://en.wiktionary.org/wiki/bergschrund">Wiktionary</a></li>
+    <li><strong>Productivity trick &mdash; write tomorrow&rsquo;s top three before you stop.</strong> End the day by jotting the <strong>three tasks that matter most tomorrow</strong>; you start already knowing where to begin instead of spending morning energy deciding. <a href="https://en.wikipedia.org/wiki/Time_management">Reference</a></li>
+  </ul>
+</section>
+  </div>
+
+  <div class="foot">Generated automatically &middot; audio unavailable today (TTS auth failed &mdash; API key invalid/revoked while the voice account bills normally, 113th straight day; the paid call was skipped as the same key would fail and the script would need ~4,250 credits, over the 1,500-credit cap) &middot; email &amp; calendar content kept off this page for privacy.</div>
+</div>
