@@ -60,42 +60,40 @@
   <header class="masthead">
     <div class="kicker">🎙️ Your Morning Rundown</div>
     <h1>Daily Briefing</h1>
-    <div class="sub">Thursday, 24 December 2026 &middot; Athens</div>
+    <div class="sub">Friday, 25 December 2026 &middot; Athens</div>
   </header>
 
   <div class="card listen">
     <h2>Today&rsquo;s brief</h2>
     <div class="dur">Audio unavailable today</div>
-    <div class="notice">The text-to-speech credentials were rejected again this morning &mdash; a free account check returned another 401 &ldquo;invalid API key,&rdquo; now the <strong>hundred-and-thirteenth straight morning</strong>. Because the same key would fail identically, the single paid voice call was <strong>not attempted</strong> (and at today&rsquo;s length the brief would in any case need roughly <strong>4,250 credits, far over the 1,500-credit budget</strong>). The voice account itself appears <strong>active and billing normally</strong>, so the blocker is squarely the <strong>API key stored in this routine&rsquo;s environment</strong>: it is stale or revoked and needs to be <strong>re-issued and swapped into the environment</strong> &mdash; and the script trimmed to stay under the credit cap. No player today; the written brief is below in full, with personal items kept off this page for privacy.</div>
+    <div class="notice">The text-to-speech credentials were rejected again this morning &mdash; the paid voice endpoint returned another 401 &ldquo;invalid API key,&rdquo; now the <strong>hundred-and-fourteenth straight morning</strong>. The call was attempted twice and failed identically. Even with a working key, at today&rsquo;s length the brief would need roughly <strong>4,000 credits, well over the 1,500-credit budget</strong>, so the script would also need trimming to around 230 words before any voice call. The voice account itself appears <strong>active and billing normally</strong>, so the blocker is squarely the <strong>API key stored in this routine&rsquo;s environment</strong>: it is stale or revoked and needs to be <strong>re-issued and swapped into the environment</strong>. No player today; the written brief is below in full, with personal items kept off this page for privacy.</div>
   </div>
 
   <div class="chips">
-    <span class="chip warn">Action &middot; 1 urgent account-security alert</span>
-    <span class="chip">World &middot; Gulf widens: Iraq halts oil exports</span>
-    <span class="chip">World &middot; Chile shuts major copper mine</span>
-    <span class="chip">World &middot; See-through wood rivals aluminium</span>
-    <span class="chip">AI &middot; Altman: build a federal AI-safety agency</span>
-    <span class="chip">AI &middot; Cloudflare: cyberattack calls up 3,000%</span>
-    <span class="chip">Weather &middot; Wet, mild ~13&deg;, rain building</span>
-    <span class="chip">Gaming &middot; Epic daily free; Steam sale</span>
-    <span class="chip">Learning &middot; <em>bergschrund</em>; plan tomorrow&rsquo;s top 3</span>
+    <span class="chip warn">Action &middot; 1 account needs securing today</span>
+    <span class="chip">World &middot; Hormuz escalates: ships explode, mine claims</span>
+    <span class="chip">World &middot; US &amp; China extend trade truce 6 months</span>
+    <span class="chip">World &middot; UNESCO: Mediterranean tsunami &lsquo;inevitable&rsquo;</span>
+    <span class="chip">AI &middot; Study: 5 min with a chatbot shifts beliefs</span>
+    <span class="chip">AI &middot; Dutch court halts Meta smart-glasses sales</span>
+    <span class="chip">Weather &middot; Mild ~13&deg;, rain holds off till evening</span>
+    <span class="chip">Learning &middot; <em>couloir</em>; an AI prompting trick</span>
     <span class="chip warn">Audio &middot; TTS key invalid, needs re-issuing</span>
   </div>
 
   <div class="card nowspeaking">
     <h2>The brief, in full</h2>
     <div id="transcript">
-      <p>Morning, George, and happy Christmas Eve. <span class="redacted">&mdash; personal items &mdash;</span> Beyond that it&rsquo;s a wet, grey one out there, so grab an umbrella. <span class="redacted">&mdash; personal items &mdash;</span> Your calendar connector&rsquo;s still down my end, so glance at your own schedule.</p>
-      <p>Starting wide, and the Gulf keeps widening. Drones hit three oil tankers near Basra and Iraq has now halted its oil exports, while a Saudi-led force shot down four Houthi drones aimed at Riyadh. Iran says more tankers struck mines in the Strait of Hormuz and that four of its people were killed in a strike in Iraq, which it&rsquo;s vowing to answer. What was a standoff is turning into something regional.</p>
-      <p>Over in Chile, authorities shut down a major copper mine after a contamination crisis, a spill that fouled a river feeding the capital. Copper&rsquo;s one of the world&rsquo;s key industrial metals, so a stoppage at a big producer is the kind of thing that ripples out into prices and supply well beyond Chile.</p>
-      <p>And one for the science part of your brain, which you&rsquo;ll like. Swedish researchers have turned ordinary wood into a see-through, bendable material with a strength-to-weight ratio closing in on aluminium&rsquo;s. Think transparent, load-bearing panels grown rather than smelted, from a renewable source. Still lab-stage, but a genuinely clever bit of materials science.</p>
-      <p>Onto AI, and it&rsquo;s quiet up top. No fresh flagship overnight; yesterday&rsquo;s new Claude Sonnet and Opus and OpenAI&rsquo;s still-unreleased GPT-Ada are the latest. The louder story is about safety: Sam Altman went public arguing the field now needs a dedicated federal agency to oversee AI risk. And it dovetails grimly with another headline, because Cloudflare says calls for help with cyberattacks jumped three thousand percent this month, which it pins on AI making hacking cheap and fast.</p>
-      <p>Athens weather, and it&rsquo;s a proper wet Christmas Eve. Overcast and drizzly from the off, around ten or eleven this morning, nudging a mild thirteen by midday but with the rain thickening through the afternoon, chances up near three-quarters, so plan for steady showers rather than a dry window. Easing back to about eleven in the evening and still damp. Winds stay light. Sunset&rsquo;s at eleven minutes past five.</p>
+      <p>Morning, George, and happy Christmas. <span class="redacted">&mdash; personal items &mdash;</span> And the Strait of Hormuz is getting hairy, which I&rsquo;ll come to. Weather&rsquo;s a soft grey one with the rain mostly holding off till evening. <span class="redacted">&mdash; personal items &mdash;</span></p>
+      <p>Starting wide, and the Gulf keeps escalating. Three ships exploded in the Strait of Hormuz, and Iran now says fourteen vessels have struck mines there in just two days, while Washington disputes that count and Iran claims it&rsquo;s downed American drones. This was already simmering, and it&rsquo;s now the single most dangerous flashpoint for the world&rsquo;s oil, since about a fifth of all seaborne crude squeezes through that one narrow channel.</p>
+      <p>In better news, the United States and China have agreed to extend their trade truce by six months, pushing the deadline out to July. It&rsquo;s not a deal, just a ceasefire in the tariff fight, but it takes the threat of a fresh escalation off the table going into the new year, which is why markets had been watching it so closely.</p>
+      <p>And one for the science corner, close to home this time. UNESCO put out a stark warning that a major tsunami in the Mediterranean is, in their word, inevitable within the coming decades, pointing at the quiet earthquake faults sitting under the sea around Greece and Italy. It&rsquo;s not a forecast for any given day, but a reminder that the risk here is real and the region&rsquo;s under-prepared for it.</p>
+      <p>Onto tech, and the AI labs have gone quiet for the holiday &mdash; nothing new shipped over Christmas, so the models from earlier this month are still the latest. The more interesting item is a study doing the rounds: researchers found that just five minutes chatting with an AI changed the minds of nearly one in three people holding a false belief, and the bot was most persuasive when people thought they were talking to a human. File that away, because it clearly cuts both ways. And over in Europe, a Dutch court has ordered Meta to stop selling its camera smart glasses over privacy worries &mdash; the first real legal brake on that whole category.</p>
+      <p>Athens weather, and it&rsquo;s a gentler day than yesterday. Overcast and about ten degrees first thing, climbing to a mild thirteen around midday with the rain mostly staying away until the afternoon. The showers build back in through the evening, chance up near half, easing to about ten degrees by night, with winds staying light throughout. Sunset&rsquo;s at eleven minutes past five.</p>
       <p class="redacted">&mdash; personal items &mdash;</p>
-      <p>Quick health note, since it&rsquo;s cold and damp: that kind of air quietly hides your thirst, so if you&rsquo;re climbing or out moving today, keep a bottle handy and sip through it.</p>
-      <p>On games, if you fancy a break from the wet, Epic&rsquo;s holiday giveaway is still dropping a fresh free title every day, and today&rsquo;s Christmas Eve one swaps around six this evening, so claim it before then. The Steam Winter Sale&rsquo;s running through the fourth of January, so a rainy afternoon&rsquo;s as good a time as any to finally clear a wishlist game.</p>
-      <p>Last thing to pocket. Your word of the day is <em>bergschrund</em>, a noun for the deep crevasse where a moving glacier pulls away from the ice frozen to the rock above, the one that so often guards the bottom of a big face. And a small productivity trick to try: before you shut down tonight, write down tomorrow&rsquo;s top three tasks, so you start the day already knowing where to begin instead of deciding.</p>
-      <p>That&rsquo;s your Christmas Eve, a soft wet day with <span class="redacted">&mdash; personal items &mdash;</span> to clear first. Then enjoy the quiet.</p>
+      <p>Quick health note, since it&rsquo;s cool and damp out: that kind of air quietly hides your thirst, so if you&rsquo;re climbing or out moving today, keep a bottle within reach and sip through it.</p>
+      <p>Last thing to pocket. Your word of the day is <em>couloir</em> &mdash; a noun for the steep, narrow gully running down a mountain face, often packed with snow or ice, the sort climbers use as a line up or down. <em>He kicked steps up the couloir while the light was still firm.</em> And a small AI trick to try: instead of taking the first answer, ask the model to lay out three different approaches before it commits to one, so you end up choosing from options rather than being quietly steered by its first instinct.</p>
+      <p>That&rsquo;s your Christmas Day &mdash; a soft, quiet one, with <span class="redacted">&mdash; personal items &mdash;</span> to clear before you can really switch off. Enjoy it.</p>
     </div>
   </div>
 
@@ -103,54 +101,48 @@
 <section class="story">
   <h3>World</h3>
   <ul>
-    <li><strong>The Gulf standoff widens into a regional crisis.</strong> Drones hit <strong>three oil tankers near Basra</strong> and <strong>Iraq halted its oil exports</strong>; a <strong>Saudi-led force downed four Houthi drones aimed at Riyadh</strong>; Iran reported <strong>more tankers struck mines in the Strait of Hormuz</strong> and said <strong>four Iranians were killed in a strike in Iraq</strong>, vowing to respond. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
-    <li><strong>Chile shuts a major copper mine over a contamination crisis.</strong> Authorities <strong>closed a large copper mine</strong> after a <strong>spill polluted a river feeding the capital</strong> &mdash; a stoppage at a big producer of a key industrial metal that can ripple into global supply and prices. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
-    <li><strong>Science &mdash; transparent, flexible wood that rivals aluminium.</strong> Swedish scientists engineered ordinary wood into a <strong>see-through, bendable supermaterial</strong> with a <strong>strength-to-weight ratio close to aluminium&rsquo;s</strong> &mdash; a renewable, grown alternative to metal, still at lab stage. <a href="https://www.sciencedaily.com/news/top/science/">ScienceDaily</a></li>
+    <li><strong>The Strait of Hormuz escalates sharply.</strong> <strong>Three ships exploded</strong> in the strait; <strong>Iran says 14 vessels struck mines there in two days</strong> (a count <strong>the US disputes</strong>) and claims it has <strong>downed American drones</strong> &mdash; raising the stakes at the chokepoint through which roughly <strong>a fifth of seaborne crude</strong> passes. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>US and China extend their trade truce by six months.</strong> The two sides <strong>pushed the tariff-ceasefire deadline out to 10 July 2027</strong> &mdash; not a deal, but it removes the threat of a fresh escalation heading into the new year. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>Science &mdash; UNESCO warns a Mediterranean tsunami is &ldquo;inevitable.&rdquo;</strong> A new assessment calls a major Mediterranean tsunami <strong>near-certain within the coming decades</strong>, flagging <strong>under-sea earthquake faults around Greece and Italy</strong> and warning the region is under-prepared. <a href="https://www.sciencedaily.com/news/top/science/">ScienceDaily</a></li>
   </ul>
 </section>
 <section class="story">
   <h3>AI &amp; Tech</h3>
   <ul>
-    <li><strong>Quiet day for flagship models.</strong> No new consumer drop from OpenAI/Anthropic/Google/xAI in the last 24h &mdash; <strong>this week&rsquo;s new Claude Sonnet &amp; Opus and OpenAI&rsquo;s (still-unreleased) GPT-Ada remain the latest</strong>. <a href="https://techcrunch.com/latest/">TechCrunch</a></li>
-    <li><strong>Altman calls for a federal AI-safety agency.</strong> OpenAI&rsquo;s Sam Altman argued publicly that AI risk now <strong>needs dedicated federal oversight</strong> rather than being left to the labs. <a href="https://techcrunch.com/latest/">TechCrunch</a></li>
-    <li><strong>Cloudflare: cyberattack-help calls up ~3,000% in December.</strong> The company reports a <strong>roughly thirty-fold jump</strong> in incident-response requests this month, which it attributes to <strong>AI making attacks cheaper and faster</strong>. <a href="https://techcrunch.com/latest/">TechCrunch</a></li>
+    <li><strong>Quiet holiday for flagship models.</strong> <strong>No new consumer model shipped over Christmas</strong> from OpenAI / Anthropic / Google / xAI &mdash; this month&rsquo;s earlier releases remain the latest. <a href="https://techcrunch.com/latest/">TechCrunch</a></li>
+    <li><strong>Study: five minutes with a chatbot shifted ~1 in 3 minds.</strong> Researchers found a <strong>short AI conversation changed the minds of nearly a third</strong> of people holding a false belief &mdash; and the bot was <strong>most persuasive when people thought it was human</strong>. <a href="https://www.sciencedaily.com/news/top/science/">ScienceDaily</a></li>
+    <li><strong>Dutch court halts Meta smart-glasses sales.</strong> A court <strong>ordered Meta to stop selling its camera smart glasses over privacy concerns</strong> &mdash; the first serious legal brake on the category. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
   </ul>
 </section>
 <section class="story">
   <h3>Weather &mdash; Athens</h3>
   <ul>
-    <li><strong>A proper wet Christmas Eve.</strong> <strong>Low 10&deg;C / high 13&deg;C.</strong> Morning <strong>overcast &amp; drizzly ~10&ndash;11&deg;C</strong>, midday mild <strong>~13&deg;C</strong>, afternoon <strong>rain thickening (chance ~75%)</strong>, evening easing to <strong>~11&deg;C</strong> and still damp. <strong>Light winds</strong>. <strong>Sunset 5:11&nbsp;PM</strong>. <a href="https://wttr.in/Athens,Greece">wttr.in</a></li>
+    <li><strong>A gentler day than yesterday.</strong> <strong>Low 9&deg;C / high 14&deg;C.</strong> Morning <strong>overcast ~10&deg;C</strong>, midday mild <strong>~13&deg;C with rain mostly holding off</strong>, afternoon dry-ish, evening <strong>showers building (chance ~45&ndash;50%)</strong> and easing to <strong>~10&deg;C</strong>. <strong>Light winds</strong> throughout. <strong>Sunset 5:11&nbsp;PM</strong>. <a href="https://wttr.in/Athens,Greece">wttr.in</a></li>
   </ul>
 </section>
 <section class="story">
   <h3>Personal &amp; Comms</h3>
   <ul>
-    <li><strong>1 urgent account-security alert.</strong> A genuine <strong>security notice flagged a sign-in from an unfamiliar location and a password change</strong> on one account &mdash; worth checking and locking down <strong>directly via that service (not email links)</strong> today. (Details kept off this page for privacy.)</li>
-    <li><strong>A few sign-in / verification prompts.</strong> Several <strong>login and verification codes</strong> from services &mdash; the kind generated when setting an account up; clear the ones that were you. (Kept off this page for privacy.)</li>
-    <li><strong>Calendar couldn&rsquo;t be reached</strong> &mdash; the calendar connector isn&rsquo;t loaded in this session, so check your own schedule for today.</li>
-    <li><strong>Otherwise routine.</strong> A couple of <strong>holiday order updates and receipts</strong> &mdash; <strong>nothing awaiting a reply</strong>, and no phishing today beyond the genuine security flag above.</li>
+    <li><strong>1 account-security item to action today.</strong> A service flagged a <strong>sign-in from an unfamiliar location on a new device and a password change</strong>, with a further confirmation prompt since &mdash; treat the account as compromised and <strong>secure it directly in the app (not via email links)</strong>: reset the password and review active sessions. (Details kept off this page for privacy.)</li>
+    <li><strong>A couple of sign-in / verification codes</strong> from other services &mdash; the kind generated when logging in; <strong>likely you</strong>, worth a glance to confirm. (Kept off this page for privacy.)</li>
+    <li><strong>Calendar couldn&rsquo;t be reached</strong> &mdash; no calendar connector is loaded in this session, so check your own schedule for today.</li>
+    <li><strong>Otherwise routine.</strong> A few <strong>holiday order receipts and confirmations</strong> &mdash; <strong>nothing awaiting a reply</strong>, and no phishing beyond the genuine security alerts above.</li>
   </ul>
 </section>
 <section class="story">
   <h3>Health</h3>
   <ul>
-    <li>Cold, damp air quietly masks your thirst &mdash; if you&rsquo;re climbing or out moving today, keep a bottle within reach and sip through the day. (No medical advice.)</li>
-  </ul>
-</section>
-<section class="story">
-  <h3>Gaming &amp; Deals</h3>
-  <ul>
-    <li><strong>Epic daily free game + Steam Winter Sale.</strong> Epic&rsquo;s Holiday Sale is giving away a <strong>new free game every day</strong>, each live <strong>~24&nbsp;hours and rotating ~6&nbsp;PM Athens time</strong> (today&rsquo;s is the Christmas Eve drop &mdash; claim before it swaps). The <strong>Steam Winter Sale runs through 4 January 2027</strong>, with wishlist titles discounted. <a href="https://store.epicgames.com/en-US/free-games">Epic Games Store</a> &middot; <a href="https://store.steampowered.com/">Steam</a></li>
+    <li>Cool, damp air quietly masks your thirst &mdash; if you&rsquo;re climbing or out moving today, keep a bottle within reach and sip through the day. (No medical advice.)</li>
   </ul>
 </section>
 <section class="story">
   <h3>Learning</h3>
   <ul>
-    <li><strong>Word of the day: <em>bergschrund</em></strong> (n.) &mdash; the deep crevasse at the head of a glacier, where the moving ice pulls away from the ice frozen to the rock above. <em>They traversed left to find a snow bridge over the bergschrund before starting up the face.</em> <a href="https://en.wiktionary.org/wiki/bergschrund">Wiktionary</a></li>
-    <li><strong>Productivity trick &mdash; write tomorrow&rsquo;s top three before you stop.</strong> End the day by jotting the <strong>three tasks that matter most tomorrow</strong>; you start already knowing where to begin instead of spending morning energy deciding. <a href="https://en.wikipedia.org/wiki/Time_management">Reference</a></li>
+    <li><strong>Word of the day: <em>couloir</em></strong> (n.) &mdash; a steep, narrow gully running down a mountain face, often filled with snow or ice, used by climbers as a line of ascent or descent. <em>He kicked steps up the couloir while the light was still firm.</em> <a href="https://en.wiktionary.org/wiki/couloir">Wiktionary</a></li>
+    <li><strong>AI trick &mdash; ask for three approaches first.</strong> Instead of accepting a model&rsquo;s first answer, <strong>ask it to lay out three different approaches before committing to one</strong>; you choose from options rather than being steered by its first instinct. <a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview">Reference</a></li>
   </ul>
 </section>
   </div>
 
-  <div class="foot">Generated automatically &middot; audio unavailable today (TTS auth failed &mdash; API key invalid/revoked while the voice account bills normally, 113th straight day; the paid call was skipped as the same key would fail and the script would need ~4,250 credits, over the 1,500-credit cap) &middot; email &amp; calendar content kept off this page for privacy.</div>
+  <div class="foot">Generated automatically &middot; audio unavailable today (TTS auth failed &mdash; API key invalid/revoked while the voice account bills normally, 114th straight day; the paid call was attempted twice and rejected, and at ~4,000 credits the brief would exceed the 1,500-credit cap) &middot; email &amp; calendar content kept off this page for privacy.</div>
 </div>

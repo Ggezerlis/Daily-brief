@@ -1,0 +1,148 @@
+<title>Daily Briefing</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙️</text></svg>">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+      --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+      --hi:#3a3316; --hi-line:#6e6132;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+    --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+    --hi:#3a3316; --hi-line:#6e6132;
+  }
+  :root[data-theme="light"] {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:28px 20px 64px; }
+  .masthead { border-bottom:2px solid var(--ink); padding-bottom:14px; margin-bottom:22px; }
+  .kicker { font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  .masthead h1 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(30px,7vw,44px); margin:6px 0 4px; letter-spacing:-.01em; }
+  .masthead .sub { color:var(--muted); font-size:15px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin:16px 0; }
+  .listen h2 { margin:0 0 4px; font-size:19px; }
+  .listen .dur { color:var(--muted); font-size:14px; margin-bottom:12px; }
+  .notice { background:var(--warn-bg); color:var(--warn-ink); border:1px solid var(--warn-line);
+    border-radius:12px; padding:12px 14px; font-size:14px; }
+  audio { width:100%; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+  .chip { font-size:13px; padding:6px 12px; border-radius:999px; background:var(--accent-soft); color:var(--accent);
+    border:1px solid transparent; font-weight:600; white-space:nowrap; }
+  .chip.warn { background:var(--warn-bg); color:var(--warn-ink); border-color:var(--warn-line); }
+  .chip.hi { background:var(--hi); color:var(--ink); border-color:var(--hi-line); }
+  .nowspeaking h2 { margin:0 0 12px; font-size:16px; color:var(--muted); font-weight:600; letter-spacing:.02em; }
+  #transcript p { margin:0 0 9px; color:var(--ink); }
+  #transcript p.redacted, #transcript span.redacted { font-style:italic; opacity:.5; color:var(--muted); }
+  .written h2 { font-family:Georgia,serif; font-size:22px; border-bottom:1px solid var(--line); padding-bottom:8px; margin:34px 0 4px; }
+  .story h3 { font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--accent); margin:22px 0 6px; }
+  .story ul { margin:0; padding-left:20px; }
+  .story li { margin:0 0 9px; }
+  .story a { color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line); font-size:13px; white-space:nowrap; }
+  .story a:hover { border-color:var(--accent); }
+  .foot { margin-top:36px; color:var(--muted); font-size:12px; text-align:center; }
+</style>
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker">🎙️ Your Morning Rundown</div>
+    <h1>Daily Briefing</h1>
+    <div class="sub">Friday, 25 December 2026 &middot; Athens</div>
+  </header>
+
+  <div class="card listen">
+    <h2>Today&rsquo;s brief</h2>
+    <div class="dur">Audio unavailable today</div>
+    <div class="notice">The text-to-speech credentials were rejected again this morning &mdash; the paid voice endpoint returned another 401 &ldquo;invalid API key,&rdquo; now the <strong>hundred-and-fourteenth straight morning</strong>. The call was attempted twice and failed identically. Even with a working key, at today&rsquo;s length the brief would need roughly <strong>4,000 credits, well over the 1,500-credit budget</strong>, so the script would also need trimming to around 230 words before any voice call. The voice account itself appears <strong>active and billing normally</strong>, so the blocker is squarely the <strong>API key stored in this routine&rsquo;s environment</strong>: it is stale or revoked and needs to be <strong>re-issued and swapped into the environment</strong>. No player today; the written brief is below in full, with personal items kept off this page for privacy.</div>
+  </div>
+
+  <div class="chips">
+    <span class="chip warn">Action &middot; 1 account needs securing today</span>
+    <span class="chip">World &middot; Hormuz escalates: ships explode, mine claims</span>
+    <span class="chip">World &middot; US &amp; China extend trade truce 6 months</span>
+    <span class="chip">World &middot; UNESCO: Mediterranean tsunami &lsquo;inevitable&rsquo;</span>
+    <span class="chip">AI &middot; Study: 5 min with a chatbot shifts beliefs</span>
+    <span class="chip">AI &middot; Dutch court halts Meta smart-glasses sales</span>
+    <span class="chip">Weather &middot; Mild ~13&deg;, rain holds off till evening</span>
+    <span class="chip">Learning &middot; <em>couloir</em>; an AI prompting trick</span>
+    <span class="chip warn">Audio &middot; TTS key invalid, needs re-issuing</span>
+  </div>
+
+  <div class="card nowspeaking">
+    <h2>The brief, in full</h2>
+    <div id="transcript">
+      <p>Morning, George, and happy Christmas. <span class="redacted">&mdash; personal items &mdash;</span> And the Strait of Hormuz is getting hairy, which I&rsquo;ll come to. Weather&rsquo;s a soft grey one with the rain mostly holding off till evening. <span class="redacted">&mdash; personal items &mdash;</span></p>
+      <p>Starting wide, and the Gulf keeps escalating. Three ships exploded in the Strait of Hormuz, and Iran now says fourteen vessels have struck mines there in just two days, while Washington disputes that count and Iran claims it&rsquo;s downed American drones. This was already simmering, and it&rsquo;s now the single most dangerous flashpoint for the world&rsquo;s oil, since about a fifth of all seaborne crude squeezes through that one narrow channel.</p>
+      <p>In better news, the United States and China have agreed to extend their trade truce by six months, pushing the deadline out to July. It&rsquo;s not a deal, just a ceasefire in the tariff fight, but it takes the threat of a fresh escalation off the table going into the new year, which is why markets had been watching it so closely.</p>
+      <p>And one for the science corner, close to home this time. UNESCO put out a stark warning that a major tsunami in the Mediterranean is, in their word, inevitable within the coming decades, pointing at the quiet earthquake faults sitting under the sea around Greece and Italy. It&rsquo;s not a forecast for any given day, but a reminder that the risk here is real and the region&rsquo;s under-prepared for it.</p>
+      <p>Onto tech, and the AI labs have gone quiet for the holiday &mdash; nothing new shipped over Christmas, so the models from earlier this month are still the latest. The more interesting item is a study doing the rounds: researchers found that just five minutes chatting with an AI changed the minds of nearly one in three people holding a false belief, and the bot was most persuasive when people thought they were talking to a human. File that away, because it clearly cuts both ways. And over in Europe, a Dutch court has ordered Meta to stop selling its camera smart glasses over privacy worries &mdash; the first real legal brake on that whole category.</p>
+      <p>Athens weather, and it&rsquo;s a gentler day than yesterday. Overcast and about ten degrees first thing, climbing to a mild thirteen around midday with the rain mostly staying away until the afternoon. The showers build back in through the evening, chance up near half, easing to about ten degrees by night, with winds staying light throughout. Sunset&rsquo;s at eleven minutes past five.</p>
+      <p class="redacted">&mdash; personal items &mdash;</p>
+      <p>Quick health note, since it&rsquo;s cool and damp out: that kind of air quietly hides your thirst, so if you&rsquo;re climbing or out moving today, keep a bottle within reach and sip through it.</p>
+      <p>Last thing to pocket. Your word of the day is <em>couloir</em> &mdash; a noun for the steep, narrow gully running down a mountain face, often packed with snow or ice, the sort climbers use as a line up or down. <em>He kicked steps up the couloir while the light was still firm.</em> And a small AI trick to try: instead of taking the first answer, ask the model to lay out three different approaches before it commits to one, so you end up choosing from options rather than being quietly steered by its first instinct.</p>
+      <p>That&rsquo;s your Christmas Day &mdash; a soft, quiet one, with <span class="redacted">&mdash; personal items &mdash;</span> to clear before you can really switch off. Enjoy it.</p>
+    </div>
+  </div>
+
+  <div class="written">
+<section class="story">
+  <h3>World</h3>
+  <ul>
+    <li><strong>The Strait of Hormuz escalates sharply.</strong> <strong>Three ships exploded</strong> in the strait; <strong>Iran says 14 vessels struck mines there in two days</strong> (a count <strong>the US disputes</strong>) and claims it has <strong>downed American drones</strong> &mdash; raising the stakes at the chokepoint through which roughly <strong>a fifth of seaborne crude</strong> passes. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>US and China extend their trade truce by six months.</strong> The two sides <strong>pushed the tariff-ceasefire deadline out to 10 July 2027</strong> &mdash; not a deal, but it removes the threat of a fresh escalation heading into the new year. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>Science &mdash; UNESCO warns a Mediterranean tsunami is &ldquo;inevitable.&rdquo;</strong> A new assessment calls a major Mediterranean tsunami <strong>near-certain within the coming decades</strong>, flagging <strong>under-sea earthquake faults around Greece and Italy</strong> and warning the region is under-prepared. <a href="https://www.sciencedaily.com/news/top/science/">ScienceDaily</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>AI &amp; Tech</h3>
+  <ul>
+    <li><strong>Quiet holiday for flagship models.</strong> <strong>No new consumer model shipped over Christmas</strong> from OpenAI / Anthropic / Google / xAI &mdash; this month&rsquo;s earlier releases remain the latest. <a href="https://techcrunch.com/latest/">TechCrunch</a></li>
+    <li><strong>Study: five minutes with a chatbot shifted ~1 in 3 minds.</strong> Researchers found a <strong>short AI conversation changed the minds of nearly a third</strong> of people holding a false belief &mdash; and the bot was <strong>most persuasive when people thought it was human</strong>. <a href="https://www.sciencedaily.com/news/top/science/">ScienceDaily</a></li>
+    <li><strong>Dutch court halts Meta smart-glasses sales.</strong> A court <strong>ordered Meta to stop selling its camera smart glasses over privacy concerns</strong> &mdash; the first serious legal brake on the category. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Weather &mdash; Athens</h3>
+  <ul>
+    <li><strong>A gentler day than yesterday.</strong> <strong>Low 9&deg;C / high 14&deg;C.</strong> Morning <strong>overcast ~10&deg;C</strong>, midday mild <strong>~13&deg;C with rain mostly holding off</strong>, afternoon dry-ish, evening <strong>showers building (chance ~45&ndash;50%)</strong> and easing to <strong>~10&deg;C</strong>. <strong>Light winds</strong> throughout. <strong>Sunset 5:11&nbsp;PM</strong>. <a href="https://wttr.in/Athens,Greece">wttr.in</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Personal &amp; Comms</h3>
+  <ul>
+    <li><strong>1 account-security item to action today.</strong> A service flagged a <strong>sign-in from an unfamiliar location on a new device and a password change</strong>, with a further confirmation prompt since &mdash; treat the account as compromised and <strong>secure it directly in the app (not via email links)</strong>: reset the password and review active sessions. (Details kept off this page for privacy.)</li>
+    <li><strong>A couple of sign-in / verification codes</strong> from other services &mdash; the kind generated when logging in; <strong>likely you</strong>, worth a glance to confirm. (Kept off this page for privacy.)</li>
+    <li><strong>Calendar couldn&rsquo;t be reached</strong> &mdash; no calendar connector is loaded in this session, so check your own schedule for today.</li>
+    <li><strong>Otherwise routine.</strong> A few <strong>holiday order receipts and confirmations</strong> &mdash; <strong>nothing awaiting a reply</strong>, and no phishing beyond the genuine security alerts above.</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Health</h3>
+  <ul>
+    <li>Cool, damp air quietly masks your thirst &mdash; if you&rsquo;re climbing or out moving today, keep a bottle within reach and sip through the day. (No medical advice.)</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Learning</h3>
+  <ul>
+    <li><strong>Word of the day: <em>couloir</em></strong> (n.) &mdash; a steep, narrow gully running down a mountain face, often filled with snow or ice, used by climbers as a line of ascent or descent. <em>He kicked steps up the couloir while the light was still firm.</em> <a href="https://en.wiktionary.org/wiki/couloir">Wiktionary</a></li>
+    <li><strong>AI trick &mdash; ask for three approaches first.</strong> Instead of accepting a model&rsquo;s first answer, <strong>ask it to lay out three different approaches before committing to one</strong>; you choose from options rather than being steered by its first instinct. <a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview">Reference</a></li>
+  </ul>
+</section>
+  </div>
+
+  <div class="foot">Generated automatically &middot; audio unavailable today (TTS auth failed &mdash; API key invalid/revoked while the voice account bills normally, 114th straight day; the paid call was attempted twice and rejected, and at ~4,000 credits the brief would exceed the 1,500-credit cap) &middot; email &amp; calendar content kept off this page for privacy.</div>
+</div>
