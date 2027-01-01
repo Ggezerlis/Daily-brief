@@ -1,0 +1,146 @@
+<title>Daily Briefing</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙️</text></svg>">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+      --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+      --hi:#3a3316; --hi-line:#6e6132;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg:#15130f; --card:#201d18; --ink:#efe9df; --muted:#a49c8e; --line:#332e26;
+    --accent:#e8935f; --accent-soft:#3a2a1e; --warn-bg:#3a1f1d; --warn-ink:#f2a9a3; --warn-line:#5c2f2b;
+    --hi:#3a3316; --hi-line:#6e6132;
+  }
+  :root[data-theme="light"] {
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#1c1a17; --muted:#6b655c; --line:#e4ded2;
+    --accent:#b4531f; --accent-soft:#f3e2d6; --warn-bg:#fdecec; --warn-ink:#a5241f; --warn-line:#f2c4c0;
+    --hi:#fff6d6; --hi-line:#e9d68a;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:28px 20px 64px; }
+  .masthead { border-bottom:2px solid var(--ink); padding-bottom:14px; margin-bottom:22px; }
+  .kicker { font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  .masthead h1 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(30px,7vw,44px); margin:6px 0 4px; letter-spacing:-.01em; }
+  .masthead .sub { color:var(--muted); font-size:15px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin:16px 0; }
+  .listen h2 { margin:0 0 4px; font-size:19px; }
+  .listen .dur { color:var(--muted); font-size:14px; margin-bottom:12px; }
+  .notice { background:var(--warn-bg); color:var(--warn-ink); border:1px solid var(--warn-line);
+    border-radius:12px; padding:12px 14px; font-size:14px; }
+  audio { width:100%; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+  .chip { font-size:13px; padding:6px 12px; border-radius:999px; background:var(--accent-soft); color:var(--accent);
+    border:1px solid transparent; font-weight:600; white-space:nowrap; }
+  .chip.warn { background:var(--warn-bg); color:var(--warn-ink); border-color:var(--warn-line); }
+  .chip.hi { background:var(--hi); color:var(--ink); border-color:var(--hi-line); }
+  .nowspeaking h2 { margin:0 0 12px; font-size:16px; color:var(--muted); font-weight:600; letter-spacing:.02em; }
+  #transcript p { margin:0 0 9px; color:var(--ink); }
+  #transcript p.redacted, #transcript span.redacted { font-style:italic; opacity:.5; color:var(--muted); }
+  .written h2 { font-family:Georgia,serif; font-size:22px; border-bottom:1px solid var(--line); padding-bottom:8px; margin:34px 0 4px; }
+  .story h3 { font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--accent); margin:22px 0 6px; }
+  .story ul { margin:0; padding-left:20px; }
+  .story li { margin:0 0 9px; }
+  .story a { color:var(--accent); text-decoration:none; border-bottom:1px solid var(--line); font-size:13px; white-space:nowrap; }
+  .story a:hover { border-color:var(--accent); }
+  .foot { margin-top:36px; color:var(--muted); font-size:12px; text-align:center; }
+</style>
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker">🎙️ Your Morning Rundown</div>
+    <h1>Daily Briefing</h1>
+    <div class="sub">Friday, 1 January 2027 &middot; Athens</div>
+  </header>
+
+  <div class="card listen">
+    <h2>Today&rsquo;s brief</h2>
+    <div class="dur">Audio unavailable today</div>
+    <div class="notice">The text-to-speech credentials were rejected again this morning &mdash; the voice endpoint returned another 401 &ldquo;invalid API key,&rdquo; now the <strong>hundred-and-seventeenth straight morning</strong>. Separately, at today&rsquo;s length the brief would need roughly <strong>4,200 credits &mdash; well over the 1,500-credit budget</strong> &mdash; so even with a working key the paid call is off the table until the script is trimmed to about 230 words. The voice account itself appears <strong>active and billing normally</strong>, so the blocker is the <strong>API key stored in this routine&rsquo;s environment</strong>: it is stale or revoked and needs to be <strong>re-issued and swapped into the environment</strong>. No player today; the written brief is below in full, with personal items kept off this page for privacy.</div>
+  </div>
+
+  <div class="chips">
+    <span class="chip">Action &middot; A few account notices to glance at</span>
+    <span class="chip">World &middot; Russia&ndash;Ukraine agree a 48-hour New Year truce</span>
+    <span class="chip">World &middot; Iran says 7 tankers hit mines in Hormuz (unverified)</span>
+    <span class="chip">World &middot; Study: ~6 in 10 keep their New Year resolutions</span>
+    <span class="chip">AI &middot; No new model in 24h; December&rsquo;s blitz cools off</span>
+    <span class="chip">Weather &middot; Cloudy ~6&deg;, mild ~14&deg; midday, dry, sunset 5:16</span>
+    <span class="chip">Learning &middot; <em>nascent</em>; ask the model what it needs</span>
+    <span class="chip warn">Audio &middot; TTS key invalid, needs re-issuing</span>
+  </div>
+
+  <div class="card nowspeaking">
+    <h2>The brief, in full</h2>
+    <div id="transcript">
+      <p>Morning, George, and happy New Year. A couple of account notices are worth a quick glance today &mdash; kept off this page for privacy, flagged for you below. Beyond that, the Gulf is flaring again and Russia and Ukraine have paused for the holiday. I still can&rsquo;t see your calendar, only your mail&rsquo;s connected, so check the day yourself; from here, the first of January looks gloriously empty.</p>
+      <p>Let&rsquo;s go abroad, and the good news first. Russia and Ukraine have agreed a forty-eight-hour New Year ceasefire, brokered by the Americans, with prisoner swaps running through the week and another big exchange penciled in for around the seventh. It&rsquo;s fragile &mdash; Kyiv took a heavy missile and drone barrage right before it kicked in &mdash; but it&rsquo;s the first real pause in a while, so fingers crossed it holds past the fireworks.</p>
+      <p>Less cheerful: that Strait of Hormuz standoff you&rsquo;ve been tracking all week just got worse. Iran now says seven tankers caught fire after hitting mines on Wednesday, thirteen over two nights, though Reuters says it can&rsquo;t verify the numbers and Washington&rsquo;s disputing them. Either way oil ticked up again on the supply jitters. Same chokepoint, same fifth of the world&rsquo;s seaborne crude, still worth half an eye.</p>
+      <p>And a nice one to open the year on: a yearlong study just pushed back on the old cliché that everyone ditches their resolutions by February. Turns out nearly six in ten people who set one were still sticking with it a year later. So if you&rsquo;re tempted to make one tonight, the odds are friendlier than the internet tells you.</p>
+      <p>Over in AI, it&rsquo;s quiet, which after last month is honestly a relief. No new model from OpenAI, Anthropic, Google or xAI in the last day &mdash; Anthropic&rsquo;s Claude Opus and Sonnet five-six from the twenty-first are still the freshest things out there. Worth a beat of perspective, though: December was genuinely bananas, something like five labs shipping seven models in eleven days, and the year closed out with roughly forty major releases. If it felt impossible to keep up, that&rsquo;s because it basically was. Expect the pace to stay cooled for a week or two before the next round starts.</p>
+      <p>Weather in Athens is an easy one today. Cold and grey to start, around six degrees first thing and staying cloudy through the morning, then a proper warm-up to a mild thirteen or fourteen by early afternoon, dropping back to ten or so by evening. Rain chance stays low all day, under a quarter, winds are light, and the sun&rsquo;s down by sixteen minutes past five. So: jacket in the morning, fine to be out in the afternoon, nothing dramatic.</p>
+      <p class="redacted">&mdash; personal items &mdash;</p>
+      <p>Quick health nudge: it&rsquo;s cold and dry out, the kind of day your body forgets to feel thirsty, so keep a glass of water moving even if you&rsquo;re just resting up.</p>
+      <p>Two small things to carry into the year. Your word of the day is <em>nascent</em> &mdash; meaning just coming into being, in its earliest stage. As in, the year&rsquo;s still nascent; nothing&rsquo;s decided yet. And an AI tip: next time you&rsquo;ve got a messy task, don&rsquo;t front-load a giant prompt &mdash; just ask the model what it needs from you to do it well. It&rsquo;ll usually name the two or three things that actually change the answer, and you&rsquo;ll save yourself the guesswork.</p>
+      <p>That&rsquo;s your first of twenty twenty-seven: a quiet, mild day with one tiny inbox chore and an otherwise clean slate. Happy New Year, George.</p>
+    </div>
+  </div>
+
+  <div class="written">
+<section class="story">
+  <h3>World</h3>
+  <ul>
+    <li><strong>Russia and Ukraine agree a 48-hour New Year ceasefire.</strong> A <strong>US-brokered truce</strong> took hold around the turn of the year, with <strong>prisoner exchanges through the week</strong> and another large swap reported for <strong>around 7 January</strong>. It&rsquo;s fragile &mdash; <strong>Kyiv was hit by a heavy missile and drone barrage just before it began</strong> &mdash; but it&rsquo;s the first real pause in some time. <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>Hormuz escalates &mdash; Iran claims more tankers hit mines.</strong> Iran says <strong>seven tankers caught fire after striking mines</strong> and <strong>thirteen exploded over two nights</strong>, though <strong>Reuters says it cannot verify the figures</strong> and Washington disputes them. <strong>Oil edged up</strong> on supply fears; the strait carries roughly <strong>a fifth of seaborne crude</strong>. (Treat casualty/fire counts as unconfirmed.) <a href="https://www.aljazeera.com/news/">Al Jazeera</a></li>
+    <li><strong>Science &mdash; most people actually keep their resolutions.</strong> A <strong>yearlong study</strong> found <strong>nearly six in ten</strong> people who set a New Year&rsquo;s resolution were <strong>still sticking with it a year later</strong>, challenging the popular belief that most resolutions fail by February. <a href="https://www.sciencedaily.com/news/top/science/">ScienceDaily</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>AI &amp; Tech</h3>
+  <ul>
+    <li><strong>No new model in the last 24 hours.</strong> Nothing fresh from <strong>OpenAI / Anthropic / Google / xAI</strong> &mdash; <strong>Anthropic&rsquo;s Claude Opus 5.6 and Sonnet 5.6 (Dec 21)</strong> remain the latest flagship drop as the calendar turns. <a href="https://techcrunch.com/latest/">TechCrunch</a></li>
+    <li><strong>December&rsquo;s release frenzy cools.</strong> The month was a record sprint &mdash; reports counted <strong>about five labs shipping seven models in eleven days</strong>, and <strong>roughly forty major releases across 2026</strong>. Expect the pace to stay quiet for a week or two before the next round. <a href="https://fourweekmba.com/ai-model-releases-december-2026-seven-in-11-days/">FourWeekMBA</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Weather &mdash; Athens</h3>
+  <ul>
+    <li><strong>Cloudy start, mild by afternoon, dry.</strong> <strong>Low ~6&deg;C / high ~15&deg;C.</strong> Cold, grey morning <strong>~6&deg;C</strong>, warming to a <strong>mild ~13&ndash;15&deg;C early afternoon</strong>, easing back to <strong>~10&deg;C by evening</strong>. <strong>Rain chance low all day (&lt;25%)</strong>, <strong>winds light</strong>. <strong>Sunset 5:16&nbsp;PM</strong> &mdash; jacket in the morning, fine to be out later. <a href="https://wttr.in/Athens,Greece">wttr.in</a></li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Personal &amp; Comms</h3>
+  <ul>
+    <li><strong>A couple of account notices to glance at.</strong> There are <strong>a sign-in alert and a new-account confirmation</strong> from the last day or two &mdash; both <strong>consistent with your own activity and location</strong>, so most likely you, but <strong>give them a quick look to be sure</strong>. If anything looks off, secure the account <strong>directly in its app, not via an emailed link</strong>. (Details kept off this page for privacy.)</li>
+    <li><strong>One subscription lapsed.</strong> A <strong>small paid subscription expired yesterday</strong> &mdash; renew it if you still use it, otherwise let it go. (Kept off this page for privacy.)</li>
+    <li><strong>Calendar couldn&rsquo;t be reached</strong> &mdash; no calendar connector is loaded in this session, so check your own schedule for today.</li>
+    <li><strong>Otherwise routine.</strong> The inbox is <strong>newsletters, social pings and promos</strong> &mdash; <strong>nothing awaiting a reply</strong>.</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Health</h3>
+  <ul>
+    <li>Cold, dry air quietly masks your thirst &mdash; keep a bottle within reach and sip through the day, even on a rest day. (No medical advice.)</li>
+  </ul>
+</section>
+<section class="story">
+  <h3>Learning</h3>
+  <ul>
+    <li><strong>Word of the day: <em>nascent</em></strong> (adj.) &mdash; just coming into existence; in its earliest, still-forming stage. <em>The new year felt nascent &mdash; everything still undecided.</em> <a href="https://en.wiktionary.org/wiki/nascent">Wiktionary</a></li>
+    <li><strong>AI tip &mdash; ask the model what it needs.</strong> Instead of front-loading a giant prompt, open with &ldquo;what do you need from me to do this well?&rdquo; It&rsquo;ll usually name the two or three details that actually change the output &mdash; so you answer those instead of guessing.</li>
+  </ul>
+</section>
+  </div>
+
+  <div class="foot">Generated automatically &middot; audio unavailable today (TTS auth failed &mdash; API key invalid/revoked while the voice account bills normally, 117th straight day; and at ~4,200 credits the brief would exceed the 1,500-credit cap) &middot; email &amp; calendar content kept off this page for privacy.</div>
+</div>
